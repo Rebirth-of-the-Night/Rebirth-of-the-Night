@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "chunkcomfort:statue/idol_vessel"
+    },
+    "facing=east": {
+      "model": "chunkcomfort:statue/idol_vessel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "chunkcomfort:statue/idol_vessel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "chunkcomfort:statue/idol_vessel",
+      "y": 270
+    }
+  }
+}

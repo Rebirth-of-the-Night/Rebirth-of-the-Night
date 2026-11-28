@@ -1,18 +1,18 @@
 {
   "variants": {
     "facing=north": {
-      "model": "chunkcomfort:statue/wind_statue"
+      "model": "chunkcomfort:statue/idol_hearth"
     },
     "facing=east": {
-      "model": "chunkcomfort:statue/wind_statue",
+      "model": "chunkcomfort:statue/idol_hearth",
       "y": 90
     },
     "facing=south": {
-      "model": "chunkcomfort:statue/wind_statue",
+      "model": "chunkcomfort:statue/idol_hearth",
       "y": 180
     },
     "facing=west": {
-      "model": "chunkcomfort:statue/wind_statue",
+      "model": "chunkcomfort:statue/idol_hearth",
       "y": 270
     }
   }
