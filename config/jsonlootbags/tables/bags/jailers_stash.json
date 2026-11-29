@@ -1,0 +1,200 @@
+{
+  "pools": [
+    {
+      "name": "main",
+      "rolls": {
+        "min": 3,
+        "max": 5
+      },
+      "entries": [
+        {
+          "entryName": "obsidian shard",
+          "type": "item",
+          "name": "endreborn:item_shard_obsidian",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 8,
+                "max": 12
+              }
+            }
+          ],
+          "weight": 6
+        },
+        {
+          "entryName": "ender pearl",
+          "type": "item",
+          "name": "minecraft:ender_pearl",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 3,
+                "max": 6
+              }
+            }
+          ],
+          "weight": 6
+        },
+        {
+          "entryName": "simple healing elixir",
+          "type": "item",
+          "name": "rustic:elixir",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 4,
+                "max": 6
+              }
+            },
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display: {LocName: \"Simple Healing Elixir\"}, ElixirEffects: [{Effect: \"minecraft:instant_health\", Amplifier: 4}]}"
+            }
+          ],
+          "weight": 6
+        },
+        {
+          "entryName": "nether coal",
+          "type": "item",
+          "name": "betterwithmods:material",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 12,
+                "max": 20
+              }
+            },
+            {
+              "function": "set_data",
+              "data": 1
+            }
+          ],
+          "weight": 6
+        },
+        {
+          "entryName": "fire rune",
+          "type": "item",
+          "name": "contenttweaker:fire_rune",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "entryName": "chandelier",
+          "type": "item",
+          "name": "contenttweaker:cincinnasite_chandelier",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 3
+              }
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "entryName": "idol vessel",
+          "type": "item",
+          "name": "totf:idol_vessel",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "entryName": "voidseen exorite",
+          "type": "item",
+          "name": "contenttweaker:voidseen_exorite",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 2,
+                "max": 4
+              }
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "entryName": "corrupted true gold",
+          "type": "item",
+          "name": "contenttweaker:corrupted_cincinnasite",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 2,
+                "max": 4
+              }
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "entryName": "ancient nether currency",
+          "type": "item",
+          "name": "contenttweaker:nether_coin",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "entryName": "spiritfire bottle",
+          "type": "item",
+          "name": "vials:vial_432",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 2,
+                "max": 4
+              }
+            },
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Fluid: {FluidName: \"unstable_spiritfire\", Amount: 250}}"
+            }
+          ],
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "name": "random_plushie",
+      "entries": [
+        {
+          "entryName": "random_plushie",
+          "name": "jsonlootbags:subtables/random_plushie",
+          "weight": 1,
+          "quality": 5,
+          "type": "loot_table"
+        }
+      ],
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "chance": 0.12,
+          "condition": "minecraft:random_chance"
+        }
+      ]
+    }
+  ]
+}
