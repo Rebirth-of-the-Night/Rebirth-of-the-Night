@@ -1,0 +1,12 @@
+{
+    "loot-table": "jsonlootbags:bags/slimy_thing", 
+    "name": "slimy_thing",                 
+    "human-name": "Slimy... Something",    
+    "texture": "jsonlootbags:slimy_something",  
+    "rarity": "Uncommon",   
+    "effect": false,     
+    "colors": [         
+    "0xFFFFFF",         
+    "0xFFFFFF"           
+    ]
+}

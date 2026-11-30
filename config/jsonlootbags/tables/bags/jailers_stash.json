@@ -145,9 +145,9 @@
           "weight": 1
         },
         {
-          "entryName": "ancient nether currency",
+          "entryName": "PLACEHOLDER - shrine",
           "type": "item",
-          "name": "contenttweaker:nether_coin",
+          "name": "minecraft:dirt",
           "functions": [
             {
               "function": "set_count",

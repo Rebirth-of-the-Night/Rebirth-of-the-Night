@@ -1,0 +1,112 @@
+{
+  "pools": [
+    {
+      "name": "main",
+      "rolls": 5,
+      "entries": [
+        {
+          "entryName": "floater - placeholder",
+          "type": "item",
+          "name": "minecraft:dirt",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 2
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "entryName": "astral block",
+          "type": "item",
+          "name": "nyx:star_block",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 96
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "entryName": "fake fireworks",
+          "type": "item",
+          "name": "minecraft:fireworks",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 16
+            },
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Fireworks:{Flight:3},display:{Name:\"Perfectly Functional Firework\"}}"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "entryName": "raw bacon",
+          "type": "item",
+          "name": "animania:raw_prime_bacon",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            },
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display:{Lore:[\"Shut the fuck up. I mean this when I say it. Y'all might think it's weird until you feel the raw bacon slime down your throat and you experience bliss. It's not even dangerous, almost all\"]}}"
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "entryName": "crown",
+          "type": "item",
+          "name": "bountifulbaubles:crowngold",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ],
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "name": "random_plushie",
+      "entries": [
+        {
+          "entryName": "random_plushie",
+          "name": "jsonlootbags:subtables/random_plushie",
+          "weight": 1,
+          "quality": 5,
+          "type": "loot_table"
+        }
+      ],
+      "rolls": 3
+    },
+    {
+      "name": "the one slimeball",
+      "entries": [
+        {
+          "entryName": "the one slimeball",
+          "type": "item",
+          "name": "minecraft:slime_ball",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            },
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display: {LocName: \"the one slimeball\"}}"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}
