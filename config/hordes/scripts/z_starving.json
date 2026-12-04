@@ -61,6 +61,40 @@
                         "value": "minecraft:illusion_illager"
                     }
                 ]
+            },
+            {
+                "function": "hordes:set_entity_type",
+                "value": "totf:goblin_starved",
+                "conditions": [
+                    {
+                        "name": "hordes:entity_type",
+                        "value": "totf:goblin"
+                    },
+                    {
+                        "name": "hordes:random",
+                        "value": 0.6
+                    }
+                ]
+            },
+            {
+                "function": "hordes:set_entity_type",
+                "value": "totf:goblin_brute",
+                "conditions": [
+                    {
+                        "name": "hordes:entity_type",
+                        "value": "totf:goblin_warrior"
+                    }
+                ]
+            },
+            {
+                "function": "hordes:set_entity_type",
+                "value": "totf:goblin_trapper",
+                "conditions": [
+                    {
+                        "name": "hordes:entity_type",
+                        "value": "totf:goblin_shaman"
+                    }
+                ]
             }
         ],
         "conditions": [

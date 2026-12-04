@@ -2,7 +2,7 @@
     "loot-table": "jsonlootbags:bags/slimy_thing", 
     "name": "slimy_thing",                 
     "human-name": "Slimy... Something",    
-    "texture": "jsonlootbags:slimy_something",  
+    "texture": "jsonlootbags:slimy_thing",  
     "rarity": "Uncommon",   
     "effect": false,     
     "colors": [         

@@ -24,7 +24,7 @@
         "value": [
           {
             "function": "hordes:set_start_message",
-            "value": "You hear a hunting party howling faintly in the distance..."
+            "value": "You hear a hunting party howling weakly in the distance..."
           },
           {
             "function": "hordes:set_spawn_duration",
