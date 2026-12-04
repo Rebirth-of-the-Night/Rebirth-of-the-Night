@@ -1,0 +1,203 @@
+{
+  "pools": [
+    {
+      "name": "main",
+      "rolls": {
+        "min": 3,
+        "max": 5
+      },
+      "entries": [
+        {
+          "entryName": "eye stalk",
+          "type": "item",
+          "name": "biomesoplenty:double_plant",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 8,
+                "max": 12
+              }
+            },
+            {
+              "function": "set_data",
+              "data": 2
+            }
+          ],
+          "weight": 6
+        },
+        {
+          "entryName": "nether reed",
+          "type": "item",
+          "name": "betternether:nether_reed",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 20,
+                "max": 24
+              }
+            }
+          ],
+          "weight": 6
+        },
+        {
+          "entryName": "simple healing elixir",
+          "type": "item",
+          "name": "rustic:elixir",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 4,
+                "max": 6
+              }
+            },
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{display: {LocName: \"Simple Healing Elixir\"}, ElixirEffects: [{Effect: \"minecraft:instant_health\", Amplifier: 4}]}"
+            }
+          ],
+          "weight": 6
+        },
+        {
+          "entryName": "brimstone",
+          "type": "item",
+          "name": "betterwithmods:material",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 32,
+                "max": 48
+              }
+            },
+            {
+              "function": "set_data",
+              "data": 25
+            }
+          ],
+          "weight": 6
+        },
+        {
+          "entryName": "fire rune",
+          "type": "item",
+          "name": "contenttweaker:fire_rune",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "entryName": "mushroom",
+          "type": "item",
+          "name": "rustic:deathstalk_mushroom",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 6,
+                "max": 10
+              }
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "entryName": "black apple",
+          "type": "item",
+          "name": "betternether:black_apple",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 6,
+                "max": 10
+              }
+            }
+          ],
+          "weight": 3
+        },
+        {
+          "entryName": "ghast tear",
+          "type": "item",
+          "name": "minecraft:ghast_tear",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 4,
+                "max": 8
+              }
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "entryName": "amethyst",
+          "type": "item",
+          "name": "netherex:amethyst_crystal",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 2,
+                "max": 4
+              }
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "entryName": "living tar",
+          "type": "item",
+          "name": "pyrotech:living_tar",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "min": 1,
+                "max": 3
+              }
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "entryName": "nether squash",
+          "type": "item",
+          "name": "contenttweaker:nether_squash",
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ],
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "name": "random_plushie",
+      "entries": [
+        {
+          "entryName": "random_plushie",
+          "name": "jsonlootbags:subtables/random_plushie",
+          "weight": 1,
+          "quality": 5,
+          "type": "loot_table"
+        }
+      ],
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "chance": 0.12,
+          "condition": "minecraft:random_chance"
+        }
+      ]
+    }
+  ]
+}
