@@ -232,3 +232,23 @@ dark_fruit.setBlockLayer("CUTOUT");
 dark_fruit.setBlockSoundType(<soundtype:plant>);
 dark_fruit.setToolClass("none");
 dark_fruit.register();
+
+var nether_squash = VanillaFactory.createBlock("nether_squash", <blockmaterial:Plants>);
+nether_squash.axisAlignedBB = AxisAlignedBB.create(
+     6.0 / 16.0,
+     8.0 / 16.0,
+     6.0 / 16.0,
+	10.0 / 16.0,
+    16.0 / 16.0,
+    10.0 / 16.0
+	);
+nether_squash.setBlockHardness(3.0);
+nether_squash.setBlockResistance(2.0);
+nether_squash.setFullBlock(false);
+nether_squash.setReplaceable(false);
+nether_squash.setLightOpacity(0);
+nether_squash.setLightValue(0.5);
+nether_squash.setBlockLayer("CUTOUT");
+nether_squash.setBlockSoundType(<soundtype:plant>);
+nether_squash.setToolClass("none");
+nether_squash.register();

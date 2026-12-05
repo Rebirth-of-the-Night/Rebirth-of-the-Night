@@ -70,6 +70,11 @@ stock.setSaturation(0.5);
 stock.setCreativeTab(<creativetab:food>);
 stock.register();
 
+val nether_pie = VanillaFactory.createItemFood("nether_pie", 40);
+nether_pie.setSaturation(55.0);
+nether_pie.setCreativeTab(<creativetab:food>);
+nether_pie.register();
+
 //BLOCKS
 //Yeast flour
 var yeast_flour = VanillaFactory.createBlock("yeast_flour", <blockmaterial:Cloth>);
@@ -176,3 +181,21 @@ abyss_pizza_block.setBlockSoundType(<soundtype:cloth>);
 abyss_pizza_block.setBlockHardness(1.0);
 abyss_pizza_block.setToolClass("shovel");
 abyss_pizza_block.register();
+
+//Oven Ready Nether Pie
+var raw_pastry_nether = VanillaFactory.createBlock("raw_pastry_nether", <blockmaterial:Clay>);
+raw_pastry_nether.axisAlignedBB = AxisAlignedBB.create(
+     1.0 / 16.0,
+     0.0 / 16.0,
+     1.0 / 16.0,
+	15.0 / 16.0,
+    8.0 / 16.0,
+    15.0 / 16.0
+	);
+raw_pastry_nether.setFullBlock(false);
+raw_pastry_nether.setLightOpacity(0);
+raw_pastry_nether.setCreativeTab(<creativetab:food>);
+raw_pastry_nether.setBlockSoundType(<soundtype:cloth>);
+raw_pastry_nether.setToolLevel(0);
+raw_pastry_nether.setToolClass("shovel");
+raw_pastry_nether.register();

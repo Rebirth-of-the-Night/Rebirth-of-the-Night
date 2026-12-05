@@ -68,6 +68,7 @@ BrickKiln.addRecipe("endstone_to_enderslag", <betterwithmods:material:39>, <mine
 //food recipes
 StoneKiln.addRecipe("bwm_cake", <minecraft:cake>, <betterwithmods:raw_pastry>, 20*60, true);
 StoneKiln.addRecipe("bwm_pumpkinpie", <minecraft:pumpkin_pie>, <betterwithmods:raw_pastry:1>, 20*60, true);
+StoneKiln.addRecipe("bwm_netherpie", <contenttweaker:nether_pie>, <contenttweaker:raw_pastry_nether>, 20*120, true);
 StoneKiln.addRecipe("bwm_cookie", <minecraft:cookie>*8, <betterwithmods:raw_pastry:2>, 20*60, true);
 StoneKiln.addRecipe("bwm_bread", <minecraft:bread>, <betterwithmods:raw_pastry:3>,20*60, true);
 //PitKiln.addRecipe("bwmapplepie", <betterwithmods:apple_pie>, <betterwithmods:raw_pastry:4>,200, true);

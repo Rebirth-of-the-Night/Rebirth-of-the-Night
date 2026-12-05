@@ -475,6 +475,7 @@ recipes.addShaped("cake_batter",<betterwithmods:raw_pastry:0>,[
 
 recipes.remove(<betterwithmods:raw_pastry:1>);
 recipes.addShapeless("oven_ready_pumpkin_pie",<betterwithmods:raw_pastry:1>,[<minecraft:pumpkin>,<ore:listAllsugar>,<ore:listAllegg>,<ore:foodFlour>]);
+recipes.addShapeless("oven_ready_nether_pie",<contenttweaker:raw_pastry_nether>,[<contenttweaker:nether_squash>,<ore:listAllsugar>,<betternether:black_apple>,<biomesoplenty:double_plant:2>]);
 
 recipes.addShaped("bamboo_chime", <betterwithmods:bamboo_chime:0>, [
     [null,<minecraft:string>,null],

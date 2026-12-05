@@ -1,0 +1,16 @@
+{
+  "forge_marker": 1,
+  "variants": {
+	"normal": [
+      {
+        "model": "contenttweaker:nether_squash"
+      }
+    ],
+	"inventory": [
+		{"model": "contenttweaker:item/nether_squash", "textures": {
+			"layer0": "contenttweaker:items/nether_squash"
+			}
+		}
+	]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "forge_marker": 1,
+  "variants": {
+	"normal": [
+      {
+        "model": "contenttweaker:raw_pastry_nether"
+      }
+    ],
+	"inventory": [
+		{"model": "contenttweaker:item/raw_pastry_nether", "textures": {
+			"layer0": "contenttweaker:items/raw_pastry_nether"
+			}
+		}
+	]
+  }
+}

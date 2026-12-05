@@ -16,6 +16,7 @@ var kilnFood as IItemStack[][IIngredient] = {
 	<quark:biome_cobblestone> : [<betterwithmods:material:25>],			// Brimstone
 	<contenttweaker:plain_pizza_block> : [<harvestcraft:pizzaitem>],		 //Plain Pizza
 	<contenttweaker:abyss_pizza_block> : [<contenttweaker:abyss_pizza>],		//Abyss Pizza
+	<contenttweaker:raw_pastry_nether> : [<contenttweaker:nether_pie>],		//Nether Pie
 	<iceandfire:ash> : [<aether_legacy:dungeon_block:4>]		// Cosmetic
 };
 
