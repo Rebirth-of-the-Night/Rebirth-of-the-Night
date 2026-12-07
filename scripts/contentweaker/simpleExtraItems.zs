@@ -9,26 +9,19 @@ import mods.contenttweaker.IItemRightClick;
 import crafttweaker.world.IWorld;
 import crafttweaker.util.IRandom;
 
-// Dirt piles
-var siltydirtpile = VanillaFactory.createItem("silty_dirt_pile");
-siltydirtpile.maxStackSize = 256;
-siltydirtpile.register();
+static dirtPileNames as string[] = [
+    "silty_dirt_pile",
+    "loamy_dirt_pile",
+    "sandy_dirt_pile",
+    "defiled_dirt_pile",
+    "aether_dirt_pile"
+];
 
-var loamydirtpile = VanillaFactory.createItem("loamy_dirt_pile");
-loamydirtpile.maxStackSize = 256;
-loamydirtpile.register();
-
-var sandydirtpile = VanillaFactory.createItem("sandy_dirt_pile");
-sandydirtpile.maxStackSize = 256;
-sandydirtpile.register();
-
-var defileddirtpile = VanillaFactory.createItem("defiled_dirt_pile");
-defileddirtpile.maxStackSize = 256;
-defileddirtpile.register();
-
-var aetherdirtpile = VanillaFactory.createItem("aether_dirt_pile");
-aetherdirtpile.maxStackSize = 256;
-aetherdirtpile.register();
+for name in dirtPileNames {
+    var pile as Item = VanillaFactory.createItem(name);
+    pile.maxStackSize = 256;
+    pile.register();
+}
 
 var bandage = VanillaFactory.createItemFood("bandage", 0);
 bandage.saturation = 0.0;
@@ -88,45 +81,6 @@ suturing_kit.onItemFoodEaten = function(stack, world, player) {if (!world.isRemo
 	player.setCooldown(stack, 450);
 }}; 
 suturing_kit.register();
-
-// ancient cache
-var ancientcache = VanillaFactory.createItem("ancient_cache");
-
-static ancientCacheWeapons as string[] = [
-	"saber_electrum 1 0 {display:{Name:\"§cAnhelare's Tongue\"}}",
-	"throwing_knife_electrum 1 0 {display:{Name:\"§cForeck\"}}",
-	"halberd_electrum 1 0 {display:{Name:\"§cWingcutter\"}}",
-	"warhammer_electrum 1 0 {display:{Name:\"§cThe Handle\"}}",
-	"hammer_electrum 1 0 {display:{Name:\"§cThe Tenderizer\"}}",
-	"lance_electrum 1 0 {display:{Name:\"§cBarako War Lance\"}}",
-	"rapier_electrum 1 0 {display:{Name:\"§cThe Needle\"}}",
-	"greatsword_electrum 1 0 {display:{Name:\"§cOnyx Slayer Greatsword\"}}",
-	"longsword_electrum 1 0 {display:{Name:\"§cVoid's Howl\"}}",
-	"staff_electrum 1 0 {display:{Name:\"§cRu Yi Jin Gu Bang\"}}",
-    "boomerang_electrum 1 0 {display:{Name:\"§cThe 4th Whisper\"}}",
-    "dagger_electrum 1 0 {display:{Name:\"§cForbidden Dagger\"}}",
-    "spear_electrum 1 0 {display:{Name:\"§cForbidden Spear\"}}",
-    "pike_electrum 1 0 {display:{Name:\"§cForbidden Pike\"}}",
-    "throwing_axe_electrum 1 0 {display:{Name:\"§cForbidden Throwing Axe\"}}",
-    "battleaxe_electrum 1 0 {display:{Name:\"§cForbidden Battleaxe\"}}",
-    "glaive_electrum 1 0 {display:{Name:\"§cForbidden Glaive\"}}",
-    "longbow_electrum 1 0 {display:{Name:\"§cForbidden Longbow\"}}",
-    "mace_electrum 1 0 {display:{Name:\"§cForbidden Flanged Mace\"}}",
-    "javelin_electrum 1 0 {display:{Name:\"§cForbidden Javelin\"}}",
-    "katana_electrum 1 0 {display:{Name:\"§cForbidden Katana\"}}"
-];
-
-ancientcache.maxStackSize = 1;
-ancientcache.itemRightClick = function(stack, world, player, hand) {
-    if (world.isRemote()) { return "PASS"; }
-    var randomfac = world.random.nextInt(ancientCacheWeapons.length+1) as int;
-    if randomfac < ancientCacheWeapons.length {
-    	Commands.call("give @p spartanweaponry:"~ancientCacheWeapons[randomfac], player, world, false, true);
-    }
-    stack.shrink(1);
-    return "SUCCESS";
-};
-ancientcache.register();
 
 // animated brain
 val animated_brain = VanillaFactory.createItem("animated_brain");
@@ -224,57 +178,45 @@ sowing_scepter.maxStackSize = 1;
 sowing_scepter.maxDamage = 1024;
 sowing_scepter.register();
 
-// misc.
-val four_gems = VanillaFactory.createItem("four_gems");
-four_gems.register();
-val four_gem_ingots = VanillaFactory.createItem("four_gem_ingots");
-four_gem_ingots.register();
-val rice_paddy_dummy = VanillaFactory.createItem("rice_paddy_dummy");
-rice_paddy_dummy.register();
-val phos = VanillaFactory.createItem("phosphophyllite");
-phos.register();
-val coin1 = VanillaFactory.createItem("coinT1");
-coin1.register();
-val coin2 = VanillaFactory.createItem("coinT2");
-coin2.register();
-val coin3 = VanillaFactory.createItem("coinT3");
-coin3.register();
-val coin4 = VanillaFactory.createItem("coinT4");
-coin4.register();
-val pcoin = VanillaFactory.createItem("nethercoin");
-pcoin.register();
-val info = VanillaFactory.createItem("info");
-info.register();
-val clover4 = VanillaFactory.createItem("4leaf_clover");
-clover4.register();
-val clover5 = VanillaFactory.createItem("5leaf_clover");
-clover5.register();
-val spider_silk = VanillaFactory.createItem("spider_silk");
-spider_silk.register();
-val crafting_tools = VanillaFactory.createItem("crafting_tools");
-crafting_tools.register();
-val greasy_stem = VanillaFactory.createItem("greasy_stem");
-greasy_stem.register();
+// misc
+static generalItemNames as string[] = [
+    "coint1",
+    "coint2",
+    "coint3",
+    "coint4",
+    "nethercoin",
+    "four_gems",
+    "four_gem_ingots",
+    "phosphophyllite",
+    "4leaf_clover",
+    "5leaf_clover",
+    "spider_silk",
+    "greasy_stem",
+    "crafting_tools",
+    "info",
+    "rice_paddy_dummy"
+];
 
-// Soul Forged Steel artifacts
-val sfs1 = VanillaFactory.createItem("sfs_artifact");
-sfs1.register();
-val sfs2 = VanillaFactory.createItem("sfs_artifact1");
-sfs2.register();
-val sfs3 = VanillaFactory.createItem("sfs_artifact2");
-sfs3.register();
-val sfs4 = VanillaFactory.createItem("sfs_artifact3");
-sfs4.register();
-val sfs5 = VanillaFactory.createItem("sfs_artifact4");
-sfs5.register();
-val sfs6 = VanillaFactory.createItem("sfs_artifact5");
-sfs6.register();
-val sfs7 = VanillaFactory.createItem("sfs_artifact6");
-sfs7.register();
-val sfs8 = VanillaFactory.createItem("sfs_artifact7");
-sfs8.register();
-val sfs9 = VanillaFactory.createItem("sfs_artifact8");
-sfs9.register();
+for name in generalItemNames {
+    VanillaFactory.createItem(name).register();
+}
+
+// sfs
+static sfsArtifactNames as string[] = [
+    "sfs_artifact",
+    "sfs_artifact1",
+    "sfs_artifact2",
+    "sfs_artifact3",
+    "sfs_artifact4",
+    "sfs_artifact5",
+    "sfs_artifact6",
+    "sfs_artifact7",
+    "sfs_artifact8"
+];
+
+for name in sfsArtifactNames {
+    VanillaFactory.createItem(name).register();
+}
 
 // Steel artifacts
 val sa1 = VanillaFactory.createItem("steel_artifact");
@@ -293,12 +235,19 @@ val exorite = VanillaFactory.createItem("exorite_ingot");
 exorite.register();
 
 // Balancing ingredients
-val rags_l = VanillaFactory.createItem("tattered_hide");
-rags_l.register();
-val hide_m = VanillaFactory.createItem("monster_hide");
-hide_m.register();
-val unfired_totem_base = VanillaFactory.createItem("unfired_totem_base");
-unfired_totem_base.register();
+static miscItemBalancing as string[] = [
+    "tattered_hide",
+    "monster_hide",
+    "unfired_totem_base",
+    "redstuff",
+    "draff",
+    "fiery_sludge",
+    "ground_fiery_netherrack"
+];
+
+for name in miscItemBalancing {
+    VanillaFactory.createItem(name).register();
+}
 
 val cooking_kit = VanillaFactory.createItem("cooking_kit");
 cooking_kit.maxDamage = 420;
@@ -321,150 +270,130 @@ cooking_kit_master.maxDamage = 4200;
 cooking_kit_master.maxStackSize = 1;
 cooking_kit_master.register();
 
-val redstuff = VanillaFactory.createItem("redstuff");
-redstuff.register();
+static rawOreNames as string[] = [
+    "raw_tin",
+    "raw_copper",
+    "raw_iron",
+    "raw_silver",
+    "raw_gold",
+    "raw_gravitite",
+    "raw_viridium",
+    "raw_mythril"
+];
 
-val draff = VanillaFactory.createItem("draff");
-draff.register();
-
-VanillaFactory.createItem("fiery_sludge").register();
-VanillaFactory.createItem("ground_fiery_netherrack").register();
-
-// Raw Ores
-// raw_tin
-var raw_tin = VanillaFactory.createItem("raw_tin");
-raw_tin.register();
-
-// raw_copper
-var raw_copper = VanillaFactory.createItem("raw_copper");
-raw_copper.register();
-
-// raw_iron
-var raw_iron = VanillaFactory.createItem("raw_iron");
-raw_iron.register();
-
-// raw_silver
-var raw_silver = VanillaFactory.createItem("raw_silver");
-raw_silver.register();
-
-// raw_gold
-var raw_gold = VanillaFactory.createItem("raw_gold");
-raw_gold.register();
-
-// raw_gravitite
-var raw_gravitite = VanillaFactory.createItem("raw_gravitite");
-raw_gravitite.register();
-
-// raw_viridium
-var raw_viridium = VanillaFactory.createItem("raw_viridium");
-raw_viridium.register();
-
-// raw_mythril
-var raw_mythril = VanillaFactory.createItem("raw_mythril");
-raw_mythril.register();
+for name in rawOreNames {
+    VanillaFactory.createItem(name).register();
+}
 
 // Cut Gems
-val cutdiamond = VanillaFactory.createItem("pristine_diamond");
-cutdiamond.register();
+static gemNames as string[] = [
+    "pristine_diamond",
+    "suntouched_diamond",
+    "poisonetched_emerald",
+    "overgrown_emerald",
+    "fortified_ruby",
+    "earthen_ruby",
+    "waterlogged_sapphire",
+    "abyssal_sapphire",
+    "lucky_peridot",
+    "parity_peridot",
+    "flashfired_cincinnasite",
+    "corrupted_cincinnasite",
+    "fireetched_onyx",
+    "soulinfused_onyx",
+    "holy_zanite",
+    "electrified_zanite",
+    "voidseen_exorite",
+    "animated_exorite",
+    "draconium",
+    "faerite"
+];
 
-val cutdiamond2 = VanillaFactory.createItem("suntouched_diamond");
-cutdiamond2.register();
-
-val cutemerald = VanillaFactory.createItem("poisonetched_emerald");
-cutemerald.register();
-
-val cutemerald2 = VanillaFactory.createItem("overgrown_emerald");
-cutemerald2.register();
-
-val cutruby = VanillaFactory.createItem("fortified_ruby");
-cutruby.register();
-
-val cutruby2 = VanillaFactory.createItem("earthen_ruby");
-cutruby2.register();
-
-val cutsapphire = VanillaFactory.createItem("waterlogged_sapphire");
-cutsapphire.register();
-
-val cutsapphire2 = VanillaFactory.createItem("abyssal_sapphire");
-cutsapphire2.register();
-
-val cutperidot = VanillaFactory.createItem("lucky_peridot");
-cutperidot.register();
-
-val cutperidot2 = VanillaFactory.createItem("parity_peridot");
-cutperidot2.register();
-
-val cutcin = VanillaFactory.createItem("flashfired_cincinnasite");
-cutcin.register();
-
-val cutcin2 = VanillaFactory.createItem("corrupted_cincinnasite");
-cutcin2.register();
-
-val cutonyx1 = VanillaFactory.createItem("fireetched_onyx");
-cutonyx1.register();
-
-val cutonyx2 = VanillaFactory.createItem("soulinfused_onyx");
-cutonyx2.register();
-
-val cutzanite1 = VanillaFactory.createItem("holy_zanite");
-cutzanite1.register();
-
-val cutzanite2 = VanillaFactory.createItem("electrified_zanite");
-cutzanite2.register();
-
-val cutexorite = VanillaFactory.createItem("voidseen_exorite");
-cutexorite.register();
-
-val cutexorite2 = VanillaFactory.createItem("animated_exorite");
-cutexorite2.register();
-
-val cutcarminite = VanillaFactory.createItem("draconium");
-cutcarminite.register();
-
-val cutcarminite2 = VanillaFactory.createItem("faerite");
-cutcarminite2.register();
+for name in gemNames {
+    VanillaFactory.createItem(name).register();
+}
 
 // Bricks
-VanillaFactory.createItem("brick_coade").register();
-VanillaFactory.createItem("brick_end").register();
-VanillaFactory.createItem("brick_white").register();
-VanillaFactory.createItem("brick_red_granite").register();
-VanillaFactory.createItem("brick_black_granite").register();
-VanillaFactory.createItem("brick_rhyolite").register();
-VanillaFactory.createItem("brick_andesite").register();
-VanillaFactory.createItem("brick_gabbro").register();
-VanillaFactory.createItem("brick_basalt").register();
-VanillaFactory.createItem("brick_komatiite").register();
-VanillaFactory.createItem("brick_dacite").register();
-VanillaFactory.createItem("brick_gneiss").register();
-VanillaFactory.createItem("brick_eclogite").register();
-VanillaFactory.createItem("brick_marble").register();
-VanillaFactory.createItem("brick_quartzite").register();
-VanillaFactory.createItem("brick_blue_schist").register();
-VanillaFactory.createItem("brick_green_schist").register();
-VanillaFactory.createItem("brick_soapstone").register();
-VanillaFactory.createItem("brick_migmatite").register();
-VanillaFactory.createItem("brick_blue_slate").register();
-VanillaFactory.createItem("brick_green_slate").register();
-VanillaFactory.createItem("brick_purple_slate").register();
-VanillaFactory.createItem("brick_magicked").register();
-VanillaFactory.createItem("brick_serpentinite").register();
-VanillaFactory.createItem("brick_limestone").register();
-VanillaFactory.createItem("brick_chalk").register();
-VanillaFactory.createItem("brick_shale").register();
-VanillaFactory.createItem("brick_siltstone").register();
-VanillaFactory.createItem("brick_lignite").register();
-VanillaFactory.createItem("brick_dolomite").register();
-VanillaFactory.createItem("brick_greywacke").register();
-VanillaFactory.createItem("brick_chert").register();
-VanillaFactory.createItem("brick_brimstone").register();
-VanillaFactory.createItem("brick_permafrost").register();
-VanillaFactory.createItem("brick_dreadstone").register();
-VanillaFactory.createItem("brick_holystone").register();
-VanillaFactory.createItem("brick_sandstone").register();
-VanillaFactory.createItem("brick_red_sandstone").register();
-VanillaFactory.createItem("brick_soul_sandstone").register();
-VanillaFactory.createItem("brick_black_basalt").register();
+static brickNames as string[] = [
+    "brick_coade",
+    "brick_end",
+    "brick_white",
+    "brick_red_granite",
+    "brick_black_granite",
+    "brick_rhyolite",
+    "brick_andesite",
+    "brick_gabbro",
+    "brick_basalt",
+    "brick_komatiite",
+    "brick_dacite",
+    "brick_gneiss",
+    "brick_eclogite",
+    "brick_marble",
+    "brick_quartzite",
+    "brick_blue_schist",
+    "brick_green_schist",
+    "brick_soapstone",
+    "brick_migmatite",
+    "brick_blue_slate",
+    "brick_green_slate",
+    "brick_purple_slate",
+    "brick_magicked",
+    "brick_serpentinite",
+    "brick_limestone",
+    "brick_chalk",
+    "brick_shale",
+    "brick_siltstone",
+    "brick_lignite",
+    "brick_dolomite",
+    "brick_greywacke",
+    "brick_chert",
+    "brick_brimstone",
+    "brick_permafrost",
+    "brick_dreadstone",
+    "brick_holystone",
+    "brick_sandstone",
+    "brick_red_sandstone",
+    "brick_soul_sandstone",
+    "brick_black_basalt"
+];
+
+for name in brickNames {
+    VanillaFactory.createItem(name).register();
+}
+
+// Ludom Cards
+static cardNames as string[] = [
+    "01_lower_pillar",
+    "02_lower_chain",
+    "03_lower_crown",
+    "04_lower_sun",
+    "05_lower_great_moon",
+    "06_lower_evenstar",
+    "07_lower_crescent_moon",
+    "08_lower_fallen_droplet",
+    "09_upper_blind_monarch",
+    "10_upper_shapeshifter",
+    "11_upper_winged_flower",
+    "12_upper_headed_urn",
+    "13_upper_veiled_shadow",
+    "14_upper_imprisoned",
+    "15_upper_beheaded",
+    "16_upper_wandering_mind",
+    "17_upper_throne",
+    "18_upper_duel",
+    "19_upper_maw",
+    "20_upper_clover",
+    "21_upper_velunith",
+    "22_upper_clouded_wheel",
+    "23_upper_inverted_knife",
+    "24_upper_framed_hand"
+];
+
+for name in cardNames {
+    var card as Item = VanillaFactory.createItem(name);
+    card.maxStackSize = 1;
+    card.register();
+}
 
 // Peculiar items
 val heartofthefallen = VanillaFactory.createItem("heartofthefallen");
@@ -526,3 +455,42 @@ xp_tome_mundane.register();
 
 val xp_tome_arcane = VanillaFactory.createItem("xp_tome_arcane");
 xp_tome_arcane.register();
+
+// ancient cache
+var ancientcache = VanillaFactory.createItem("ancient_cache");
+
+static ancientCacheWeapons as string[] = [
+	"saber_electrum 1 0 {display:{Name:\"§cAnhelare's Tongue\"}}",
+	"throwing_knife_electrum 1 0 {display:{Name:\"§cForeck\"}}",
+	"halberd_electrum 1 0 {display:{Name:\"§cWingcutter\"}}",
+	"warhammer_electrum 1 0 {display:{Name:\"§cThe Handle\"}}",
+	"hammer_electrum 1 0 {display:{Name:\"§cThe Tenderizer\"}}",
+	"lance_electrum 1 0 {display:{Name:\"§cBarako War Lance\"}}",
+	"rapier_electrum 1 0 {display:{Name:\"§cThe Needle\"}}",
+	"greatsword_electrum 1 0 {display:{Name:\"§cOnyx Slayer Greatsword\"}}",
+	"longsword_electrum 1 0 {display:{Name:\"§cVoid's Howl\"}}",
+	"staff_electrum 1 0 {display:{Name:\"§cRu Yi Jin Gu Bang\"}}",
+    "boomerang_electrum 1 0 {display:{Name:\"§cThe 4th Whisper\"}}",
+    "dagger_electrum 1 0 {display:{Name:\"§cForbidden Dagger\"}}",
+    "spear_electrum 1 0 {display:{Name:\"§cForbidden Spear\"}}",
+    "pike_electrum 1 0 {display:{Name:\"§cForbidden Pike\"}}",
+    "throwing_axe_electrum 1 0 {display:{Name:\"§cForbidden Throwing Axe\"}}",
+    "battleaxe_electrum 1 0 {display:{Name:\"§cForbidden Battleaxe\"}}",
+    "glaive_electrum 1 0 {display:{Name:\"§cForbidden Glaive\"}}",
+    "longbow_electrum 1 0 {display:{Name:\"§cForbidden Longbow\"}}",
+    "mace_electrum 1 0 {display:{Name:\"§cForbidden Flanged Mace\"}}",
+    "javelin_electrum 1 0 {display:{Name:\"§cForbidden Javelin\"}}",
+    "katana_electrum 1 0 {display:{Name:\"§cForbidden Katana\"}}"
+];
+
+ancientcache.maxStackSize = 1;
+ancientcache.itemRightClick = function(stack, world, player, hand) {
+    if (world.isRemote()) { return "PASS"; }
+    var randomfac = world.random.nextInt(ancientCacheWeapons.length+1) as int;
+    if randomfac < ancientCacheWeapons.length {
+    	Commands.call("give @p spartanweaponry:"~ancientCacheWeapons[randomfac], player, world, false, true);
+    }
+    stack.shrink(1);
+    return "SUCCESS";
+};
+ancientcache.register();
