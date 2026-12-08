@@ -1,0 +1,13 @@
+{
+  "id": "mod_lavacow:strong_corrosive",
+  "effects": [
+    {
+      "potion": "mod_lavacow:corroded",
+      "level": 2,
+      "duration_min": 0.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 75
+}

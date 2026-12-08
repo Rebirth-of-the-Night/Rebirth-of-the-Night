@@ -1,3 +1,4 @@
+#reloadable
 #loader contenttweaker
 
 import mods.contenttweaker.VanillaFactory;
@@ -132,3 +133,38 @@ comfortable_undies.onWornTick = function(bauble, wearer) {
 };
 comfortable_undies.baubleType = "CHARM";
 comfortable_undies.register();
+
+var ludom_bundle = VanillaFactory.createBaubleItem("ludom_bundle");
+ludom_bundle.onWornTick = function(bauble, wearer) {
+    if(wearer instanceof IPlayer) {
+        var player as IPlayer = wearer;
+        if (!player.world.isRemote() && bauble.hasTag && player.world.getWorldTime() % 20 == 0 as long) {
+            if(bauble.tag.primo.asString() == "contenttweaker:01_lower_pillar"){//pillar
+                player.addPotionEffect(<potion:potioncontrol:primo_pillar>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.primo.asString() == "contenttweaker:03_lower_crown"){//crown
+                player.addPotionEffect(<potion:potioncontrol:primo_crown>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.primo.asString() == "contenttweaker:04_lower_sun" && !player.isPotionActive(<potion:potioncontrol:primo_cooldown>)){//sun
+                player.addPotionEffect(<potion:potioncontrol:primo_sun>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.primo.asString() == "contenttweaker:05_lower_great_moon"){//great moon
+                player.addPotionEffect(<potion:potioncontrol:primo_great_moon>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.primo.asString() == "contenttweaker:06_lower_evenstar"){//evenstar
+                player.addPotionEffect(<potion:potioncontrol:primo_evenstar>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.primo.asString() == "contenttweaker:07_lower_crescent_moon"){//crescent moon
+                player.addPotionEffect(<potion:potioncontrol:primo_crescent_moon>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.primo.asString() == "contenttweaker:08_lower_fallen_droplet" && !player.isPotionActive(<potion:potioncontrol:primo_cooldown>)){//fallen droplet
+                player.addPotionEffect(<potion:potioncontrol:primo_fallen_droplet>.makePotionEffect(210, 0));
+            }
+            else{
+                return;
+            }
+        } 
+    }
+};
+ludom_bundle.baubleType = "CHARM";
+ludom_bundle.register();

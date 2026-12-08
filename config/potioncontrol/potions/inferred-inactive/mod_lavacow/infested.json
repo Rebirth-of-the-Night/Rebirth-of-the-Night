@@ -1,0 +1,15 @@
+{
+  "id": "mod_lavacow:infested",
+  "isGood": false,
+  "milkRemovable": true,
+  "liquidColor": "#FFA28100",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.movementSpeed",
+      "modifierName": "mob_effect.mod_lavacow:infested",
+      "amount": -0.1,
+      "operation": 2,
+      "uuid": "19059d38-2bfb-4f91-9de3-e125b92b907e"
+    }
+  ]
+}

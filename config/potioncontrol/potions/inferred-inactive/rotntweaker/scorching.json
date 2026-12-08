@@ -1,0 +1,9 @@
+{
+  "id": "rotntweaker:scorching",
+  "isGood": true,
+  "isRepeating": true,
+  "repeatingPeriod": 30,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#FF4500"
+}

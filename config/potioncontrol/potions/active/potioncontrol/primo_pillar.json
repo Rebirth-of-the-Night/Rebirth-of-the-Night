@@ -1,0 +1,15 @@
+{
+  "id": "potioncontrol:primo_pillar",
+  "isGood": true,
+  "milkRemovable": false,
+  "liquidColor": "#352A27",
+  "attributeModifiers": [
+    {
+      "attribute": "potioncore.damageResistance",
+      "modifierName": "effect.pillar_resistance",
+      "amount": 0.25,
+      "operation": 2,
+      "uuid": "ff811111b-bd2c-4a8a-a8e1-16d95e2f4802"
+    }
+  ]
+}

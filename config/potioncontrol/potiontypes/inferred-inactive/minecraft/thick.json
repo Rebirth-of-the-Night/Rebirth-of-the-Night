@@ -1,0 +1,14 @@
+{
+  "id": "minecraft:thick",
+  "effects": [],
+  "brews_from": [
+    {
+      "from": "minecraft:water",
+      "reagent": "minecraft:glowstone_dust"
+    },
+    {
+      "from": "minecraft:water",
+      "reagent": "randomthings:glowingmushroom"
+    }
+  ]
+}

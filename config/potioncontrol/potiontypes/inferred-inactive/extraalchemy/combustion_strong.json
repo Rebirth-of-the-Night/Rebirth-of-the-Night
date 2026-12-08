@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:combustion_strong",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.combustion",
+      "level": 2,
+      "duration_min": 0.33333334,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 50
+}

@@ -1,0 +1,22 @@
+{
+  "id": "shotgunsandglitter:flash",
+  "isGood": false,
+  "milkRemovable": false,
+  "liquidColor": "#F4F4AB",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.followRange",
+      "modifierName": "shotgunsandglitter.potion.flash",
+      "amount": -1.0,
+      "operation": 1,
+      "uuid": "7107de5e-7ce8-4030-940e-514c5c182890"
+    },
+    {
+      "attribute": "generic.movementSpeed",
+      "modifierName": "shotgunsandglitter.potion.flash",
+      "amount": -0.15,
+      "operation": 2,
+      "uuid": "7107de5e-7ce8-4030-940e-514c1f182890"
+    }
+  ]
+}

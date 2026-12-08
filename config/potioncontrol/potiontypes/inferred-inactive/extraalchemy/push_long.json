@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:push_long",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.push",
+      "level": 1,
+      "duration_min": 2.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 300
+}

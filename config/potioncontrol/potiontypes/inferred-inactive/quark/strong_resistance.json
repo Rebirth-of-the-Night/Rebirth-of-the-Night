@@ -1,0 +1,23 @@
+{
+  "id": "quark:strong_resistance",
+  "effects": [
+    {
+      "potion": "minecraft:resistance",
+      "level": 2,
+      "duration_min": 1.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "quark:resistance",
+      "reagent": "minecraft:glowstone_dust"
+    },
+    {
+      "from": "quark:resistance",
+      "reagent": "randomthings:glowingmushroom"
+    }
+  ],
+  "tipped_arrow_duration": 225
+}

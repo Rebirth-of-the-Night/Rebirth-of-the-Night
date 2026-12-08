@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:sails_strong",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.sails",
+      "level": 2,
+      "duration_min": 0.8333333,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 125
+}

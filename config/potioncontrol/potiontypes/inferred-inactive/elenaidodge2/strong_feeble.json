@@ -1,0 +1,23 @@
+{
+  "id": "elenaidodge2:strong_feeble",
+  "effects": [
+    {
+      "potion": "elenaidodge2:feeble",
+      "level": 2,
+      "duration_min": 1.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "elenaidodge2:feeble",
+      "reagent": "minecraft:glowstone_dust"
+    },
+    {
+      "from": "elenaidodge2:feeble",
+      "reagent": "randomthings:glowingmushroom"
+    }
+  ],
+  "tipped_arrow_duration": 225
+}

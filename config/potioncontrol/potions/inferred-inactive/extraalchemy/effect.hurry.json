@@ -1,0 +1,9 @@
+{
+  "id": "extraalchemy:effect.hurry",
+  "isGood": true,
+  "isRepeating": true,
+  "repeatingPeriod": 3,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#8DC63F"
+}

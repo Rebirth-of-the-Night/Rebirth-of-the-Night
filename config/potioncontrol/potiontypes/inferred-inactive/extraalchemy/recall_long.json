@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:recall_long",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.recall",
+      "level": 1,
+      "duration_min": 1.3333334,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 200
+}

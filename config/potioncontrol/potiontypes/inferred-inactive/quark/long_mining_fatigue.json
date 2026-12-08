@@ -1,0 +1,23 @@
+{
+  "id": "quark:long_mining_fatigue",
+  "effects": [
+    {
+      "potion": "minecraft:mining_fatigue",
+      "level": 1,
+      "duration_min": 8.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "quark:long_haste",
+      "reagent": "minecraft:fermented_spider_eye"
+    },
+    {
+      "from": "quark:mining_fatigue",
+      "reagent": "minecraft:redstone"
+    }
+  ],
+  "tipped_arrow_duration": 1200
+}

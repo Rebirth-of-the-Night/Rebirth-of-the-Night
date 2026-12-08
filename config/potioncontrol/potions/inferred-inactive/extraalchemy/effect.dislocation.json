@@ -1,0 +1,9 @@
+{
+  "id": "extraalchemy:effect.dislocation",
+  "isGood": true,
+  "isRepeating": true,
+  "repeatingPeriod": 20,
+  "periodAmpModifier": 1,
+  "milkRemovable": true,
+  "liquidColor": "#9361B5"
+}

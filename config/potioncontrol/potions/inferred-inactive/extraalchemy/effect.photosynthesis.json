@@ -1,0 +1,9 @@
+{
+  "id": "extraalchemy:effect.photosynthesis",
+  "isGood": true,
+  "isRepeating": true,
+  "repeatingPeriod": 80,
+  "periodAmpModifier": 1,
+  "milkRemovable": true,
+  "liquidColor": "#BB00"
+}

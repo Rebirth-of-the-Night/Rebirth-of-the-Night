@@ -1,0 +1,13 @@
+{
+  "id": "ancientbeasts:long_potion_ghostly",
+  "effects": [
+    {
+      "potion": "ancientbeasts:ghostly",
+      "level": 1,
+      "duration_min": 0.16666667,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 25
+}

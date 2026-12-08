@@ -1,0 +1,23 @@
+{
+  "id": "minecraft:strong_poison",
+  "effects": [
+    {
+      "potion": "minecraft:poison",
+      "level": 2,
+      "duration_min": 0.36,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "minecraft:poison",
+      "reagent": "minecraft:glowstone_dust"
+    },
+    {
+      "from": "minecraft:poison",
+      "reagent": "randomthings:glowingmushroom"
+    }
+  ],
+  "tipped_arrow_duration": 54
+}

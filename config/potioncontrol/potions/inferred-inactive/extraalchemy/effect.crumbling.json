@@ -1,0 +1,9 @@
+{
+  "id": "extraalchemy:effect.crumbling",
+  "isGood": true,
+  "isRepeating": true,
+  "repeatingPeriod": 10,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#A18F58"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:dislocation_long",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.dislocation",
+      "level": 1,
+      "duration_min": 0.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 75
+}

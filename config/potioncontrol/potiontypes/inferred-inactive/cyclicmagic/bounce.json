@@ -1,0 +1,19 @@
+{
+  "id": "cyclicmagic:bounce",
+  "effects": [
+    {
+      "potion": "cyclicmagic:potion.bounce",
+      "level": 1,
+      "duration_min": 3.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "cyclicmagic:ender",
+      "reagent": "minecraft:slime_ball"
+    }
+  ],
+  "tipped_arrow_duration": 450
+}

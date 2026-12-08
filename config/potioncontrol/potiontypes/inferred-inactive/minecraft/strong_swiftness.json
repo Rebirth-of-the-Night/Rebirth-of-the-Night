@@ -1,0 +1,23 @@
+{
+  "id": "minecraft:strong_swiftness",
+  "effects": [
+    {
+      "potion": "minecraft:speed",
+      "level": 2,
+      "duration_min": 1.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "minecraft:swiftness",
+      "reagent": "minecraft:glowstone_dust"
+    },
+    {
+      "from": "minecraft:swiftness",
+      "reagent": "randomthings:glowingmushroom"
+    }
+  ],
+  "tipped_arrow_duration": 225
+}

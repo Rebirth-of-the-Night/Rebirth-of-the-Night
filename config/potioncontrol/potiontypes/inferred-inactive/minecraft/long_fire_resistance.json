@@ -1,0 +1,13 @@
+{
+  "id": "minecraft:long_fire_resistance",
+  "effects": [
+    {
+      "potion": "minecraft:fire_resistance",
+      "level": 3,
+      "duration_min": 8.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 1200
+}

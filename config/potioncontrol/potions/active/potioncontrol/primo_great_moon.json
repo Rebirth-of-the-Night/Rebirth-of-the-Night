@@ -1,0 +1,15 @@
+{
+  "id": "potioncontrol:primo_great_moon",
+  "isGood": true,
+  "milkRemovable": false,
+  "liquidColor": "#352A27",
+  "attributeModifiers": [
+    {
+        "attribute": "potioncore.magicDamage",
+        "modifierName": "effect.great_moon",
+        "amount": 0.45,
+        "operation": 2,
+        "uuid": "e79282f0-73e0-4241-8173-43a6546ee757"
+      }
+  ]
+}

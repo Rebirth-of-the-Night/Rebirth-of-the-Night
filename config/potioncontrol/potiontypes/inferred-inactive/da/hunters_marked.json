@@ -1,0 +1,13 @@
+{
+  "id": "da:hunters_marked",
+  "effects": [
+    {
+      "potion": "da:hunters_mark",
+      "level": 1,
+      "duration_min": 0.25,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 37
+}

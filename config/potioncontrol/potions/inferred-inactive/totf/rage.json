@@ -1,0 +1,15 @@
+{
+  "id": "totf:rage",
+  "isGood": true,
+  "milkRemovable": true,
+  "liquidColor": "#FF8A1F",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.movementSpeed",
+      "modifierName": "potion.totf:rage",
+      "amount": 0.2,
+      "operation": 2,
+      "uuid": "5e3b2d31-9e22-43b9-9f61-67e6e1afad6f"
+    }
+  ]
+}

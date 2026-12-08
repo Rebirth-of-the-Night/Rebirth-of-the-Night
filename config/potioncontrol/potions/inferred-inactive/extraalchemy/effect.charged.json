@@ -1,0 +1,7 @@
+{
+  "id": "extraalchemy:effect.charged",
+  "isGood": true,
+  "isInstant": true,
+  "milkRemovable": true,
+  "liquidColor": "#750094"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "da:fiery_respite",
+  "isGood": true,
+  "milkRemovable": true,
+  "liquidColor": "#0",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.attackSpeed",
+      "modifierName": "effect.da.fiery_respite",
+      "amount": 0.3,
+      "operation": 1,
+      "uuid": "096e0dfb-04ae-4095-0712-541010e093a7"
+    }
+  ]
+}

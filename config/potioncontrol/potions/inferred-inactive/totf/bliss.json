@@ -1,0 +1,9 @@
+{
+  "id": "totf:bliss",
+  "isGood": true,
+  "isRepeating": true,
+  "repeatingPeriod": 50,
+  "periodAmpModifier": 1,
+  "milkRemovable": true,
+  "liquidColor": "#F799E9"
+}

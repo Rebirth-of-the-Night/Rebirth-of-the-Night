@@ -1,0 +1,15 @@
+{
+  "id": "shotgunsandglitter:tranquilizer",
+  "isGood": false,
+  "milkRemovable": false,
+  "liquidColor": "#4E4E70",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.knockbackResistance",
+      "modifierName": "shotgunsandglitter.potion.tranquilizer",
+      "amount": 1.0,
+      "operation": 0,
+      "uuid": "f412c29c-0db3-11e6-b4dd-7cea70d5a8c7"
+    }
+  ]
+}

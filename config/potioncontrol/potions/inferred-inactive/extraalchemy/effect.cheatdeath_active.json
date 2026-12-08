@@ -1,0 +1,9 @@
+{
+  "id": "extraalchemy:effect.cheatdeath_active",
+  "isGood": false,
+  "isRepeating": true,
+  "repeatingPeriod": 9,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#0"
+}

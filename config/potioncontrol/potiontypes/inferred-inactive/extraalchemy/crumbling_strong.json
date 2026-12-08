@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:crumbling_strong",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.crumbling",
+      "level": 2,
+      "duration_min": 0.6666667,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 100
+}

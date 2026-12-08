@@ -1,0 +1,6 @@
+{
+  "id": "extraalchemy:effect.combustion",
+  "isGood": false,
+  "milkRemovable": true,
+  "liquidColor": "#F96501"
+}

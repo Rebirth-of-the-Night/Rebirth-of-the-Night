@@ -1,0 +1,22 @@
+{
+  "id": "da:golden_vow",
+  "isGood": true,
+  "milkRemovable": true,
+  "liquidColor": "#0",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.movementSpeed",
+      "modifierName": "effect.da.golden_vow",
+      "amount": 0.15,
+      "operation": 1,
+      "uuid": "054e0dfb-67ae-5093-1029-831010e209a0"
+    },
+    {
+      "attribute": "generic.attackDamage",
+      "modifierName": "effect.da.golden_vow",
+      "amount": 3.0,
+      "operation": 0,
+      "uuid": "901e0dfb-90ae-3094-0012-831010e049a7"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "mod_lavacow:strong_infestation",
+  "effects": [
+    {
+      "potion": "mod_lavacow:infested",
+      "level": 2,
+      "duration_min": 1.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 225
+}

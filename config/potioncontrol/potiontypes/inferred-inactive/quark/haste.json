@@ -1,0 +1,19 @@
+{
+  "id": "quark:haste",
+  "effects": [
+    {
+      "potion": "minecraft:haste",
+      "level": 1,
+      "duration_min": 3.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "minecraft:awkward",
+      "reagent": "minecraft:prismarine_crystals"
+    }
+  ],
+  "tipped_arrow_duration": 450
+}

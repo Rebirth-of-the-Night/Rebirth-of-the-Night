@@ -1,0 +1,29 @@
+{
+  "id": "rlmixins:encumbered",
+  "isGood": false,
+  "milkRemovable": true,
+  "liquidColor": "#785821",
+  "attributeModifiers": [
+    {
+      "attribute": "potioncore.digSpeed",
+      "modifierName": "effects.rlmixins.encumbered",
+      "amount": -0.1,
+      "operation": 2,
+      "uuid": "8f12b2ba-2079-4402-9091-a5bb3d9718c6"
+    },
+    {
+      "attribute": "generic.movementSpeed",
+      "modifierName": "effects.rlmixins.encumbered",
+      "amount": -0.05,
+      "operation": 2,
+      "uuid": "97042b81-d029-4ea5-b8c6-82442e2862bf"
+    },
+    {
+      "attribute": "generic.attackSpeed",
+      "modifierName": "effects.rlmixins.encumbered",
+      "amount": -0.15,
+      "operation": 2,
+      "uuid": "221441b2-5002-4e0a-a2d5-b43e021298df"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:magnetism_strong",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.magnetism",
+      "level": 2,
+      "duration_min": 2.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 300
+}

@@ -1,0 +1,9 @@
+{
+  "id": "rotntweaker:freezing",
+  "isGood": true,
+  "isRepeating": true,
+  "repeatingPeriod": 40,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#429E9D"
+}

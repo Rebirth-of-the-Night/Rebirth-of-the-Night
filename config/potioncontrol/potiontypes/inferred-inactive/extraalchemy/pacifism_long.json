@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:pacifism_long",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.pacifism",
+      "level": 1,
+      "duration_min": 0.6666667,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 100
+}

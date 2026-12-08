@@ -1,0 +1,9 @@
+{
+  "id": "adpother:respirator_effect",
+  "isGood": true,
+  "isRepeating": true,
+  "repeatingPeriod": 5,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#FF4C4C4C"
+}

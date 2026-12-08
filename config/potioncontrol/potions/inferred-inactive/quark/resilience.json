@@ -1,0 +1,15 @@
+{
+  "id": "quark:resilience",
+  "isGood": true,
+  "milkRemovable": true,
+  "liquidColor": "#5B1A04",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.knockbackResistance",
+      "modifierName": "quark.potion.resilience.name",
+      "amount": 0.5,
+      "operation": 0,
+      "uuid": "0cb68666-1b17-42b3-82c0-28412d6c0b22"
+    }
+  ]
+}
