@@ -7,6 +7,7 @@ import crafttweaker.player.IPlayer;
 import crafttweaker.entity.IEntityLivingBase;
 import mods.contenttweaker.Random;
 import crafttweaker.events.IEventManager;
+import crafttweaker.item.WeightedItemStack;
 import mods.ctintegration.baubles.IBaubleInventory;
 
 
@@ -193,6 +194,20 @@ events.onEntityLivingDeathDrops(function(event as crafttweaker.event.EntityLivin
                 event.addItem(<contenttweaker:vis_speck>);
             }
         }
+    }
+});
+
+events.onBlockHarvestDrops(function(event as crafttweaker.event.BlockHarvestDropsEvent){
+    var player = event.player;
+    if(!player.world.isRemote() && player.isBaubleEquipped(<contenttweaker:ludom_bundle>) != -1 && player.isPotionActive(<potion:potioncontrol:primo_crown>)){
+        print("hiii");
+        var drops = event.drops as WeightedItemStack[];
+        for i in 0 to drops.length{
+            var drop = drops[i].stack;
+            var chance = drops[i].chance;
+            drops[i] = (drop*2).weight(chance);
+        }
+        event.drops = drops;
     }
 });
 
