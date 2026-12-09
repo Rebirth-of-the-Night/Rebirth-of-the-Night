@@ -70,7 +70,7 @@ static curseDescriptions as string[string] = {
 recipes.addShaped("bundledLudom",<contenttweaker:ludom_bundle>,
     [
         [ingredient1.marked("blessing"),ingredient2.marked("primo"),ingredient3.marked("curse")],
-        [<ore:string>,null,null],
+        [<ore:string>,<contenttweaker:vis_speck>,null],
         [null,null,null]
     ],
     function(out, ins, cInfo){
@@ -214,6 +214,5 @@ events.onBlockHarvestDrops(function(event as crafttweaker.event.BlockHarvestDrop
         }
     }
 });
-
 
 //ideas for other primos - deaths dance effect, effect that activates the blessing in addition to the curse of the second movement (needs secondary effect, most likely)

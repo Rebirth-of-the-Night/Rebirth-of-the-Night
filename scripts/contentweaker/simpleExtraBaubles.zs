@@ -167,4 +167,13 @@ ludom_bundle.onWornTick = function(bauble, wearer) {
     }
 };
 ludom_bundle.baubleType = "CHARM";
+ludom_bundle.maxStackSize = 1;
+ludom_bundle.itemRightClick = function(stack, world, player, hand) {
+    if (world.isRemote()) { return "PASS"; }
+    Commands.call("give @p "~stack.tag.primo.asString(), player, world, false, true);
+    Commands.call("give @p "~stack.tag.blessing.asString(), player, world, false, true);
+    Commands.call("give @p "~stack.tag.curse.asString(), player, world, false, true);
+    stack.shrink(1);
+    return "SUCCESS";
+};
 ludom_bundle.register();
