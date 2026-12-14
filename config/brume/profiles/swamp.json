@@ -1,0 +1,15 @@
+{
+  "biomes": [
+    "minecraft:swampland",
+    "minecraft:mutated_swampland",
+    "type:SWAMP"
+  ],
+  "color": "#99A592",
+  "night_color": "#171A16",
+  "density": 0.11,
+  "haze": 0.35,
+  "height_mode": "fixed",
+  "height": 13,
+  "rain_multiplier": 1.3,
+  "dawn_multiplier": 1.5
+}

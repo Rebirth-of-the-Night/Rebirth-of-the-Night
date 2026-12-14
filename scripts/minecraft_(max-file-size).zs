@@ -397,8 +397,8 @@ recipes.addShaped("minecraft_rabbit_stew_from_mushroom", <minecraft:rabbit_stew>
 
 recipes.removeByRecipeName("minecraft:painting");
 recipes.removeByRecipeName("animania:painting");
-recipes.addShapeless("rotn_painting",<minecraft:painting>,[
-    <betterwithmods:material:4>,<earthworks:item_timber>
+recipes.addShapeless("rotn_painting", <minecraft:painting>, [
+    <betterwithmods:material:4>, <earthworks:item_timber>, <contenttweaker:seed_oil>.transformReplace(<minecraft:glass_bottle>)
 ]);
 recipes.removeByRecipeName("minecraft:cake");
 recipes.removeByRecipeName("minecraft:purple_shulker_box");

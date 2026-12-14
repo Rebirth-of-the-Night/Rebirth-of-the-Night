@@ -31,8 +31,8 @@
       height: [ 63, 126 ]
       checkSurface: false
       directions: down
-      chance: 0.3
-      count: 5
+      chance: 0.25
+      count: 2
       offset: [ 0, 0, 0 ]
       noise: {
         frequency: 0.04

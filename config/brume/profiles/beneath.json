@@ -1,0 +1,10 @@
+{
+  "biomes": [
+    "beneath:the_beneath"
+  ],
+  "color": "#8B0000",
+  "density": 0.04,
+  "haze": 0.2,
+  "height_mode": "absolute",
+  "top_y": 28
+}

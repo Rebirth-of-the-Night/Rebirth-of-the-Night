@@ -1,0 +1,20 @@
+{
+  "biomes": [
+    "minecraft:roofed_forest"
+  ],
+  "color": "#a8bab3",
+  "night_color": "#68646b",
+  "density": 0.15,
+  "haze": 0.1,
+  "height_mode": "fixed",
+  "height": 2,
+  "rain_multiplier": 0.1,
+  "dawn_multiplier": 1.6,
+  "sun_glow": 0.1,
+  "time_curve": {
+    "21000": 0,
+    "23000": 1,
+    "0": 1,
+    "5000": 0
+  }
+}
