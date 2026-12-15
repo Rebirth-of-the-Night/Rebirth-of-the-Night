@@ -5,6 +5,21 @@ import crafttweaker.data.IData;
 import crafttweaker.oredict.IOreDict;
 import crafttweaker.oredict.IOreDictEntry;
 
+val ingotCopper = <ore:ingotCopper>;
+ingotCopper.remove(<iceandfire:copper_ingot>);
+val nuggetCopper = <ore:nuggetCopper>;
+nuggetCopper.remove(<iceandfire:copper_nugget>);
+val ingotIron = <ore:ingotIron>;
+ingotIron.add(<contenttweaker:material_part:49>);
+val ingotCrucibleSteel = <ore:ingotCrucibleSteel>;
+ingotCrucibleSteel.add(<dungeontactics:steel_ingot>);
+val ingotEndorium = <ore:ingotEndorium>;
+ingotEndorium.add(<endreborn:item_ingot_endorium>);
+val ingotGarsen = <ore:ingotGarsen>;
+ingotGarsen.add(<da:knight_ingot>);
+val ingotSoulforgedSteel = <ore:ingotSoulforgedSteel>;
+ingotSoulforgedSteel.add(<betterwithmods:material:14>);
+
 <ore:sourceCopper>.addItems([<contenttweaker:raw_copper>,<simpleores:copper_ingot>]);
 <ore:sourceCopper>.addAll(<ore:oreCopper>);
 <ore:sourceTin>.addItems([<contenttweaker:raw_tin>,<simpleores:tin_ingot>]);
@@ -22,12 +37,30 @@ import crafttweaker.oredict.IOreDictEntry;
 <ore:sourceEndorium>.add(<endreborn:item_ingot_endorium>);
 <ore:sourceBronze>.addAll(<ore:ingotBronze>);
 <ore:sourceBrass>.addAll(<ore:ingotBrass>);
+<ore:sourceGarsen>.add(<da:knight_shard>);
 
 val rock_dictionary = <ore:rock>;
 rock_dictionary.remove([<pyrotech_compat:rock_sedimentary_sand:11>,<pyrotech_compat:rock_sedimentary_sand:12>,<pyrotech_compat:rock_metamorphic_sand:15>,<pyrotech_compat:rock_metamorphic_sand:14>,<pyrotech_compat:rock_metamorphic_sand:13>,<pyrotech_compat:rock_metamorphic_sand:12>,<pyrotech_compat:rock_metamorphic_sand:11>,<pyrotech_compat:rock_metamorphic_sand:10>,<pyrotech_compat:rock_metamorphic_sand:9>,<pyrotech_compat:rock_igneous_sand:15>,<pyrotech_compat:rock_igneous_sand:14>,<pyrotech_compat:rock_igneous_sand:13>,<pyrotech_compat:rock_igneous_sand:12>,<pyrotech_compat:rock_igneous_sand:11>,<pyrotech_compat:rock_igneous_sand:10>,<pyrotech_compat:rock_igneous_sand:8>,<pyrotech:rock:1>,<pyrotech:rock:2>,<pyrotech:rock:3>,<pyrotech_compat:rock_netherrack>,<pyrotech_compat:rock_sedimentary_sand:15>]);
 
+val dye = <ore:dye>;
+dye.addItems([<biomesoplenty:blue_dye>,<biomesoplenty:brown_dye>,<biomesoplenty:green_dye>,<biomesoplenty:white_dye>,<biomesoplenty:black_dye>]);
+dye.remove(<minecraft:dye>,<minecraft:dye:3>,<minecraft:dye:4>);
+
+val dyeBrown = <ore:dyeBrown>;
+dyeBrown.remove(<betterwithmods:material:5>);
+dyeBrown.remove(<minecraft:dye:3>);
+
 val dyeBlack = <ore:dyeBlack>;
 dyeBlack.remove(<netherex:wither_dust>);
+dyeBlack.remove(<minecraft:dye>);
+
+val dyeBlue = <ore:dyeBlue>;
+dyeBlue.remove(<minecraft:dye:4>);
+
+val fabricSoft = <ore:fabricBoltSoft>;
+fabricSoft.addItems([<textiles:spindle:1>,<textiles:spindle:2>,<textiles:spindle:3>,<textiles:spindle:4>,<textiles:spindle:5>,<textiles:spindle:6>,<textiles:spindle:7>,<textiles:spindle:8>,<textiles:spindle:9>,<textiles:spindle:10>,<textiles:spindle:11>,<textiles:spindle:12>,<textiles:spindle:13>,<textiles:spindle:14>,<textiles:spindle:15>,<textiles:spindle:16>]);
+val fabricSturdy = <ore:fabricBoltSturdy>;
+fabricSturdy.addItems([<textiles:spindle>,<textiles:spindle:17>]);
 
 val boneWithered = <ore:boneWithered>;
 boneWithered.remove(<netherex:wither_bone>);
@@ -35,12 +68,6 @@ boneWithered.remove(<netherex:wither_bone>);
 val stone = <ore:stone>;
 stone.add(<aether_legacy:holystone>);
 stone.add(<contenttweaker:serpentinite>);
-
-val ingotEndorium = <ore:ingotEndorium>;
-ingotEndorium.add(<endreborn:item_ingot_endorium>);
-
-val ingotSoulforgedSteel = <ore:ingotSoulforgedSteel>;
-ingotSoulforgedSteel.add(<betterwithmods:material:14>);
 
 // the oredict for recipes where there are only vanilla variants
 // use this for oak, default other non-vanilla variants to this as well
@@ -116,14 +143,16 @@ rawOreGravitite.add(<contenttweaker:raw_gravitite>);
 val rawOreViridium = <ore:rawOreViridium>;
 rawOreViridium.add(<contenttweaker:raw_viridium>);
 
+val rawOreGarsen = <ore:rawOreGarsen>;
+rawOreGarsen.add(<da:knight_shard>);
+
 val rawOreMythril = <ore:rawOreMythril>;
 rawOreMythril.add(<contenttweaker:raw_mythril>);
 
 val rawOreWrought = <ore:rawOreWrought>;
 rawOreWrought.add(<contenttweaker:material_part:52>);
 
-val ironIngot = <ore:ingotIron>;
-ironIngot.add(<contenttweaker:material_part:49>);
+
 
 
 val buckets = <ore:bucket>;
@@ -159,7 +188,6 @@ stoneWOHolystone.remove(<aether_legacy:holystone>);
 
 <ore:plankWood>.add(<aether_legacy:skyroot_plank>);
 <ore:sand>.add(<minecraft:sand:1>);
-<ore:ingotCrucibleSteel>.add(<dungeontactics:steel_ingot>);
 <ore:hardReed>.addItems([<biomesoplenty:bamboo>,<minecraft:reeds>,<betternether:nether_reed>]);
 <ore:hollowReed>.addItems([<biomesoplenty:bamboo>,<biomesoplenty:plant_1:8>,<futuremc:bamboo>]);
 <ore:listAllmilk>.addItems([<aether_legacy:skyroot_bucket:4>]);
@@ -192,8 +220,6 @@ farmland.add(
 
 <ore:pileDirt>.addItems([<contenttweaker:silty_dirt_pile>,<contenttweaker:loamy_dirt_pile>,<contenttweaker:sandy_dirt_pile>,<contenttweaker:aether_dirt_pile>]);
 
-<ore:dye>.addItems([<biomesoplenty:blue_dye>,<biomesoplenty:brown_dye>,<biomesoplenty:green_dye>,<biomesoplenty:white_dye>,<biomesoplenty:black_dye>]);
-
 <ore:blockGlass>.addItems([<iceandfire:myrmex_desert_resin_glass>,<iceandfire:myrmex_jungle_resin_glass>,<betternether:quartz_glass>,<betternether:quartz_glass_framed>,<betternether:quartz_stained_glass:*>,<betternether:quartz_stained_glass_framed:*>,<dungeontactics:dungeon_glass>,<quark:framed_glass>,<sereneseasons:greenhouse_glass>,<twilightforest:auroralized_glass>]);
 
 <ore:grass>.addItems([<minecraft:grass_path>,<aether_legacy:aether_grass>,<aether_legacy:enchanted_aether_grass>,<betterwithaddons:extra_grass:0>,<betterwithaddons:extra_grass:1>,<betterwithaddons:extra_grass:2>,<betterwithaddons:extra_grass:3>,<biomesoplenty:grass:1>,<biomesoplenty:grass:2>,<biomesoplenty:grass:3>,<biomesoplenty:grass:4>,<biomesoplenty:grass:5>,<biomesoplenty:grass:6>,<biomesoplenty:grass:7>,<biomesoplenty:grass:8>,<biomesoplenty:grass_path:0>,<stygian:endgrass>]);
@@ -213,9 +239,6 @@ farmland.add(
 
 val dirt = <ore:dirt>;
 dirt.addItems([<biomesoplenty:dirt:1>,<biomesoplenty:dirt:2>,<aether_legacy:aether_dirt>,<minecraft:dirt:1>,<biomesoplenty:dirt:8>,<biomesoplenty:dirt:10>,<biomesoplenty:dirt:9>]);
-
-val brown = <ore:dyeBrown>;
-brown.remove(<betterwithmods:material:5>);
 
 <ore:blockCharcoal>.add(<pyrotech:charcoal_block>);
 
@@ -347,9 +370,6 @@ hellfireIngot.addAll(<ore:ingotConcentratedHellfire>);
 val arrowSfS = <ore:arrowSoulforgedSteel>;
 arrowSfS.remove(<betterwithmods:material:43>);
 arrowSfS.add(<betterwithaddons:material:0>);
-
-val gearBrass = <ore:gearBrass>;
-gearBrass.remove(<railcraft:gear>);
 
 val bamboo = <ore:cropBamboo>;
 bamboo.add(<biomesoplenty:bamboo>);
@@ -525,11 +545,14 @@ glassShards.add(<quark:glass_shards:*>);
 val water = <ore:listAllwater>;
 water.addItems([<pyrotech:bucket_wood>.withTag({fluids: {FluidName: "water", Amount: 1000}}),<pyrotech:bucket_clay>.withTag({fluids: {FluidName: "water", Amount: 1000}}),<pyrotech:bucket_stone>.withTag({fluids: {FluidName: "water", Amount: 1000}}),<aether_legacy:skyroot_bucket:1>]);
 
-val smallKnife = <ore:smallKnife>;
-smallKnife.addItems([<animania:carving_knife:*>,<spartanweaponry:dagger_iron:*>,<spartanweaponry:dagger_bronze:*>,<spartanweaponry:dagger_gold:*>,<spartanweaponry:dagger_silver:*>,<spartanweaponry:dagger_diamond:*>,<spartancompat:dagger_holystone:*>,<spartancompat:dagger_zanite:*>,<spartancompat:dagger_gravitite:*>,<spartancompat:dagger_adamantium:*>,<spartanfire:dagger_dragonbone:*>,<spartanfire:dagger_fire_dragonbone:*>,<spartanfire:dagger_ice_dragonbone:*>,<spartanfire:dagger_jungle:*>,<spartanfire:dagger_desert:*>,<spartanfire:dagger_jungle_venom:*>,<spartanfire:dagger_desert_venom:*>,<spartanfire:dagger_ice_dragonsteel:*>,<spartanfire:dagger_fire_dragonsteel:*>,<mod_lavacow:famine:*>,<iceandfire:stymphalian_bird_dagger:*>]);
+val smallKnife = <ore:smallKnife>; //for cooking or whittling
+smallKnife.addItems([<animania:carving_knife:*>,<dungeontactics:bone_knife:*>,<dungeontactics:iron_knife:*>,<dungeontactics:steel_knife:*>]);
+
+val largeKnife = <ore:largeKnife>; //fully for combat
+largeKnife.addItems([<backstab:wood_dagger:*>,<backstab:stone_dagger:*>,<backstab:iron_dagger:*>,<backstab:diamond_dagger:*>,<backstab:gold_dagger:*>]);
 
 val cuttingImplement = <ore:cuttingImplement>;
-cuttingImplement.addItems([<contenttweaker:cooking_kit>,<contenttweaker:cooking_kit_quality>,<contenttweaker:cooking_kit_elite>,<contenttweaker:cooking_kit_premium>,<contenttweaker:cooking_kit_master>]);
+cuttingImplement.addItems([<contenttweaker:cooking_kit:*>,<contenttweaker:cooking_kit_quality:*>,<contenttweaker:cooking_kit_elite:*>,<contenttweaker:cooking_kit_premium:*>,<contenttweaker:cooking_kit_master:*>]);
 cuttingImplement.addAll(<ore:smallKnife>);
 
 val nitrogen = <ore:mulchNitrogen>;

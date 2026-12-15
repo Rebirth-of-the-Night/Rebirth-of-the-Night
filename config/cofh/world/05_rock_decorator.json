@@ -1421,7 +1421,8 @@
 					"biomesoplenty:grass",
 					"undergroundbiomes:sedimentary_stone",
 					"undergroundbiomes:metamorphic_stone",
-					"undergroundbiomes:igneous_stone"
+					"undergroundbiomes:igneous_stone",
+					"biomesoplenty:grass"
 				],
 				"cluster-size": 3
 			},
@@ -1431,7 +1432,8 @@
 				"biomesoplenty:grass",
 				"undergroundbiomes:sedimentary_stone",
 				"undergroundbiomes:metamorphic_stone",
-				"undergroundbiomes:igneous_stone"
+				"undergroundbiomes:igneous_stone",
+				"biomesoplenty:grass"
 			],
 			"cluster-count": 15,
 			"chunk-chance": 1,
