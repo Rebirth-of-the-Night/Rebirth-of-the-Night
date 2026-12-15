@@ -1,0 +1,20 @@
+{
+  "biomes": [
+    "biomesoplenty:ominous_woods"
+  ],
+  "color": "#a69dab",
+  "night_color": "#68646b",
+  "density": 0.45,
+  "haze": 0.15,
+  "height_mode": "fixed",
+  "height": 1,
+  "rain_multiplier": 1.4,
+  "dawn_multiplier": 1.6,
+  "sun_glow": 0.1,
+  "time_curve": {
+    "16000": 0,
+    "23000": 1,
+    "0": 1,
+    "10000": 0
+  }
+}

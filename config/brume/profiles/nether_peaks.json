@@ -1,0 +1,14 @@
+{
+  "biomes": [
+    "minecraft:hell",
+	"biomesoplenty:phantasmagoric_inferno",
+	"biomesoplenty:visceral_heap",
+	"biomesoplenty:corrupted_sands",
+	"netherex:torrid_wasteland"
+  ],
+  "color": "#D6333D",
+  "density": 0.48,
+  "haze": 0.5,
+  "height_mode": "absolute",
+  "top_y": 135
+}

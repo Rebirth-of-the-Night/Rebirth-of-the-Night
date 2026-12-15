@@ -1,0 +1,10 @@
+{
+  "biomes": [
+    "type:CAVE"
+  ],
+  "color": "#9C9AA8",
+  "density": 0.06,
+  "haze": 0.4,
+  "height_mode": "cave",
+  "height": 7
+}

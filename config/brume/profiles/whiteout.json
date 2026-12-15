@@ -1,0 +1,16 @@
+{
+  "biomes": [
+    "biomesoplenty:snowy_tundra",
+    "minecraft:ice_flats",
+    "minecraft:mutated_ice_flats",
+	"biomesoplenty:alps_foothills"
+  ],
+  "color": "#ffffff",
+  "night_color": "#ffffff",
+  "density": 0.01,
+  "haze": 0.25,
+  "height_mode": "absolute",
+  "top_y": 120,
+  "rain_multiplier": 25.0,
+  "dawn_multiplier": 5.0
+}

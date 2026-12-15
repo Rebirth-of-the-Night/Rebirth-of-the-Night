@@ -1,0 +1,137 @@
+{
+  enabled: true
+  dimensions: [ -1 ]
+  replaceableBlocks: [ "air", "netherrack", "netherex:fiery_netherrack" ]
+  replaceDecorators: true
+  biomes: {
+    names: [
+      "minecraft:hell",
+      "biomesoplenty:phantasmagoric_inferno",
+      "biomesoplenty:visceral_heap",
+      "biomesoplenty:corrupted_sands",
+      "netherex:torrid_wasteland",
+      "netherex:fungi_forest"
+    ]
+  }
+  caverns: [
+    ### nether pillars
+    {
+      height: [ 128, 253 ]
+      resolution: 4
+      ceiling: { dummy: true, range: [ 0, 2 ] }
+      floor: { dummy: true, range: [ 0, 2 ] }
+      generators: [
+        {
+          seed: 77
+          type: SimplexFractal
+          octaves: 3
+          lacunarity: 2.2
+          gain: 0.55
+          interp: Hermite
+          frequency: 0.0055
+          stretch: 20
+          perturb: true
+          perturbAmp: 23
+          perturbFreq: 0.032
+          threshold: [ -1, -0.52 ]
+        }
+      ]
+      wallDecorators: [
+        # lava from pillars (keep minimal on this scale)
+        {
+          states: minecraft:flowing_lava
+          matchers: [ "minecraft:netherrack" ]
+          directions: [ "side" ]
+          placement: embed
+          height: [ 185, 225 ]
+          integrity: 0.00015
+        }
+        # true gold
+        {
+          states: betternether:cincinnasite_ore
+          matchers: [ "minecraft:netherrack" ]
+          directions: [ "all" ]
+          placement: embed
+          height: [ 128, 253 ]
+          integrity: 0.0015
+        }
+        # ferrought
+        {
+          states: contenttweaker:ferrought_flesh_deposit
+          matchers: [ "minecraft:netherrack" ]
+          directions: [ "all" ]
+          placement: embed
+          height: [ 128, 253 ]
+          integrity: 0.00050
+        }
+        # onyx
+        {
+          states: contenttweaker:dormant_onyx
+          matchers: [ "minecraft:netherrack" ]
+          directions: [ "all" ]
+          placement: embed
+          height: [ 128, 253 ]
+          integrity: 0.00015
+        }
+      ]
+    }
+    ### nether buttes
+    {
+      height: [ 128, 180 ]
+      resolution: 4
+      ceiling: {
+        seed: 144
+        type: SimplexFractal
+        cache: true
+        frequency: 0.035
+        octaves: 3
+        gain: 0.45
+        range: [ -40, 0 ]
+      }
+      floor: { dummy: true, range: [ 0, 2 ] }
+      generators: [
+        {
+          seed: 144
+          type: SimplexFractal
+          octaves: 3
+          lacunarity: 2
+          gain: 0.45
+          interp: Quintic
+          frequency: 0.0072
+          stretch: 35
+          perturb: true
+          perturbAmp: 14
+          perturbFreq: 0.022
+          threshold: [ -1, -0.48 ]
+        }
+      ]
+    }
+  ]
+  caveBlocks: [
+    {
+      states: minecraft:netherrack
+      height: [ 128, 253 ]
+    }
+  ]
+  ### [WIP PUT FITTING STRUCTURES HERE VVV]
+  # dwarven tower 1
+  structures: [
+    {
+      name: dwarven_tower_1
+      height: [ 140, 182 ]
+      count: 6
+      chance: 0.21
+      directions: [ "down" ]
+      matchers: [ "minecraft:netherrack" ]
+      rotateRandomly: true
+      offset: [ 0, -1, 0 ]
+      solidChecks: [
+        [ 1, -1, 1 ], [ -1, -1, 1 ]
+        [ 1, -1, -1 ], [ -1, -1, -1 ]
+      ]
+      airChecks: [
+        [ 0, 8, 0 ]
+      ]
+    }
+  ]
+}
