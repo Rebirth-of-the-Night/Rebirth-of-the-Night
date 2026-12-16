@@ -244,7 +244,10 @@ static miscItemBalancing as string[] = [
     "redstuff",
     "draff",
     "fiery_sludge",
-    "ground_fiery_netherrack"
+    "ground_fiery_netherrack",
+	"hide_tiny_scraped",
+	"hide_tiny_tanned",
+	"leather_tiny"
 ];
 
 for name in miscItemBalancing {
@@ -318,7 +321,6 @@ for name in gemNames {
 
 // Bricks
 static brickNames as string[] = [
-    "brick_coade",
     "brick_end",
     "brick_white",
     "brick_red_granite",

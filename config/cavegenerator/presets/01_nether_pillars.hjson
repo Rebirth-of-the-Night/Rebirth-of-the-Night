@@ -5,12 +5,12 @@
   replaceDecorators: true
   biomes: {
     names: [
-      "minecraft:hell",
-      "biomesoplenty:phantasmagoric_inferno",
-      "biomesoplenty:visceral_heap",
-      "biomesoplenty:corrupted_sands",
-      "netherex:torrid_wasteland",
-      "netherex:fungi_forest"
+      minecraft:hell
+      biomesoplenty:phantasmagoric_inferno
+      biomesoplenty:visceral_heap
+      biomesoplenty:corrupted_sands
+      netherex:torrid_wasteland
+      netherex:fungi_forest
     ]
   }
   caverns: [
