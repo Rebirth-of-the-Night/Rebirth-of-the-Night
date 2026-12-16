@@ -1,0 +1,9 @@
+{
+  "id": "rustic:blazing_trail",
+  "isGood": true,
+  "isRepeating": true,
+  "repeatingPeriod": 10,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#FF6A00"
+}

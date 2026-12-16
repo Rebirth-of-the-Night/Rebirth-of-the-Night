@@ -1,0 +1,14 @@
+{
+  "id": "aether_legacy:inebriation",
+  "isGood": false,
+  "milkRemovable": false,
+  "curativeItems": [
+    {
+      "item": "aether_legacy:skyroot_bucket"
+    },
+    {
+      "item": "aether_legacy:white_apple"
+    }
+  ],
+  "liquidColor": "#51297B"
+}

@@ -31,7 +31,6 @@ recipes.removeByRecipeName("ceramics:uncrafting/unfired_clay_extension");
 JEI.hideCategory("artisanworktables_mage_worktable");
 JEI.hideCategory("artisanworktables_potter_worktable");
 JEI.hideCategory("artisanworktables_potter_workstation");
-JEI.hideCategory("artisanworkstumps_mage");
 
 recipes.addShaped("wares_table", <artisanworkstumps:workstump_potter>,
  [[null,<minecraft:stone_pressure_plate>,null],
@@ -115,7 +114,7 @@ RecipeBuilder.get("potter")
  .addTool(<ore:artisansCarver>, 1)
  .addOutput(<pyrotech:bucket_clay_unfired>)
  .create();
-
+ 
 // Soapstone Bucket
 RecipeBuilder.get("potter")
   .setShaped([
@@ -160,7 +159,7 @@ RecipeBuilder.get("potter")
   .addTool(<ore:artisansCarver>, 4)
   .addOutput(<rustic:evaporating_basin>)
   .create();
-
+  
 // Clay flower pot
 RecipeBuilder.get("potter")
   .setShaped([
@@ -179,7 +178,7 @@ RecipeBuilder.get("potter")
  .addTool(<ore:artisansCarver>, 4)
  .addOutput(<contenttweaker:unfired_clay_collector>)
  .create();
-
+ 
 // Soapstone to collector
 RecipeBuilder.get("potter")
  .setShaped([
@@ -189,7 +188,7 @@ RecipeBuilder.get("potter")
  .addTool(<ore:artisansCarver>, 12)
  .addOutput(<pyrotech:tar_collector>)
  .create();
-
+ 
 // Clay to drain
 RecipeBuilder.get("potter")
  .setShaped([

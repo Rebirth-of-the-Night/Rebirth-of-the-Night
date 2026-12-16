@@ -4,6 +4,7 @@ import mods.exalembico.Alembic;
 import mods.exalembico.Heater;
 
 //Define ingredients
+val nethersquash = <contenttweaker:nether_squash>;
 val thistle = <rustic:wind_thistle>;
 val fasthaw = <cyclicmagic:horse_upgrade_speed>;
 val jumphaw = <cyclicmagic:horse_upgrade_jump>;
@@ -82,6 +83,7 @@ val nightShard = <contenttweaker:shard_of_night>;
 val garsenShard = <da:knight_shard>;
 val glassShard = <ore:shardGlass>;
 val goort = <da:volatile_orb>;
+val netherbrick = <minecraft:netherbrick>;
 
 //Define liquids
 var hotspring = <liquid:hot_spring_water>;
@@ -104,6 +106,11 @@ recipes.addShaped("alembic1", <exalembico:alembic>,
 [[refractoryMaterial, null, null], 
 [flowerPot, refractoryMaterial, flowerPot],
 [genericMetal, null, genericMetal]]);
+
+recipes.addShaped("alembic_nether1", <exalembico:alembic:1>, 
+[[refractoryMaterial, null, null], 
+[nethersquash, refractoryMaterial, netherbrick],
+[cincinnasite, null, cincinnasite]]);
 
 ExAlembico.registerHeatSourceBlock(<blockstate:exsartagine:hearth:facing=north,heated=true>, 2);
 ExAlembico.registerHeatSourceBlock(<blockstate:exsartagine:hearth:facing=east,heated=true>, 2);

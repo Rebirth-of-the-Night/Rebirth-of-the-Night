@@ -1,0 +1,15 @@
+{
+  "id": "twilightforest:frosted",
+  "isGood": false,
+  "milkRemovable": true,
+  "liquidColor": "#56CBFD",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.movementSpeed",
+      "modifierName": "twilightforest.effect.frosted",
+      "amount": -0.15000000596046448,
+      "operation": 2,
+      "uuid": "ce9dbc2a-ee3f-43f5-9df7-f7f1ee4915a9"
+    }
+  ]
+}

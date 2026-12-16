@@ -1,0 +1,29 @@
+{
+  "id": "potioncontrol:primo_crescent_moon",
+  "isGood": true,
+  "milkRemovable": false,
+  "liquidColor": "#352A27",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.attackDamage",
+      "modifierName": "effect.moon_weak_attacks",
+      "amount": -0.3,
+      "operation": 2,
+      "uuid": "139e0777-2d4b-4fcd-b158-d414713e3ac0"
+    },
+    {
+      "attribute": "potioncore.magicDamage",
+      "modifierName": "effect.moon_weak_magic",
+      "amount": -0.3,
+      "operation": 2,
+      "uuid": "62f3a411-6ae3-42da-ab0b-4b495af47e2b"
+    },
+    {
+      "attribute": "potioncore.projectileDamage",
+      "modifierName": "effect.moon_weak_shots",
+      "amount": -0.15,
+      "operation": 2,
+      "uuid": "f4256270-21be-4c57-ad98-612a91170ca2"
+    }
+  ]
+}

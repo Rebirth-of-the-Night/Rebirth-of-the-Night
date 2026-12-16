@@ -1,0 +1,15 @@
+{
+  "id": "dpt:mastery",
+  "isGood": true,
+  "milkRemovable": true,
+  "liquidColor": "#D9C043",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.attackSpeed",
+      "modifierName": "effect.dpt.mastery",
+      "amount": 0.1,
+      "operation": 2,
+      "uuid": "2d8d4ea8-5d87-4b4d-ac79-c80d3e0186e4"
+    }
+  ]
+}

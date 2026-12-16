@@ -1,5 +1,6 @@
 [
-    "minecraft:vindication_illager-62-0-0",
+    "minecraft:vindication_illager{HandItems:[{id:\"minecraft:iron_pickaxe\",Count:1}],HandDropChances:[0.0f,0.0f]}-31-0-0",
+    "minecraft:vindication_illager-31-0-0",
     "hunterillager:hunter_illager-22-0-0",
     "minecraft:witch-4-0-0",
     "minecraft:evocation_illager-4-0-0",

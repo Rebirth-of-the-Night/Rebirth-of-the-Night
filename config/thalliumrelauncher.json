@@ -1,0 +1,32 @@
+{
+  "configVersion": 2,
+  "javaInstallationsCache": [
+    "C:\\Users\\Lucas\\Documents\\MultiMC\\instances\\Testos\\.minecraft\\java\\corretto-25\\7536e55e8cd5f43ad2f91ece72255afb55cd1d467406c3019c49f518675ce24f\\jdk25.0.5_1\\bin\\java.exe",
+    "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath_target_23296062\\java.exe",
+    "C:\\Program Files\\Java\\jdk-21\\bin\\java.exe",
+    "C:\\Users\\Lucas\\.gradle\\jdks\\azul_systems__inc_-25-amd64-windows.2\\bin\\java.exe"
+  ],
+  "javaInstallation": 0,
+  "minMemoryMB": 1024,
+  "maxMemoryMB": 5120,
+  "recommendedMinMemoryMB": 0,
+  "estimatedMemoryOverheadMB": 1024,
+  "useRecommendedJvmFlags": true,
+  "garbageCollector": "G1GC",
+  "customOptions": [],
+  "hideSettingsOnLaunch": false,
+  "useGamescope": false,
+  "gamescopeOptions": "",
+  "forwardLogs": true,
+  "deduplicateJvmOptions": true,
+  "recordJfr": false,
+  "showLogWindow": true,
+  "allowDebugger": false,
+  "waitForDebugger": false,
+  "mixinDebug": false,
+  "mixinDebugExport": false,
+  "mixinDebugCount": false,
+  "fmlDebugAts": false,
+  "rfbDumpClasses": false,
+  "rfbDumpPerTransformer": false
+}

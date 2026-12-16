@@ -1,0 +1,9 @@
+{
+  "id": "betterwithaddons:electrified",
+  "isGood": false,
+  "isRepeating": true,
+  "repeatingPeriod": 40,
+  "periodAmpModifier": 1,
+  "milkRemovable": true,
+  "liquidColor": "#FF7EFFAA"
+}

@@ -237,10 +237,12 @@ var blade = <pyrotech:sawmill_blade_iron>;
 var belt = <pyrotech:material:40>;
 var stone = <ore:stone>;
 var timber = <earthworks:item_timber>;
+var nails = <minetraps:nails>;
 var dense_redstone = <pyrotech:material:36>;
 var cobblestone = <ore:cobblestone>;
 var stick = <ore:stickWood>;
 var durable_fiber = <ore:durableFiber>;
+var durable_bolt = <ore:fabricBoltSturdy>;
 var leather_sheet = <pyrotech:material:38>;
 var paper = <ore:paper>;
 var spring = <betterwithmods:material:49>;
@@ -437,17 +439,10 @@ recipes.addShapeless("betterwithmodsDynamite", <betterwithmods:dynamite>*64,
 [<ore:paper>, <ore:paper>, <ore:paper>, 
 <betterwithmods:material:28>, <betterwithmods:material:29>, <spartanweaponry:material:2>]);
 
-// put wind sail recipe using slabs above recipe using siding so noobs dont ask questions
+// timber sailing
 recipes.remove(<betterwithmods:material:11>);
-recipes.addShaped("Wind Sail Slab", <betterwithmods:material:11>,
-  [[cloth,cloth,cloth],
-  [cloth,cloth,cloth],
-  [slab_wood,slab_wood,slab_wood]]);
-
-recipes.addShaped("Wind Sail Siding", <betterwithmods:material:11>,
-  [[cloth,cloth,cloth],
-  [cloth,cloth,cloth],
-  [siding_wood,siding_wood,siding_wood]]); 
+recipes.addShaped("wind_sail", <betterwithmods:material:11>,
+  [[timber,nails,durable_bolt]]);
 
 // cauldron
 recipes.remove(<betterwithmods:cooking_pot:1>);
@@ -485,6 +480,7 @@ recipes.addShaped("cake_batter",<betterwithmods:raw_pastry:0>,[
 
 recipes.remove(<betterwithmods:raw_pastry:1>);
 recipes.addShapeless("oven_ready_pumpkin_pie",<betterwithmods:raw_pastry:1>,[<minecraft:pumpkin>,<ore:listAllsugar>,<ore:listAllegg>,<ore:foodFlour>]);
+recipes.addShapeless("oven_ready_nether_pie",<contenttweaker:raw_pastry_nether>,[<contenttweaker:nether_squash>,<ore:listAllsugar>,<betternether:black_apple>,<biomesoplenty:double_plant:2>]);
 
 recipes.addShaped("bamboo_chime", <betterwithmods:bamboo_chime:0>, [
     [null,<minecraft:string>,null],

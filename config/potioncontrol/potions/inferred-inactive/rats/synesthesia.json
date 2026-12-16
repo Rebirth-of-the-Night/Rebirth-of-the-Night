@@ -1,0 +1,15 @@
+{
+  "id": "rats:synesthesia",
+  "isGood": true,
+  "milkRemovable": true,
+  "liquidColor": "#FFDD59",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.attackSpeed",
+      "modifierName": "rats.synesthesia",
+      "amount": 10.0,
+      "operation": 0,
+      "uuid": "5d6f0ba2-1186-46ac-b896-c61c5cee99cc"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "extraalchemy:effect.freezing",
+  "isGood": false,
+  "isInstant": true,
+  "milkRemovable": true,
+  "liquidColor": "#C0E1F0"
+}

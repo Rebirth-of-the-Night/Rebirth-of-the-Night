@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:learning_long",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.learning",
+      "level": 1,
+      "duration_min": 6.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 900
+}

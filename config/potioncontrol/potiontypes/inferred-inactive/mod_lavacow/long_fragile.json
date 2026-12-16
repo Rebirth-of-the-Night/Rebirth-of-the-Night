@@ -1,0 +1,13 @@
+{
+  "id": "mod_lavacow:long_fragile",
+  "effects": [
+    {
+      "potion": "mod_lavacow:fragile",
+      "level": 1,
+      "duration_min": 1.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 150
+}

@@ -12,7 +12,7 @@
       },
       {
         "function": "hordes:add_reward_command",
-        "value": "/give @p nyx:fallen_star 32"
+        "value": "/give @p jsonlootbags:slimy_thing"
       },
       {
         "function": "hordes:add_reward_command",

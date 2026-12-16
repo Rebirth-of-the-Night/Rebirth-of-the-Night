@@ -4,8 +4,7 @@
     "minecraft:smaller_extreme_hills",
     "minecraft:extreme_hills_with_trees",
     "minecraft:mutated_extreme_hills",
-    "minecraft:mutated_extreme_hills_with_trees",
-	"biometweaker:mountain_base"
+    "minecraft:mutated_extreme_hills_with_trees"
   ],
   "color": "#B4BCC6",
   "night_color": "#1A1D22",

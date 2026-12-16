@@ -1,0 +1,12 @@
+{
+    "loot-table": "jsonlootbags:bags/fireproof_intestines", 
+    "name": "fireproof_intestines",                 
+    "human-name": "Fireproof Intestines",
+    "texture": "jsonlootbags:fireproof_intestines",  
+    "rarity": "Uncommon",   
+    "effect": false,     
+    "colors": [         
+    "0xFFFFFF",         
+    "0xFFFFFF"           
+    ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "demonic_scythe:demonic_corruption",
+  "isGood": false,
+  "milkRemovable": false,
+  "liquidColor": "#932423",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.maxHealth",
+      "modifierName": "effect.demonic_corruption",
+      "amount": -1.0,
+      "operation": 0,
+      "uuid": "5d6f0ba2-1186-93ac-b896-c61c5cee99c1"
+    }
+  ]
+}

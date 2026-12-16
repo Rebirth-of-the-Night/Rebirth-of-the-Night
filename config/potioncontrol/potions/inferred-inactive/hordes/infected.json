@@ -1,0 +1,6 @@
+{
+  "id": "hordes:infected",
+  "isGood": false,
+  "milkRemovable": true,
+  "liquidColor": "#440002"
+}

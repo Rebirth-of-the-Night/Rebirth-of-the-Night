@@ -1,0 +1,19 @@
+{
+  "id": "cyclicmagic:butter2",
+  "effects": [
+    {
+      "potion": "cyclicmagic:potion.butter",
+      "level": 2,
+      "duration_min": 1.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "cyclicmagic:butter",
+      "reagent": "minecraft:hardened_clay"
+    }
+  ],
+  "tipped_arrow_duration": 225
+}

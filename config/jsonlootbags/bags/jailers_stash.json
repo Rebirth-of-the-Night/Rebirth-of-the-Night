@@ -1,0 +1,12 @@
+{
+    "loot-table": "jsonlootbags:bags/jailers_stash", 
+    "name": "jailers_stash",                 
+    "human-name": "Jailer's Stash",
+    "texture": "jsonlootbags:jailers_stash",  
+    "rarity": "Uncommon",   
+    "effect": false,     
+    "colors": [         
+    "0xFFFFFF",         
+    "0xFFFFFF"           
+    ]
+}

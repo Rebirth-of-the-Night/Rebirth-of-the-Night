@@ -1494,3 +1494,5 @@ if (!isNull(<undergroundbiomes:metamorphic_brick_stairs_north:15>)) {<undergroun
 if (!isNull(<villagenames:lunaringoldbrick:0>)) {<villagenames:lunaringoldbrick:0>.hardness = 20;}
 if (!isNull(<villagenames:lunarinironbrick:0>)) {<villagenames:lunarinironbrick:0>.hardness = 20;}
 if (!isNull(<contenttweaker:brick_pyrotech_masonry>)) {<contenttweaker:brick_pyrotech_masonry>.hardness = 18;}
+if (!isNull(<contenttweaker:lunaringoldbrick:0>)) {<contenttweaker:lunaringoldbrick:0>.hardness = 20;}
+if (!isNull(<contenttweaker:lunarinironbrick:0>)) {<contenttweaker:lunarinironbrick:0>.hardness = 20;}

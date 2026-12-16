@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:cheat_death_normal",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.cheatdeath_quiescent",
+      "level": 1,
+      "duration_min": 7.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 1050
+}

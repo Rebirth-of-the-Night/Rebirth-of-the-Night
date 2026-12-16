@@ -1,0 +1,9 @@
+{
+  "id": "betterwithaddons:tarred",
+  "isGood": false,
+  "isRepeating": true,
+  "repeatingPeriod": 10,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#FF402D37"
+}

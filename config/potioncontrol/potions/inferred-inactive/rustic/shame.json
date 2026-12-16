@@ -1,0 +1,9 @@
+{
+  "id": "rustic:shame",
+  "isGood": false,
+  "isRepeating": true,
+  "repeatingPeriod": 5,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#FA6432"
+}

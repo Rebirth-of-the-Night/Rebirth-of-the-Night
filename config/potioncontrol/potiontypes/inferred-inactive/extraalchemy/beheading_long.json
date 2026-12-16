@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:beheading_long",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.beheading",
+      "level": 1,
+      "duration_min": 0.2,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 30
+}

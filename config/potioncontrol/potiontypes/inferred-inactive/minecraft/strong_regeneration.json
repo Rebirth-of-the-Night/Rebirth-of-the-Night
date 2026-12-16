@@ -1,0 +1,23 @@
+{
+  "id": "minecraft:strong_regeneration",
+  "effects": [
+    {
+      "potion": "minecraft:regeneration",
+      "level": 2,
+      "duration_min": 0.375,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "minecraft:regeneration",
+      "reagent": "minecraft:glowstone_dust"
+    },
+    {
+      "from": "minecraft:regeneration",
+      "reagent": "randomthings:glowingmushroom"
+    }
+  ],
+  "tipped_arrow_duration": 56
+}

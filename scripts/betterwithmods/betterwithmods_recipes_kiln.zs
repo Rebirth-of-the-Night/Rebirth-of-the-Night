@@ -19,6 +19,7 @@ var kilnFood as IItemStack[][IIngredient] = {
 	<contenttweaker:fish_pizza_block>	:	[<exsartagine:pizza_fish>],
 	<contenttweaker:sweet_pizza_block>	:	[<exsartagine:pizza_sweet>],
 	<contenttweaker:abyss_pizza_block> : [<contenttweaker:abyss_pizza>],		//Abyss Pizza
+	<contenttweaker:raw_pastry_nether> : [<contenttweaker:nether_pie>],		//Nether Pie
 	<iceandfire:ash> : [<aether_legacy:dungeon_block:4>]		// Cosmetic
 };
 

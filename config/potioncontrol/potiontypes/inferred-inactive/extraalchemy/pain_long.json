@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:pain_long",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.pain",
+      "level": 1,
+      "duration_min": 5.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 750
+}

@@ -1,0 +1,15 @@
+{
+  "id": "wards:effect_depth_strider",
+  "isGood": true,
+  "milkRemovable": true,
+  "liquidColor": "#7CAFC6",
+  "attributeModifiers": [
+    {
+      "attribute": "forge.swimSpeed",
+      "modifierName": "effect.ward_depth_strider",
+      "amount": 0.7,
+      "operation": 2,
+      "uuid": "792f4b83-88dd-4b61-bc60-e6799b92b0d4"
+    }
+  ]
+}

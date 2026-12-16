@@ -1,0 +1,22 @@
+{
+  "id": "potioncontrol:primo_chain",
+  "isGood": true,
+  "milkRemovable": false,
+  "liquidColor": "#352A27",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.movementSpeed",
+      "modifierName": "effect.chain_speed",
+      "amount": 0.3,
+      "operation": 1,
+      "uuid": "0c4f4a53-e28a-4f54-bbb8-6940baaa21a9"
+    },
+    {
+      "attribute": "generic.maxHealth",
+      "modifierName": "effect.chain_speed",
+      "amount": 10.0,
+      "operation": 0,
+      "uuid": "be43562d-608e-4d17-b47d-b511d7314eff"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "elenaidodge2:strong_feathers",
+  "effects": [
+    {
+      "potion": "elenaidodge2:feathers",
+      "level": 2,
+      "duration_min": 1.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "elenaidodge2:feathers",
+      "reagent": "minecraft:glowstone_dust"
+    },
+    {
+      "from": "minecraft:thick",
+      "reagent": "elenaidodge2:golden_feather"
+    },
+    {
+      "from": "elenaidodge2:feathers",
+      "reagent": "randomthings:glowingmushroom"
+    }
+  ],
+  "tipped_arrow_duration": 225
+}

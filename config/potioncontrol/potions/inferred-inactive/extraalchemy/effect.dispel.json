@@ -1,0 +1,7 @@
+{
+  "id": "extraalchemy:effect.dispel",
+  "isGood": false,
+  "isInstant": true,
+  "milkRemovable": true,
+  "liquidColor": "#105955"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "extraalchemy:effect.piper",
+  "isGood": true,
+  "isRepeating": true,
+  "repeatingPeriod": 20,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#FFDF9F"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "quark:strong_haste",
+  "effects": [
+    {
+      "potion": "minecraft:haste",
+      "level": 2,
+      "duration_min": 1.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "quark:haste",
+      "reagent": "minecraft:glowstone_dust"
+    },
+    {
+      "from": "quark:haste",
+      "reagent": "randomthings:glowingmushroom"
+    }
+  ],
+  "tipped_arrow_duration": 225
+}

@@ -265,7 +265,7 @@ tile.contenttweaker.star_block.name=Block of Stars
 tile.contenttweaker.steel_support.name=Steel Support
 tile.contenttweaker.stoked_fire_block.name=Hibachi stoked by Bellows 
 tile.contenttweaker.sunstone_block.name=Block of Sunstone
-tile.contenttweaker.tailoring_tools.name=Tailoring Tools
+tile.contenttweaker.tailoring_tools.name=Tailoring Toolscon
 tile.contenttweaker.tapestry_black.name=Black Tapestry
 tile.contenttweaker.tapestry_blue.name=Blue Tapestry
 tile.contenttweaker.tapestry_cyan.name=Cyan Tapestry
@@ -438,7 +438,9 @@ tile.contenttweaker.baguettebrick.name=Hardcore Burnt Baguette Brick
 tile.contenttweaker.farlanderdiamondbrick.name=Farlander Style Diamond Brick
 tile.contenttweaker.farlanderexoritebrick.name=Farlander Style Exorite Brick
 tile.contenttweaker.farlanderzanitebrick.name=Farlander Style Zanite Brick
+tile.contenttweaker.lunarinironbrick.name=Lunarin Style Iron Brick
 tile.contenttweaker.lunarinironpillar.name=Lunarin Iron Pillar
+tile.contenttweaker.lunaringoldbrick.name=Lunarin Style Gold Brick
 tile.contenttweaker.lunarinbronzebrick.name=Lunarin Style Bronze Brick
 tile.contenttweaker.lunarinendoriumbrick.name=Lunarin Style Endorium Brick
 tile.contenttweaker.lunarinfierybrick.name=Lunarin Style Fiery Metal Brick
@@ -961,6 +963,7 @@ tile.contenttweaker.viridea.name=Viridea
 item.contenttweaker.stream_crown.name=Soul of Blue Fire
 item.contenttweaker.clockwork_heart.name=Imperfect Brass Heart
 item.contenttweaker.doll_heart.name=Perfect Heart
+item.contenttweaker.comfortable_undies.name=Comfortable Undies
 
 #------------------------------------------------------------------------------
 # Unfired Items and Pottery

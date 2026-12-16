@@ -1,0 +1,18 @@
+{
+  "id": "minecraft:strength",
+  "isGood": true,
+  "milkRemovable": true,
+  "liquidColor": "#932423",
+  "beaconLevels": [
+    2
+  ],
+  "attributeModifiers": [
+    {
+      "attribute": "generic.attackDamage",
+      "modifierName": "effect.damageBoost",
+      "amount": 3.0,
+      "operation": 2,
+      "uuid": "648d7064-6a60-4f59-8abe-c2c23a6dd7a9"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:pyper_normal",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.piper",
+      "level": 1,
+      "duration_min": 2.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 300
+}

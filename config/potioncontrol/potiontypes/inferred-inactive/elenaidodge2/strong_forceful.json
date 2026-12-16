@@ -1,0 +1,27 @@
+{
+  "id": "elenaidodge2:strong_forceful",
+  "effects": [
+    {
+      "potion": "elenaidodge2:forceful",
+      "level": 2,
+      "duration_min": 1.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "minecraft:strong_swiftness",
+      "reagent": "elenaidodge2:iron_feather"
+    },
+    {
+      "from": "elenaidodge2:forceful",
+      "reagent": "minecraft:glowstone_dust"
+    },
+    {
+      "from": "elenaidodge2:forceful",
+      "reagent": "randomthings:glowingmushroom"
+    }
+  ],
+  "tipped_arrow_duration": 225
+}

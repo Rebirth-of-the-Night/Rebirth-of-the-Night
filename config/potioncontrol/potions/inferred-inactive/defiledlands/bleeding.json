@@ -1,0 +1,9 @@
+{
+  "id": "defiledlands:bleeding",
+  "isGood": false,
+  "isRepeating": true,
+  "repeatingPeriod": 40,
+  "periodAmpModifier": 0,
+  "milkRemovable": true,
+  "liquidColor": "#FF0000"
+}

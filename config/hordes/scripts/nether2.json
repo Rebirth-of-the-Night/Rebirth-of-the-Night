@@ -12,7 +12,7 @@
             },
             {
                 "function": "hordes:add_reward_command",
-                "value": "/give @p stone"
+                "value": "/give @p jsonlootbags:fireproof_intestines"
             }
         ],
         "conditions": [

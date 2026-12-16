@@ -1,0 +1,15 @@
+{
+  "id": "da:golden_devotion",
+  "isGood": true,
+  "milkRemovable": true,
+  "liquidColor": "#0",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.maxHealth",
+      "modifierName": "effect.da.golden_devotion",
+      "amount": 0.4,
+      "operation": 1,
+      "uuid": "179e0dfb-67ae-2904-0392-831010e409a0"
+    }
+  ]
+}

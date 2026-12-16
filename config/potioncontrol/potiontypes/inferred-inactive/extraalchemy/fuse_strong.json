@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:fuse_strong",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.fuse",
+      "level": 2,
+      "duration_min": 0.5,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 75
+}

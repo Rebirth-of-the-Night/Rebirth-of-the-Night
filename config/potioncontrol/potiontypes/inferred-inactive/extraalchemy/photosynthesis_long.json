@@ -1,0 +1,13 @@
+{
+  "id": "extraalchemy:photosynthesis_long",
+  "effects": [
+    {
+      "potion": "extraalchemy:effect.photosynthesis",
+      "level": 1,
+      "duration_min": 1.6666666,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "tipped_arrow_duration": 250
+}

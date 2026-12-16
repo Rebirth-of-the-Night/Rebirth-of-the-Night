@@ -1,0 +1,19 @@
+{
+  "id": "quark:resilience",
+  "effects": [
+    {
+      "potion": "quark:resilience",
+      "level": 1,
+      "duration_min": 3.0,
+      "is_beacon_style": false,
+      "shows_particles": true
+    }
+  ],
+  "brews_from": [
+    {
+      "from": "minecraft:awkward",
+      "reagent": "quark:crab_shell"
+    }
+  ],
+  "tipped_arrow_duration": 450
+}

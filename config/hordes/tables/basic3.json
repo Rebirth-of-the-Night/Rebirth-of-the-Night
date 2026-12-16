@@ -1,7 +1,9 @@
 [
-    "betteranimalsplus:boar-27-0-0",
-    "betteranimalsplus:blackbear-27-0-0",
-    "betteranimalsplus:feralwolf-27-0-0",
-    "primitivemobs:goblin{HandItems:[{id:\"minecraft:iron_pickaxe\",Count:1}],HandDropChances:[0.00f,0.0f]}-15-0-0",
-    "iceandfire:stymphalianbird-4-0-0"
+    "totf:goblin-38-0-0",
+    "totf:goblin_wayfarer-16-0-0",
+    "totf:goblin_tunneler-11-0-0",
+    "totf:goblin_sapper-11-0-0",
+    "totf:goblin_engineer-11-0-0",
+    "totf:goblin_warrior-6-0-0",
+    "totf:goblin_shaman-6-0-0"
 ]
