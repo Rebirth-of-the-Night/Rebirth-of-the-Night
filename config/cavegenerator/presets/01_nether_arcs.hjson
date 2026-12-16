@@ -58,7 +58,7 @@
     }
     wallDecorators: [
       {
-        states: undergroundbiomes:igneous_stone:1
+        states: netherex:netherrack_path
         integrity: 1
         height: [ 128, 200 ]
         directions: up

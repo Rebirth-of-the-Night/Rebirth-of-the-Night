@@ -16,10 +16,8 @@
   caverns: [
     ### nether pillars
     {
-      height: [ 128, 253 ]
+      height: [ 124, 254 ]
       resolution: 4
-      ceiling: { dummy: true, range: [ 0, 2 ] }
-      floor: { dummy: true, range: [ 0, 2 ] }
       generators: [
         {
           seed: 77
@@ -52,7 +50,7 @@
           matchers: [ "minecraft:netherrack" ]
           directions: [ "all" ]
           placement: embed
-          height: [ 128, 253 ]
+          height: [ 127, 254 ]
           integrity: 0.0015
         }
         # ferrought
@@ -61,7 +59,7 @@
           matchers: [ "minecraft:netherrack" ]
           directions: [ "all" ]
           placement: embed
-          height: [ 128, 253 ]
+          height: [ 127, 254 ]
           integrity: 0.00050
         }
         # onyx
@@ -70,25 +68,54 @@
           matchers: [ "minecraft:netherrack" ]
           directions: [ "all" ]
           placement: embed
-          height: [ 128, 253 ]
+          height: [ 127, 254 ]
           integrity: 0.00015
+        }
+      ]
+    }
+    ### nether mesas
+    {
+      height: [ 124, 218 ]
+      resolution: 4
+      ceiling: {
+        seed: 211
+        type: SimplexFractal
+        cache: true
+        frequency: 0.015
+        octaves: 2
+        gain: 0.4
+        range: [ -28, 0 ]
+      }
+      generators: [
+        {
+          seed: 211
+          type: SimplexFractal
+          octaves: 3
+          lacunarity: 2.1
+          gain: 0.5
+          interp: Hermite
+          frequency: 0.0052
+          stretch: 28
+          perturb: true
+          perturbAmp: 18
+          perturbFreq: 0.025
+          threshold: [ -1, -0.46 ]
         }
       ]
     }
     ### nether buttes
     {
-      height: [ 128, 180 ]
+      height: [ 124, 180 ]
       resolution: 4
       ceiling: {
         seed: 144
         type: SimplexFractal
         cache: true
-        frequency: 0.035
-        octaves: 3
-        gain: 0.45
-        range: [ -40, 0 ]
+        frequency: 0.02
+        octaves: 2
+        gain: 0.4
+        range: [ -22, 0 ]
       }
-      floor: { dummy: true, range: [ 0, 2 ] }
       generators: [
         {
           seed: 144
@@ -110,12 +137,92 @@
   caveBlocks: [
     {
       states: minecraft:netherrack
-      height: [ 128, 253 ]
+      height: [ 124, 254 ]
+    }
+  ]
+  ### surface fractures
+  ravines: [
+    {
+      chance: 0.045
+      originHeight: [ 120, 128 ]
+      height: [ 108, 195 ]
+      distance: 180
+      resolution: 2
+      checkWater: false
+      scale: {
+        startVal: 1.85
+        startValRandFactor: 0.8
+        factor: 0.994
+      }
+      stretch: {
+        startVal: 14
+      }
+      yaw: {
+        startVal: 0
+        startValRandFactor: 1
+      }
+      pitch: {
+        startVal: 0
+        startValRandFactor: 0.04
+      }
+      dYaw: {
+        startVal: 0
+        factor: 0.2
+        randFactor: 0.75
+      }
+      dPitch: {
+        startVal: 0
+        factor: 0.4
+        randFactor: 0.2
+      }
+      branches: {
+        chance: 0.14
+        count: 2
+        distance: 55
+        scale: {
+          startVal: 0.75
+          startValRandFactor: 0.35
+          factor: 0.985
+        }
+        stretch: {
+          startVal: 12
+        }
+        yaw: {
+          startVal: 0.65
+          startValRandFactor: 0.35
+        }
+        dYaw: {
+          startVal: 0
+          factor: 0.2
+          randFactor: 0.65
+        }
+        pitch: {
+          startVal: 0
+          startValRandFactor: 0.04
+        }
+        dPitch: {
+          startVal: 0
+          factor: 0.4
+          randFactor: 0.15
+        }
+      }
+      cutoffStrength: 2
+      noiseYFactor: 1.5
+      walls: {
+        frequency: 0.12
+        range: [ 0, 1 ]
+      }
+      caveBlocks: [
+        {
+          states: air
+          height: [ 108, 195 ]
+        }
+      ]
     }
   ]
   ### [WIP PUT FITTING STRUCTURES HERE VVV]
-  # dwarven tower 1
   structures: [
+    # dwarven tower 1
     {
       name: dwarven_tower_1
       height: [ 140, 182 ]

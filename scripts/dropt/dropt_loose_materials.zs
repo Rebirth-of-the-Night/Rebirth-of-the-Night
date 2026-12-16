@@ -1100,7 +1100,7 @@ Dropt.list("sandy_bricks")
   );
 Dropt.list("masonry_bricks")
   .add(Dropt.rule()
-      .matchBlocks(["pyrotech:stone_bricks"])
+      .matchBlocks(["pyrotech:masonry_brick_block"])
   	  .addDrop(Dropt.drop()
           .items([<contenttweaker:brick_pyrotech_masonry>])
       )
