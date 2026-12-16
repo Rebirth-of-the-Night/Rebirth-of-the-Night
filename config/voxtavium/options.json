@@ -1,10 +1,12 @@
 {
   "quality": {
+    "anti_aliasing": "OFF",
     "fov_effects": 100,
     "chunk_fade_in_duration": 0,
     "legacy_biome_blend_radius": 0,
     "weather_quality": "DEFAULT",
     "enable_vignette": true,
+    "smooth_entity_lighting": false,
     "dynamic_lighting": false,
     "dynamic_light_limit": 128,
     "dynamic_light_non_item_sources": true,
@@ -14,8 +16,7 @@
     "terrain_fog_distance": 0,
     "use_fast_cloud_cache": true,
     "preserve_modded_fluid_materials": true,
-    "use_provider_shader_dimensions": true,
-    "use_nether_shaders_for_underneath": true
+    "use_provider_shader_dimensions": true
   },
   "advanced": {
     "cpu_render_ahead_limit": 3,
@@ -91,7 +92,7 @@
     "use_fog_occlusion": false,
     "use_camera_section_occlusion": true,
     "use_block_face_culling": true,
-    "use_leaf_face_culling": true,
+    "leaf_face_culling_mode": "OFF",
     "use_compact_vertex_format": true,
     "use_item_performance": true,
     "use_translucent_face_sorting_v2": true,
