@@ -20,7 +20,6 @@ var dragonScaleBlueArmor = itemUtils.getItemsByRegexRegistryName("^(?!.*iced)ice
 var dragonScaleWhiteArmor = itemUtils.getItemsByRegexRegistryName("^(?!.*iced)iceandfire:armor_white_(helmet|chestplate|leggings|boots)") as IItemStack[];
 var dragonScaleSapphireArmor = itemUtils.getItemsByRegexRegistryName("^(?!.*iced)iceandfire:armor_sapphire_(helmet|chestplate|leggings|boots)") as IItemStack[];
 var dragonScaleSilverArmor = itemUtils.getItemsByRegexRegistryName("^(?!.*iced)iceandfire:armor_silver_(helmet|chestplate|leggings|boots)") as IItemStack[];
-var dragonScaleSilverArmor = itemUtils.getItemsByRegexRegistryName("iceandfire:armor_silver_(helmet|chestplate|leggings|boots)") as IItemStack[];
 var soulforgedSteelArmor = itemUtils.getItemsByRegexRegistryName("betterwithmods:steel_(helmet|chest|pants|boots)") as IItemStack[];
 var meteorArmor = itemUtils.getItemsByRegexRegistryName("nyx:meteor_(helm|chest|pants|boots)") as IItemStack[];
 var knightlyArmor = itemUtils.getItemsByRegexRegistryName("twilightforest:knightmetal_(helmet|chestplate|leggings|boots)") as IItemStack[];
