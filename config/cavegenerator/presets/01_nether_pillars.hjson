@@ -16,7 +16,7 @@
   caverns: [
     ### nether pillars
     {
-      height: [ 124, 254 ]
+      height: [ 120, 256 ]
       resolution: 4
       generators: [
         {
@@ -50,7 +50,7 @@
           matchers: [ "minecraft:netherrack" ]
           directions: [ "all" ]
           placement: embed
-          height: [ 127, 254 ]
+          height: [ 127, 255 ]
           integrity: 0.0015
         }
         # ferrought
@@ -59,7 +59,7 @@
           matchers: [ "minecraft:netherrack" ]
           directions: [ "all" ]
           placement: embed
-          height: [ 127, 254 ]
+          height: [ 127, 255 ]
           integrity: 0.00050
         }
         # onyx
@@ -68,14 +68,14 @@
           matchers: [ "minecraft:netherrack" ]
           directions: [ "all" ]
           placement: embed
-          height: [ 127, 254 ]
+          height: [ 127, 255 ]
           integrity: 0.00015
         }
       ]
     }
     ### nether mesas
     {
-      height: [ 124, 218 ]
+      height: [ 120, 218 ]
       resolution: 4
       ceiling: {
         seed: 211
@@ -105,7 +105,7 @@
     }
     ### nether buttes
     {
-      height: [ 124, 180 ]
+      height: [ 120, 180 ]
       resolution: 4
       ceiling: {
         seed: 144
@@ -133,11 +133,41 @@
         }
       ]
     }
+    ### low stepping buttes
+    {
+      height: [ 120, 134 ]
+      resolution: 2
+      ceiling: {
+        seed: 313
+        type: SimplexFractal
+        cache: true
+        frequency: 0.025
+        octaves: 2
+        gain: 0.4
+        range: [ -4, 0 ]
+      }
+      generators: [
+        {
+          seed: 313
+          type: SimplexFractal
+          octaves: 2
+          lacunarity: 2
+          gain: 0.45
+          interp: Quintic
+          frequency: 0.032
+          stretch: 40
+          perturb: true
+          perturbAmp: 4.5
+          perturbFreq: 0.06
+          threshold: [ -1, -0.58 ]
+        }
+      ]
+    }
   ]
   caveBlocks: [
     {
       states: minecraft:netherrack
-      height: [ 124, 254 ]
+      height: [ 120, 256 ]
     }
   ]
   ### surface fractures

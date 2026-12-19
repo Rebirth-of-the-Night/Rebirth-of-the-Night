@@ -1199,6 +1199,12 @@
  
 // magma slimes
 {
+    "mob": "minecraft:magma_cube",
+    "dimension": -1,
+    "minheight": 254,
+    "result": "deny"
+},
+{
     "dimension": -1,
     "mob": "specialmobs:flyinglavaslime",
     "gamestage": "killedWither",
@@ -2108,6 +2114,30 @@
  },
 
 
+// custom handled firefly spawn to avoid JED/Better Nether crash with changed world provider for the nether
+  {
+    "mob": "betternether:firefly",
+    "biome": [
+      "minecraft:hell",
+      "biomesoplenty:phantasmagoric_inferno",
+      "biomesoplenty:visceral_heap",
+      "biomesoplenty:corrupted_sands",
+      "netherex:torrid_wasteland",
+      "netherex:fungi_forest"
+    ],
+    "minheight": 128,
+    "maxheight": 240,
+    "block": [
+      "minecraft:netherrack",
+      "netherex:fiery_netherrack",
+      "betternether:nether_grass"
+    ],
+    "result": "allow"
+  },
+  {
+    "mob": "betternether:firefly",
+    "result": "deny"
+  },
 
 
 

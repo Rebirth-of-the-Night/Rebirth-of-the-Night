@@ -1,5 +1,21 @@
 {
     "dimensions": [
+        {
+            "dim": -1,
+            "override": true,
+            "dimensiontype": {
+                "id": -1,
+                "name": "Nether",
+                "suffix": "_nether",
+                "keeploaded": false,
+                "worldprovider": "WorldProviderHellJED"
+            },
+            "jed": {
+                "FogColor": "902C28",
+                "SkyRenderType": 0,
+                "SkyDisableFlags": 0
+            }
+        },
 		{
             "dim": 9,
             "chunkgenerator": "com.noobanidus.superflatcaves.ChunkGeneratorFlatCaves",
