@@ -255,10 +255,10 @@ JEI.addDescription(<betterwithmods:wool_boots>,"Has a 10% chance to drop from bo
 <betterwithmods:wool_pants>.addTooltip(format.red("Has a 10% chance to drop from bosses and minibosses!"));
 <betterwithmods:wool_boots>.addTooltip(format.red("Has a 10% chance to drop from bosses and minibosses!"));
 
-recipes.addShapeless("recycle_devhelm",<betterwithmods:material:31>,[<betterwithmods:wool_helmet>.anyDamage()]);
-recipes.addShapeless("recycle_devchest",<betterwithmods:material:31>,[<betterwithmods:wool_chest>.anyDamage()]);
-recipes.addShapeless("recycle_devlegs",<betterwithmods:material:31>,[<betterwithmods:wool_pants>.anyDamage()]);
-recipes.addShapeless("recycle_devboots",<betterwithmods:material:31>,[<betterwithmods:wool_boots>.anyDamage()]);
+recipes.addShapeless("recycle_devhelm",<pyrotech:material:38>,[<betterwithmods:wool_helmet>.anyDamage()]);
+recipes.addShapeless("recycle_devchest",<pyrotech:material:38>,[<betterwithmods:wool_chest>.anyDamage()]);
+recipes.addShapeless("recycle_devlegs",<pyrotech:material:38>,[<betterwithmods:wool_pants>.anyDamage()]);
+recipes.addShapeless("recycle_devboots",<pyrotech:material:38>,[<betterwithmods:wool_boots>.anyDamage()]);
 
 recipes.addShapeless("devhelm",<minecraft:chainmail_helmet>.withTag({display: {Lore: ["Rename to a developer's IGN to get their headwear item!"], Name: "Developer Helmet"}}),[<betterwithmods:wool_helmet>.anyDamage(),<pyrotech:material:38>]);
 recipes.addShapeless("devchest",<minecraft:chainmail_chestplate>.withTag({display: {Lore: ["Rename to a developer's IGN to get their bodywear item!"], Name: "Developer Chestplate"}}),[<betterwithmods:wool_chest>.anyDamage(),<pyrotech:material:38>]);

@@ -17,7 +17,7 @@ recipes.addShapedMirrored("transsocks2", <owo:owolegs>, [
     [wovenCotten, <ore:dyeCyan>, wovenCotten]
 ]);*/
 
-val leather_sheets = <betterwithmods:material:31>;
+val leather_sheets = <pyrotech:material:38>;
 val durable_fabric = <betterwithmods:material:4>;
 val durable_fiber = <ore:durableFiber>;
 

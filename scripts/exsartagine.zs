@@ -3802,15 +3802,15 @@ ExSartagine.addCuttingBoardRecipe(<animania:sheep_cheese_wheel>, cuttingImplemen
 // ExSartagine.addCuttingBoardRecipe(<contenttweaker:dairy_free_cheese_wheel>, cookKit, <contenttweaker:dairy_free_cheese_slice>*8, 16);
 
 // Cutting recycling/harvesting (can only use knives or appropriate tools)
-ExSartagine.addCuttingBoardRecipe(<minecraft:leather_helmet>, cuttingImplement, <betterwithmods:material:31>*4, 4);
-ExSartagine.addCuttingBoardRecipe(<minecraft:leather_helmet:*>, cuttingImplement, <betterwithmods:material:31>*2, 4);
-ExSartagine.addCuttingBoardRecipe(<minecraft:leather_chestplate>, cuttingImplement, <betterwithmods:material:31>*7, 4);
-ExSartagine.addCuttingBoardRecipe(<minecraft:leather_chestplate:*>, cuttingImplement, <betterwithmods:material:31>*4, 4);
-ExSartagine.addCuttingBoardRecipe(<minecraft:leather_leggings>, cuttingImplement, <betterwithmods:material:31>*6, 4);
-ExSartagine.addCuttingBoardRecipe(<minecraft:leather_leggings:*>, cuttingImplement, <betterwithmods:material:31>*3, 4);
-ExSartagine.addCuttingBoardRecipe(<minecraft:leather_boots>, cuttingImplement, <betterwithmods:material:31>*3, 4);
-ExSartagine.addCuttingBoardRecipe(<minecraft:leather_boots:*>, cuttingImplement, <betterwithmods:material:31>*2, 4);
-ExSartagine.addCuttingBoardRecipe(<bundles:bundle:*>, cuttingImplement, <betterwithmods:material:31>*1, 4);
+ExSartagine.addCuttingBoardRecipe(<minecraft:leather_helmet>, cuttingImplement, <pyrotech:material:38>*4, 4);
+ExSartagine.addCuttingBoardRecipe(<minecraft:leather_helmet:*>, cuttingImplement, <pyrotech:material:38>*2, 4);
+ExSartagine.addCuttingBoardRecipe(<minecraft:leather_chestplate>, cuttingImplement, <pyrotech:material:38>*7, 4);
+ExSartagine.addCuttingBoardRecipe(<minecraft:leather_chestplate:*>, cuttingImplement, <pyrotech:material:38>*4, 4);
+ExSartagine.addCuttingBoardRecipe(<minecraft:leather_leggings>, cuttingImplement, <pyrotech:material:38>*6, 4);
+ExSartagine.addCuttingBoardRecipe(<minecraft:leather_leggings:*>, cuttingImplement, <pyrotech:material:38>*3, 4);
+ExSartagine.addCuttingBoardRecipe(<minecraft:leather_boots>, cuttingImplement, <pyrotech:material:38>*3, 4);
+ExSartagine.addCuttingBoardRecipe(<minecraft:leather_boots:*>, cuttingImplement, <pyrotech:material:38>*2, 4);
+ExSartagine.addCuttingBoardRecipe(<bundles:bundle:*>, cuttingImplement, <pyrotech:material:38>*1, 4);
 ExSartagine.addCuttingBoardRecipe(<minecraft:painting>, cuttingImplement, <betterwithmods:material:4>*1, 4);
 ExSartagine.addCuttingBoardRecipe(<contenttweaker:comfortable_undies>, cuttingImplement, <minecraft:wool:8>*8, 6);
 

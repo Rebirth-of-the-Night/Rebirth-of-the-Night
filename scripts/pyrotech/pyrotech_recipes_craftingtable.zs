@@ -410,6 +410,7 @@ recipes.remove(<minecraft:item_frame>);
 recipes.remove(<minecraft:book>);
 recipes.remove(<minecraft:lead>);
 recipes.remove(<betterwithmods:material:31>);
+JEI.removeAndHide(<betterwithmods:material:31>);
 recipes.remove(<doggytalents:treat_bag>);
 recipes.remove(<doggytalents:leather_jacket>);
 recipes.remove(<doggytalents:cape_coloured>);

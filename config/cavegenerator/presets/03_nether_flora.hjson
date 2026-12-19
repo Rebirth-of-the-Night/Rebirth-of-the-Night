@@ -1,0 +1,43 @@
+{
+  enabled: true
+  dimensions: [ -1 ]
+  replaceableBlocks: [ "air" ]
+  replaceDecorators: true
+  biomes: {
+    names: [
+      nb:warped_forest
+    ]
+  }
+  caverns: [
+    {
+      height: [ 124, 136 ]
+      resolution: 2
+      generators: [
+        {
+          seed: 901
+          type: SimplexFractal
+          frequency: 0.04
+          threshold: [ -1, 0.2 ]
+        }
+      ]
+      wallDecorators: [
+        {
+          states: nb:warped_sprout
+          matchers: [ "nb:warped_grass" ]
+          directions: [ "down" ]
+          placement: overlay
+          height: [ 125, 135 ]
+          integrity: 0.18
+        }
+        {
+          states: nb:warped_roots
+          matchers: [ "nb:warped_grass" ]
+          directions: [ "down" ]
+          placement: overlay
+          height: [ 125, 135 ]
+          integrity: 0.12
+        }
+      ]
+    }
+  ]
+}

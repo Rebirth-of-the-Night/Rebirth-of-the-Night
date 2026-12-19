@@ -1,0 +1,10 @@
+{
+  "biomes": [
+    "nb:basalt_deltas"
+  ],
+  "color": "#7E808F",
+  "density": 0.5,
+  "haze": 0.8,
+  "height_mode": "absolute",
+  "top_y": 134
+}

@@ -1,0 +1,10 @@
+{
+  "biomes": [
+    "nb:warped_forest"
+  ],
+  "color": "#9B579F",
+  "density": 0.5,
+  "haze": 0.2,
+  "height_mode": "absolute",
+  "top_y": 132
+}

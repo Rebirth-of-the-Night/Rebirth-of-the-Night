@@ -1119,7 +1119,7 @@ var pulleyBlocks as IBlockState[] = [
     <blockstate:cathedral:dwemer_bars_normal:east=false,north=false,south=true,west=false,variant=rhombus>,
     <blockstate:cathedral:dwemer_bars_normal:east=false,north=false,south=false,west=true,variant=rhombus>,
     <blockstate:cathedral:dwemer_bars_normal:east=false,north=false,south=false,west=false,variant=rhombus>,
-    <blockstate:chisel:basalt:variant=11>,
+    <blockstate:chisel:basalt:variation=11>,
     <blockstate:futuremc:smooth_stone>
 ] as IBlockState[];
 for pBlock in pulleyBlocks {

@@ -1,10 +1,13 @@
 {
   enabled: true
+  dimensions: [ -1 ]
+  replaceableBlocks: [ "air", "netherrack", "netherex:fiery_netherrack" ]
+  replaceDecorators: true
   biomes: {
-    names: [ "minecraft:hell", "netherex:torrid_wasteland", "netherex:fungi_forest" ]
-    types: []
+    names: [
+      biomesoplenty:visceral_heap
+    ]
   }
-  replaceableBlocks: [ "air", "netherrack", "water", "netherex:fiery_netherrack" ]
   caveBlocks: [
     {
       states: biomesoplenty:flesh
@@ -12,11 +15,11 @@
     }
   ]
   tunnels: {
-    chance: 0.03
+    chance: 0.08
     count: 2
     distance: 900
     height: [ 100, 200 ]
-    systemChance: 0.1
+    systemChance: 0.25
     noiseYReduction: false
     systemDensity: 1
     originHeight: [ 100, 105 ]
@@ -58,10 +61,26 @@
     }
     wallDecorators: [
       {
-        states: netherex:netherrack_path
+        states: earthworks:block_slate_green
         integrity: 1
         height: [ 128, 200 ]
         directions: up
+        matchers: minecraft:air
+        placement: overlay
+      }
+      {
+        states: contenttweaker:ferrought_flesh_deposit
+        integrity: 0.008
+        height: [ 128, 200 ]
+        directions: up
+        matchers: earthworks:block_slate_green
+        placement: embed
+      }
+      {
+        states: biomesoplenty:blood
+        integrity: 0.002
+        height: [ 135, 200 ]
+        directions: down
         matchers: minecraft:air
         placement: overlay
       }

@@ -1020,10 +1020,6 @@ RecipeBuilder.get("mage")
   .setMaximumTier(1)
   .create();
 
-recipes.addShaped("monster_leather", <betterwithmods:material:31>, 
-[[<contenttweaker:monster_hide>, <contenttweaker:monster_hide>, <contenttweaker:monster_hide>],
-[<contenttweaker:monster_hide>, <contenttweaker:monster_hide>, <contenttweaker:monster_hide>]]);
-
 recipes.addShaped("scrapped_leather", <pyrotech:hide_small_scraped>, 
 [[<contenttweaker:tattered_hide>, <contenttweaker:tattered_hide>, <contenttweaker:tattered_hide>],
 [<contenttweaker:tattered_hide>, <betterwithmods:material:3>, <contenttweaker:tattered_hide>],

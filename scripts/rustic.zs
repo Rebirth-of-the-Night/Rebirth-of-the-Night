@@ -30,7 +30,7 @@ var genericNugg = <ore:genericMetalNuggets>;
 var wheatmat = <betterwithaddons:wheatmat>;
 var glowjelly = <mowziesmobs:glowing_jelly>;
 var radiantdust = <arcanearchives:radiant_dust>;
-var cutLeather = <betterwithmods:material:31>;
+var cutLeather = <pyrotech:material:38>;
 var ironBerry = <rustic:ironberries>;
 var stymphalian_feather = <iceandfire:stymphalian_bird_feather>;
 

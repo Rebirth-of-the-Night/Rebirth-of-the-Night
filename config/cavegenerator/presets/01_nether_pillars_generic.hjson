@@ -1,16 +1,39 @@
 {
   enabled: true
   dimensions: [ -1 ]
-  replaceableBlocks: [ "air", "netherrack", "netherex:fiery_netherrack" ]
+  replaceableBlocks: [
+    air
+    netherrack
+    netherex:fiery_netherrack
+    nb:warped_grass
+    nb:crimson_grass
+  ]
   replaceDecorators: true
   biomes: {
     names: [
       minecraft:hell
-      biomesoplenty:phantasmagoric_inferno
-      biomesoplenty:visceral_heap
       biomesoplenty:corrupted_sands
-      netherex:torrid_wasteland
+      biomesoplenty:fungi_forest
+      biomesoplenty:phantasmagoric_inferno
+      biomesoplenty:undergarden
+      biomesoplenty:visceral_heap
+      netherex:ruthless_sands
       netherex:fungi_forest
+      netherex:torrid_wasteland
+      netherex:arctic_abyss
+      nether_api:betternether_netherbiome
+      nether_api:betternether_netherbiomegraveldesert
+      nether_api:betternether_netherbiomejungle
+      nether_api:betternether_netherwartforest
+      nether_api:betternether_nethergrasslands
+      nether_api:betternether_nethermushroomforest
+      nether_api:betternether_nethermushroomforestedge
+      nether_api:betternether_netherwartforestedge
+      nether_api:betternether_netherbonereef
+      nether_api:betternether_netherpoorgrasslands
+      nb:crimson_forest
+      nb:warped_forest
+      nb:soul_sand_valley
     ]
   }
   caverns: [
@@ -133,7 +156,6 @@
         }
       ]
     }
-    ### low stepping buttes
     {
       height: [ 120, 134 ]
       resolution: 2
