@@ -5,8 +5,8 @@
     air
     netherrack
     netherex:fiery_netherrack
-    nb:warped_grass
-    nb:crimson_grass
+    #nb:warped_grass
+    #nb:crimson_grass
   ]
   replaceDecorators: true
   biomes: {
@@ -31,9 +31,9 @@
       nether_api:betternether_netherwartforestedge
       nether_api:betternether_netherbonereef
       nether_api:betternether_netherpoorgrasslands
-      nb:crimson_forest
-      nb:warped_forest
-      nb:soul_sand_valley
+      #nb:crimson_forest
+      #nb:warped_forest
+      #nb:soul_sand_valley
     ]
   }
   caverns: [
