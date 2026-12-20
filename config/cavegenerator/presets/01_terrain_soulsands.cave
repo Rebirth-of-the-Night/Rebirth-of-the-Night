@@ -47,33 +47,6 @@
         }
       ]
     }
-    ### bottomside soul fire
-    {
-      height: [ 31, 120 ]
-      resolution: 4
-      replaceableBlocks: [
-        air
-      ]
-      generators: [
-        {
-          seed: 410
-          type: Simplex
-          frequency: 0.01
-          threshold: [ -1, 0.15 ]
-        }
-      ]
-      wallDecorators: [
-        {
-          states: nb:soul_fire
-          matchers: [ "nb:soul_soil", "minecraft:soul_sand" ]
-          directions: [ "down" ]
-          placement: overlay
-          height: [ 31, 120 ]
-          integrity: 0.012
-        }
-      ]
-      caveBlocks: []
-    }
   ]
   caveBlocks: [
     {

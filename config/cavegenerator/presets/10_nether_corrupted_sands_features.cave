@@ -79,5 +79,21 @@
       ]
       debugSpawns: false
     }
+    {
+      name: soul_fire
+      matchers: [ "nb:soul_soil", "minecraft:soul_sand" ]
+      directions: down
+      chance: 0.85
+      count: 6
+      offset: [ 0, 1, 0 ]
+      height: [ 31, 120 ]
+      solidChecks: [
+        [ 0, 0, 0 ]
+      ]
+      airChecks: [
+        [ 0, 1, 0 ]
+      ]
+      debugSpawns: false
+    }
   ]
 }
