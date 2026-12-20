@@ -99,7 +99,7 @@ zenClass MaterialBuilder {
   static masonryBrick = <contenttweaker:masonry_brick>;
   static looseStoneBrickBlockItem = <contenttweaker:loose_stone_bricks>;
   static looseStoneBrickBlockState = <blockstate:contenttweaker:loose_stone_bricks>;
-  static foundation = <contenttweaker:foundation_micomi>;
+  static foundation = <contenttweaker:foundation_mico>;
 
   val name as string;
   var stoneItem as IItemStack = null;

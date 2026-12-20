@@ -2968,13 +2968,24 @@ egg_block.setBlockLayer("CUTOUT");
 egg_block.setToolLevel(0);
 egg_block.register();
 
-var foundation_micomi = VanillaFactory.createBlock("foundation_micomi", <blockmaterial:Rock>);
-foundation_micomi.setCreativeTab(<creativetab:rotn_blocks>);
-foundation_micomi.setBlockSoundType(<soundtype:stone>);
-foundation_micomi.setBlockHardness(4.0);
-foundation_micomi.setBlockResistance(20.0);
-foundation_micomi.setToolLevel(0);
-foundation_micomi.register();
+var foundation_mico = VanillaFactory.createDirectionalBlock("foundation_mico", <blockmaterial:Rock>, "ALL", false, false);
+foundation_mico.placementFacingFunction = IPlacementFacingFunction.side();
+foundation_mico.setCreativeTab(<creativetab:rotn_blocks>);
+foundation_mico.setBlockSoundType(<soundtype:wood>);
+foundation_mico.setBlockHardness(4.0);
+foundation_mico.setBlockResistance(20.0);
+foundation_mico.setToolLevel(0);
+foundation_mico.register();
+
+var pillar_milm = VanillaFactory.createDirectionalBlock("pillar_milm", <blockmaterial:Wood>, "ALL", false, false);
+pillar_milm.placementFacingFunction = IPlacementFacingFunction.side();
+pillar_milm.setCreativeTab(<creativetab:rotn_blocks>);
+pillar_milm.setBlockSoundType(<soundtype:stone>);
+pillar_milm.setBlockHardness(3.0);
+pillar_milm.setBlockResistance(20.0);
+pillar_milm.setToolClass("axe");
+pillar_milm.setToolLevel(0);
+pillar_milm.register();
 
 var coba_star = VanillaFactory.createBlock("coba_star", <blockmaterial:Fire>);
 coba_star.setBlockSoundType(<soundtype:cloth>);

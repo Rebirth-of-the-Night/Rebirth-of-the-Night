@@ -1,0 +1,20 @@
+{
+  "forge_marker": 1,
+  "defaults": {
+    "model": "cube_column",
+    "textures": {
+      "end": "contenttweaker:blocks/milm_pillar_top",
+      "side": "contenttweaker:blocks/milm_pillar"
+    }
+  },
+  "variants": {
+    "normal": [{}],
+    "inventory": [{}],
+    "facing=up": [{}],
+    "facing=down": [{}],
+    "facing=north": [{ "x": 90 }],
+    "facing=south": [{ "x": 90 }],
+    "facing=east": [{ "x": 90, "y": 90 }],
+    "facing=west": [{ "x": 90, "y": 90 }]
+  }
+}
