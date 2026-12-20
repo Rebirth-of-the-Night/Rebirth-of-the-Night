@@ -1,0 +1,84 @@
+{
+  enabled: true
+  dimensions: [ -1 ]
+  replaceableBlocks: [
+    minecraft:soul_sand
+  ]
+  replaceDecorators: false
+  biomes: {
+    names: [
+      biomesoplenty:corrupted_sands
+    ]
+  }
+  caverns: [
+    ### base soul soil swap
+    {
+      height: [ 0, 255 ]
+      resolution: 4
+      generators: [
+        {
+          seed: 408
+          type: Simplex
+          frequency: 0.001
+          threshold: [ -1, 1 ]
+        }
+      ]
+    }
+    ### surface patches
+    {
+      height: [ 0, 255 ]
+      resolution: 4
+      generators: [
+        {
+          seed: 409
+          type: Simplex
+          frequency: 0.015
+          threshold: [ -1, -0.15 ]
+        }
+      ]
+      wallDecorators: [
+        {
+          states: minecraft:soul_sand
+          matchers: [ "nb:soul_soil" ]
+          directions: [ "down" ]
+          placement: embed
+          height: [ 0, 255 ]
+          integrity: 0.65
+        }
+      ]
+    }
+    ### bottomside soul fire
+    {
+      height: [ 31, 120 ]
+      resolution: 4
+      replaceableBlocks: [
+        air
+      ]
+      generators: [
+        {
+          seed: 410
+          type: Simplex
+          frequency: 0.01
+          threshold: [ -1, 0.15 ]
+        }
+      ]
+      wallDecorators: [
+        {
+          states: nb:soul_fire
+          matchers: [ "nb:soul_soil", "minecraft:soul_sand" ]
+          directions: [ "down" ]
+          placement: overlay
+          height: [ 31, 120 ]
+          integrity: 0.012
+        }
+      ]
+      caveBlocks: []
+    }
+  ]
+  caveBlocks: [
+    {
+      states: nb:soul_soil
+      height: [ 0, 255 ]
+    }
+  ]
+}

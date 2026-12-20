@@ -1,11 +1,12 @@
 {
-  enabled: false
+  enabled: true
   dimensions: [ -1 ]
   replaceableBlocks: [ "air" ]
   replaceDecorators: true
   biomes: {
-    names: [
-      nb:warped_forest
+    types: [
+      NETHER
+      HOT
     ]
   }
   caverns: [

@@ -7,35 +7,76 @@
   structures: [
     {
       name: thornstalk_x1
-      matchers: [ "minecraft:soul_sand" ]
+      matchers: [ "minecraft:soul_sand", "nb:soul_soil" ]
       directions: down
       chance: 1
-      count: 3
-      offset: [ 0, 0, 0 ]
-      airChecks: [ 0, 2, 0 ]
-      solidChecks: [ 0, -1, 0 ]
+      count: 6
+      offset: [ 0, 1, 0 ]
+      airChecks: [
+        [ 0, 1, 0 ]
+        [ 0, 2, 0 ]
+      ]
+      solidChecks: [
+        [ 0, 0, 0 ]
+      ]
+      height: [ 30, 140 ]
       debugSpawns: false
     }
     {
       name: thornstalk_x2
-      matchers: [ "minecraft:soul_sand" ]
+      matchers: [ "minecraft:soul_sand", "nb:soul_soil" ]
       directions: down
       chance: 1
-      count: 5
-      offset: [ 0, 0, 0 ]
-      airChecks: [ 0, 3, 0 ]
-      solidChecks: [ 0, -1, 0 ]
+      count: 6
+      offset: [ 0, 1, 0 ]
+      airChecks: [
+        [ 0, 1, 0 ]
+        [ 0, 2, 0 ]
+        [ 0, 3, 0 ]
+      ]
+      solidChecks: [
+        [ 0, 0, 0 ]
+      ]
+      height: [ 30, 140 ]
       debugSpawns: false
     }
     {
       name: thornstalk_x3
-      matchers: [ "minecraft:soul_sand" ]
+      matchers: [ "minecraft:soul_sand", "nb:soul_soil" ]
       directions: down
       chance: 1
-      count: 7
-      offset: [ 0, 0, 0 ]
-      airChecks: [ 0, 4, 0 ]
-      solidChecks: [ 0, -1, 0 ]
+      count: 6
+      offset: [ 0, 1, 0 ]
+      airChecks: [
+        [ 0, 1, 0 ]
+        [ 0, 2, 0 ]
+        [ 0, 3, 0 ]
+        [ 0, 4, 0 ]
+      ]
+      solidChecks: [
+        [ 0, 0, 0 ]
+      ]
+      height: [ 30, 140 ]
+      debugSpawns: false
+    }
+    {
+      name: ferroughtclad_small
+      matchers: [ "nb:soul_soil", "minecraft:soul_sand" ]
+      directions: down
+      chance: 0.06
+      count: 1
+      rotateRandomly: true
+      offset: [ 0, -1, 0 ]
+      height: [ 124, 134 ]
+      solidChecks: [
+        [ 0, 0, 0 ]
+        [ 4, 0, 0 ]
+        [ 0, 0, 10 ]
+        [ 4, 0, 10 ]
+      ]
+      airChecks: [
+        [ 2, 4, 5 ]
+      ]
       debugSpawns: false
     }
   ]

@@ -3,10 +3,11 @@
     "minecraft:hell",
     "biomesoplenty:phantasmagoric_inferno",
     "biomesoplenty:visceral_heap",
-    "biomesoplenty:corrupted_sands",
     "netherex:torrid_wasteland",
     "netherex:fungi_forest",
-    "nb:crimson_forest"
+    "nb:crimson_forest",
+	"nether_api:betternether_netherwartforest",
+	"nether_api:betternether_netherwartforestedge"
   ],
   "color": "#B62B34",
   "density": 0.5,

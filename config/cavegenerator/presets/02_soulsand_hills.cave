@@ -1,0 +1,35 @@
+{
+  enabled: true
+  dimensions: [ -1 ]
+  replaceableBlocks: [
+    air
+    minecraft:soul_sand
+    netherex:fiery_netherrack
+  ]
+  replaceDecorators: false
+  biomes: {
+    names: [
+      biomesoplenty:corrupted_sands
+    ]
+  }
+  clusters: [
+    {
+      states: nb:soul_soil
+      chance: 0.45
+      radiusX: 16
+      radiusY: 4
+      radiusZ: 12
+      centerHeight: [ 125, 127 ]
+      integrity: 1
+    }
+    {
+      states: nb:soul_soil
+      chance: 0.45
+      radiusX: 11
+      radiusY: 3
+      radiusZ: 16
+      centerHeight: [ 125, 127 ]
+      integrity: 1
+    }
+  ]
+}

@@ -5,8 +5,10 @@
     air
     netherrack
     netherex:fiery_netherrack
-    #nb:warped_grass
-    #nb:crimson_grass
+    nb:warped_grass
+    nb:crimson_grass
+    nb:soul_soil
+    minecraft:soul_sand
   ]
   replaceDecorators: true
   biomes: {
@@ -31,9 +33,9 @@
       nether_api:betternether_netherwartforestedge
       nether_api:betternether_netherbonereef
       nether_api:betternether_netherpoorgrasslands
-      #nb:crimson_forest
-      #nb:warped_forest
-      #nb:soul_sand_valley
+    ]
+    types: [
+      NETHER
     ]
   }
   caverns: [
@@ -156,6 +158,7 @@
         }
       ]
     }
+    ### low stepping buttes
     {
       height: [ 120, 134 ]
       resolution: 2

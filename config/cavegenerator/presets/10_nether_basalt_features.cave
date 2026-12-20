@@ -3,6 +3,10 @@
   dimensions: [ -1 ]
   biomes: {
     names: [ "netherex:torrid_wasteland" ]
+    types: [
+      # to target Nether Backport's basalt deltas so long as they are registered during INIT
+      MOUNTAIN
+    ]
   }
   structures: [
     {
