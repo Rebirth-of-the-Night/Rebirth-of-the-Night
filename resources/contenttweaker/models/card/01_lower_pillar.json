@@ -1,0 +1,19 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made by Foreck with Blockbench",
+	"textures": {
+		"layer0": "contenttweaker:cards/01_lower_pillar"
+	},
+	"elements": [
+		{
+			"from": [6.5, 0, 5.5],
+			"to": [9.5, 0, 10.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 8]},
+			"faces": {
+				"up": {"uv": [3.5, 0, 12.5, 16], "rotation": 180, "texture": "#layer0"},
+				"down": {"uv": [3.5, 0, 12.5, 16], "rotation": 180, "texture": "#layer0"}
+			}
+		}
+	],
+	"display": {}
+}
