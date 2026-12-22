@@ -1,0 +1,20 @@
+{
+  "biomes": [
+    "biometweaker:aether_cliffs"
+  ],
+  "chance": 0.15,
+  "color": "#E3E9F0",
+  "night_color": "#1D2229",
+  "density": 0.12,
+  "haze": 0.35,
+  "height_mode": "fixed",
+  "height": 32,
+  "rain_multiplier": 1.5,
+  "wind": 0.85,
+  "rain_wind": 1,
+  "sun_glow": 0.6,
+  "season_multiplier": {
+    "summer": 0.5,
+    "winter": 1.3
+  }
+}

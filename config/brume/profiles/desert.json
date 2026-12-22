@@ -1,0 +1,16 @@
+{
+  "biomes": [
+    "minecraft:desert",
+    "minecraft:desert_hills",
+    "minecraft:mutated_desert"
+  ],
+  "color": "#C9A76B",
+  "night_color": "#2A2216",
+  "density": 0.16,
+  "haze": 0.3,
+  "height_mode": "fixed",
+  "height": 40,
+  "wind": 1,
+  "chance": 0.15,
+  "sun_glow": 0.8
+}

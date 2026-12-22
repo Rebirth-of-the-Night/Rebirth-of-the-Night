@@ -1,0 +1,16 @@
+{
+  "biomes": [
+    "type:OCEAN"
+  ],
+  "color": "#7C8792",
+  "night_color": "#10151A",
+  "density": 0.004,
+  "haze": 0.4,
+  "height_mode": "fixed",
+  "height": 24,
+  "rain_multiplier": 18,
+  "thunder_multiplier": 1.5,
+  "wind": 0.1,
+  "rain_wind": 0.7,
+  "sun_glow": 0.3
+}
