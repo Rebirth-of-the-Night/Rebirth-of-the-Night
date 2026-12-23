@@ -1,0 +1,20 @@
+{
+	"textures": {
+		"liquid": "minecraft:blocks/concrete_white",
+		"particle": "#liquid"
+	},
+	"elements": [
+		{
+			"from": [6.05, 0.05, 6.05],
+			"to": [9.95, 3, 9.95],
+			"faces": {
+				"north": {"texture": "#liquid", "tintindex": 0},
+				"east": {"texture": "#liquid", "tintindex": 0},
+				"south": {"texture": "#liquid", "tintindex": 0},
+				"west": {"texture": "#liquid", "tintindex": 0},
+				"up": {"texture": "#liquid", "tintindex": 0},
+				"down": {"texture": "#liquid", "tintindex": 0}
+			}
+		}
+	]
+}

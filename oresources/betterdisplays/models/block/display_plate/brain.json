@@ -1,0 +1,35 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "betterdisplays:blocks/display_plate/brain",
+		"particle": "betterdisplays:blocks/display_plate/brain"
+	},
+	"elements": [
+		{
+			"from": [5, 1, 5],
+			"to": [11, 5, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 1, 7]},
+			"faces": {
+				"north": {"uv": [4, 12, 10, 16], "texture": "#0"},
+				"east": {"uv": [0, 5, 4, 12], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [4, 1, 10, 5], "texture": "#0"},
+				"west": {"uv": [0, 12, 4, 5], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [4, 5, 10, 12], "texture": "#0"},
+				"down": {"uv": [10, 5, 16, 12], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 0, 8],
+			"to": [9, 1, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, -1, 9]},
+			"faces": {
+				"north": {"uv": [11, 2, 13, 3], "texture": "#0"},
+				"east": {"uv": [13, 2, 16, 3], "texture": "#0"},
+				"south": {"uv": [11, 2, 13, 3], "texture": "#0"},
+				"west": {"uv": [13, 2, 16, 3], "texture": "#0"},
+				"down": {"uv": [11, 2, 13, 5], "texture": "#0"}
+			}
+		}
+	]
+}

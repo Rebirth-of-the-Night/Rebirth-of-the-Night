@@ -4,6 +4,7 @@
       "stackGroup":"books",
       "stackHeight":3
    },
+   "nyx:fallen_star":"betterdisplays:block/display_plate/fallen_star",
    "contenttweaker:01_lower_pillar":"contenttweaker:card/01_lower_pillar",
    "contenttweaker:02_lower_chain":"contenttweaker:card/02_lower_chain",
    "contenttweaker:03_lower_crown":"contenttweaker:card/03_lower_crown",
@@ -31,6 +32,25 @@
    "minecraft:spider_eye":{
       "jarFluid":{
          "name":"water",
+         "amount":850
+      }
+   },
+   "minecraft:fish":{
+      "jarFluid":{
+         "name":"water",
+         "amount":850
+      }
+   },
+   "contenttweaker:brain":{
+	  "model":"betterdisplays:block/display_plate/brain",
+      "jarFluid":{
+         "name":"polluted_water",
+         "amount":850
+      }
+   },
+   "minecraft:poisonous_potato":{
+      "jarFluid":{
+         "name":"toxin",
          "amount":850
       }
    },

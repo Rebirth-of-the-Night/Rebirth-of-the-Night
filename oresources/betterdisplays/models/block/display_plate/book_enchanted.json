@@ -1,0 +1,32 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made by Foreck with Blockbench",
+	"textures": {
+		"0": "betterdisplays:blocks/display_plate/book_enchanted",
+		"particle": "betterdisplays:blocks/display_plate/book_enchanted"
+	},
+	"elements": [
+		{
+			"from": [5, 0, 4],
+			"to": [11, 3, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 0, 4]},
+			"faces": {
+				"north": {"uv": [16, 9, 10, 12], "texture": "#0"},
+				"east": {"uv": [4, 0, 1, 8], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [10, 9, 16, 12], "texture": "#0"},
+				"west": {"uv": [10, 0, 13, 8], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [10, 8, 4, 0], "texture": "#0"},
+				"down": {"uv": [4, 8, 10, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [4.9, 2.1, 7],
+			"to": [5.9, 3.1, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4.9, 1.1, 7]},
+			"faces": {
+				"west": {"uv": [1, 11, 2, 13], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [1, 13, 2, 11], "texture": "#0"}
+			}
+		}
+	]
+}

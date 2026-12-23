@@ -1,0 +1,23 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made by Foreck with Blockbench",
+	"textures": {
+		"0": "betterdisplays:blocks/display_plate/cookie",
+		"particle": "betterdisplays:blocks/display_plate/cookie"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 6],
+			"to": [10, 1, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6, 0, 6]},
+			"faces": {
+				"north": {"uv": [6, 14, 10, 15], "texture": "#0"},
+				"east": {"uv": [6, 14, 10, 15], "texture": "#0"},
+				"south": {"uv": [6, 14, 10, 15], "texture": "#0"},
+				"west": {"uv": [6, 14, 10, 15], "texture": "#0"},
+				"up": {"uv": [6, 10, 10, 14], "texture": "#0"},
+				"down": {"uv": [6, 10, 10, 14], "texture": "#0"}
+			}
+		}
+	]
+}

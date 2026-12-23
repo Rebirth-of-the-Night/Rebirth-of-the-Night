@@ -1,0 +1,35 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made by Foreck with Blockbench",
+	"textures": {
+		"0": "betterdisplays:blocks/display_plate/cooked_fish",
+		"particle": "betterdisplays:blocks/display_plate/cooked_fish"
+	},
+	"elements": [
+		{
+			"from": [6.5, 0, 4],
+			"to": [9.5, 1, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6, 0, 6]},
+			"faces": {
+				"north": {"uv": [9, 3, 6, 4], "texture": "#0"},
+				"east": {"uv": [9, 4, 10, 12], "rotation": 90, "texture": "#0"},
+				"south": {"uv": [6, 12, 9, 13], "texture": "#0"},
+				"west": {"uv": [5, 12, 6, 4], "rotation": 90, "texture": "#0"},
+				"up": {"uv": [6, 4, 9, 12], "texture": "#0"},
+				"down": {"uv": [6, 12, 9, 4], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6, 0.4, 12],
+			"to": [10, 0.4, 14],
+			"faces": {
+				"north": {"uv": [0, 0, 0, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 0, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 0, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 0, 0], "texture": "#0"},
+				"up": {"uv": [10, 14, 6, 16], "texture": "#0"},
+				"down": {"uv": [6, 14, 10, 16], "texture": "#0"}
+			}
+		}
+	]
+}
