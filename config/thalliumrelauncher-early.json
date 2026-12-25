@@ -37,6 +37,5 @@
     "net.minecraft.util.EnumParticleTypes",
     "net.minecraft.entity.passive.HorseArmorType",
     "net.minecraft.util.EnumBlockRenderType"
-  ],
-  "distantHorizonsCompat": true
+  ]
 }

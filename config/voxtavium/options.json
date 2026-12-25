@@ -13,7 +13,7 @@
     "use_smooth_sky": false,
     "cloud_height_offset": 0,
     "terrain_fog": true,
-    "terrain_fog_distance": 0,
+    "terrain_fog_distance_reduction": 0,
     "use_fast_cloud_cache": true,
     "preserve_modded_fluid_materials": true,
     "use_provider_shader_dimensions": true
