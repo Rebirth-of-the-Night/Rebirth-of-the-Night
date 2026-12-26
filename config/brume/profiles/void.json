@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "biomes": [],
+  "color": "#000000",
+  "night_color": "#000000",
+  "density": 0.5,
+  "haze": 1.0,
+  "height_mode": "cave",
+  "height": 64,
+  "sun_glow": 0.0,
+  "effects": {
+    "minecraft:blindness": 0
+  }
+}

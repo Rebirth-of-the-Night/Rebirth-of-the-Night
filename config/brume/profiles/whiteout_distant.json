@@ -1,0 +1,13 @@
+{
+  "biomes": [
+    "biometweaker:tazdahir_tundra"
+  ],
+  "color": "#ffffff",
+  "night_color": "#A5A5A5",
+  "density": 0.2,
+  "haze": 0.25,
+  "height_mode": "fixed",
+  "height": 5,
+  "rain_multiplier": 4.0,
+  "dawn_multiplier": 2.0
+}

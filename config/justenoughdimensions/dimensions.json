@@ -2,6 +2,7 @@
     "dimensions": [
         {
             "dim": -1,
+			"worldinfo": {},
             "override": true,
             "dimensiontype": {
                 "id": -1,
@@ -18,6 +19,10 @@
         },
 		{
             "dim": 9,
+            "worldinfo": {
+                "generatorName": "flat",
+                "generatorOptions": "3;256*minecraft:air;1;caves,ravines,decoration"
+            },
             "chunkgenerator": "com.noobanidus.superflatcaves.ChunkGeneratorFlatCaves",
             "dimensiontype": {
                 "id": 9,
@@ -26,10 +31,6 @@
                 "keeploaded": false,
                 "worldprovider": "WorldProviderSurfaceJED",
                 "require_exact_match": true
-            },
-            "worldinfo": {
-                "generatorName": "flat",
-                "generatorOptions": "3;256*minecraft:air;1;caves,ravines,decoration"
             },
             "worldinfo_onetime": {
                 "SpawnX": 256,
@@ -46,6 +47,10 @@
         },
         {
             "dim": 27,
+            "worldinfo": {
+                "generatorName": "flat",
+                "generatorOptions": "3;1*minecraft:bedrock,254*minecraft:stone,1*minecraft:bedrock;1;caves,ravines,decoration,mineshaft"
+            },
 		    "biome": "biometweaker:depths",
             "chunkgenerator": "com.shinoow.beneath.common.world.gen.ChunkProviderDeepDank",
             "dimensiontype": {
@@ -61,28 +66,41 @@
                 "SkyColor": "000000",
                 "FogColor": "834210",
                 "SkyDisableFlags": 7
-            },
-            "worldinfo": {
-                "generatorName": "flat",
-                "generatorOptions": "3;1*minecraft:bedrock,254*minecraft:stone,1*minecraft:bedrock;1;caves,ravines,decoration,mineshaft"
             }
         },
-        {
-            "dim": 100,
-            "biome": "minecraft:void",
-            "dimensiontype": {
-                "id": 100,
-                "name": "Worldspines",
-                "worldprovider": "WorldProviderSurfaceJED",
-                "require_exact_match": true
-            },
-            "worldinfo_onetime": {
-                "generatorName": "flat",
-                "generatorOptions": "3;minecraft:air;1;"
+		{
+			"dim": 100,
+			"worldinfo": {},
+			"biome": "minecraft:void",
+			"dimensiontype": {
+				"id": 100,
+				"name": "Worldspines",
+				"worldprovider": "WorldProviderSurfaceJED",
+				"require_exact_match": true
+			},
+			"worldinfo_onetime": {
+				"GameType": 2,
+				"generatorName": "flat",
+				"generatorOptions": "3;minecraft:air;1;",
+				"DayTime": 12541,
+				"GameRules": {
+					"doDaylightCycle": "false",
+                    "keepInventory": "true"
+				}
+			},
+            "jed": {
+                "PlayerInventoryGroup": "ViroInv",
+				"ForceGameMode": true,
+                "SkyRenderType": 1,
+                "SkyColor": "000000",
+                "FogColor": "000000",
+                "DisableDawnDuskColors": true,
+                "SkyDisableFlags": 3
             }
-        },
+		},
         {
             "dim": 999,
+			"worldinfo": {},
             "biome": "minecraft:hell",
             "chunkgenerator": "com.shinoow.beneath.common.world.gen.ChunkProviderDeepDank",
             "dimensiontype": {
@@ -114,6 +132,7 @@
         },
 		{
             "dim": 666,
+			"worldinfo": {},
             "normal_biomes": true,
             "dimensiontype": {
                 "id": 666,
@@ -147,11 +166,13 @@
         },
 		{
             "dim": -343800852,
+			"worldinfo": {},
             "unregister": true,
             "disable_teleporting_to": true
         },
         {
             "dim": 28,
+			"worldinfo": {},
             "biome": "biometweaker:abyssal_depths",
             "dimensiontype": {
                 "id": 28,
@@ -181,12 +202,13 @@
                 "SpawnPointSearchType": {
                     "type": "cavern",
                     "min_y": 10,
-                    "max_y": 240
+                    "max_y": 140
                 }
             }
         },
         {
             "dim": 26,
+			"worldinfo": {},
             "biome": "biometweaker:abyssal_depths",
             "dimensiontype": {
                 "id": 26,
@@ -216,8 +238,37 @@
                 "SpawnPointSearchType": {
                     "type": "cavern",
                     "min_y": 10,
-                    "max_y": 240
+                    "max_y": 140
                 }
+            }
+        },
+		{
+            "dim": 3322,
+            "biome": "biometweaker:tazdahir_tundra",
+            "dimensiontype": {
+                "name": "Tazdahir",
+                "worldprovider": "WorldProviderSurfaceJED",
+                "require_exact_match": true
+            },
+            "worldinfo_onetime": {
+                "MapFeatures": 0,
+                "generatorOptions": "{\"useCaves\":false,\"useRavines\": false}",
+                "GameRules": {
+                    "doMobSpawning": "false"
+                }
+            },
+            "jed": {
+                "PlayerInventoryGroup": "NoInv",
+                "CanSpawnHostiles": false,
+                "CanSpawnPeacefulMobs": false,
+                "SkyRenderType": 2,
+                "SkyDisableFlags": 4,
+                "CloudRenderer": "DummyRenderer",
+                "DisableDawnDuskColors": true,
+                "SkyColor": "000000",
+                "FogColor": "000400",
+                "CanRespawnHere": false,
+                "RespawnDimension": 0
             }
         }
     ]

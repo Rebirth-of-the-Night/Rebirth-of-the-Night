@@ -1,0 +1,14 @@
+{
+  "biomes": [
+    "type:NETHER"
+  ],
+  "dimensions": [
+    -1
+  ],
+  "color": "#C4552A",
+  "density": 0.035,
+  "haze": 0.55,
+  "height_mode": "absolute",
+  "top_y": 42,
+  "wind": 0.15
+}

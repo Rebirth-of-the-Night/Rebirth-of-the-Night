@@ -6,7 +6,7 @@
 	"biomesoplenty:alps_foothills"
   ],
   "color": "#ffffff",
-  "night_color": "#ffffff",
+  "night_color": "#A5A5A5",
   "density": 0.01,
   "haze": 0.25,
   "height_mode": "absolute",
