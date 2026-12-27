@@ -94,7 +94,7 @@
     "use_camera_section_occlusion": true,
     "use_block_face_culling": true,
     "leaf_face_culling_mode": "OFF",
-    "use_compact_vertex_format": true,
+    "use_compact_vertex_format": false,
     "use_item_performance": true,
     "use_translucent_face_sorting_v2": true,
     "use_render_pass_optimizations": true,
