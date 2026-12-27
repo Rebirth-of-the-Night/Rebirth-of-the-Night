@@ -7,7 +7,7 @@
     "weather_quality": "DEFAULT",
     "enable_vignette": true,
     "smooth_entity_lighting": false,
-    "dynamic_lighting": false,
+    "dynamic_lighting": true,
     "dynamic_light_limit": 128,
     "dynamic_light_non_item_sources": true,
     "use_smooth_sky": false,
