@@ -51,6 +51,7 @@ tile.contentcreator.cincinnasite_brick_stairs.name=Cincinnasite Brick Stairs
 tile.contentcreator.polished_raktan_stairs.name=Polished Raktan Stairs
 tile.contentcreator.smooth_raktan_stairs.name=Smooth Raktan Stairs
 tile.contentcreator.raktan_brick_stairs.name=Raktan Brick Stairs
+tile.contentcreator.worldspine_stairs.name=Worldspine
 
 // CoT Slabs
 
@@ -65,6 +66,7 @@ tile.contentcreator.cincinnasite_brick_slab.name=Cincinnasite Brick Slab
 tile.contentcreator.polished_raktan_slab.name=Polished Raktan Slab
 tile.contentcreator.smooth_raktan_slab.name=Smooth Raktan Slab
 tile.contentcreator.raktan_brick_slab.name=Raktan Brick Slab
+tile.contentcreator.worldspine_brick_slab.name=Worldspine
 
 tile.contentcreator.white_sandstone_brick_slab.name= White Sandstone Brick Slab
 tile.contentcreator.red_granite_sandstone_brick_slab.name= Red Granite Sandstone Brick Slab

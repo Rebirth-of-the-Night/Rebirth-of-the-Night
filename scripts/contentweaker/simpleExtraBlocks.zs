@@ -1,4 +1,5 @@
 #loader contenttweaker
+#priority 1
 
 import mods.contenttweaker.CreativeTab;
 import mods.contenttweaker.VanillaFactory;
@@ -233,80 +234,6 @@ scythe_statuette.setToolLevel(0);
 scythe_statuette.setBlockLayer("CUTOUT");
 scythe_statuette.setToolClass("none");
 scythe_statuette.register();
-
-// Steel Support
-var steel_support = VanillaFactory.createDirectionalBlock("steel_support", <blockmaterial:Iron>, "ALL", false, false);
-steel_support.placementFacingFunction = IPlacementFacingFunction.side();
-steel_support.axisAlignedBB = AxisAlignedBB.create(
-     5.0 / 16.0,
-     5.0 / 16.0,
-     0.0 / 16.0,
-	11.0 / 16.0,
-    11.0 / 16.0,
-    16.0 / 16.0
-	);
-steel_support.setCreativeTab(<creativetab:rotn_blocks>);
-steel_support.setBlockHardness(20.5);
-steel_support.setFullBlock(false);
-steel_support.setLightOpacity(0);
-steel_support.setBlockLayer("CUTOUT");
-steel_support.setToolLevel(0);
-steel_support.setToolClass("pickaxe");
-steel_support.register();
-
-var paper_1 = VanillaFactory.createBlock("paper_1", <blockmaterial:Grass>);
-paper_1.axisAlignedBB = AxisAlignedBB.create(
-     0.0 / 16.0,
-     0.0 / 16.0,
-     0.0 / 16.0,
-	16.0 / 16.0,
-	1.0 / 16.0,
-    16.0 / 16.0
-	);
-paper_1.setCreativeTab(<creativetab:rotn_blocks>);
-paper_1.setBlockHardness(0.1);
-paper_1.setBlockResistance(1.0);
-paper_1.setFullBlock(false);
-paper_1.setLightOpacity(0);
-paper_1.setBlockLayer("CUTOUT");
-paper_1.setToolClass("none");
-paper_1.register();
-
-var paper_2 = VanillaFactory.createBlock("paper_2", <blockmaterial:Grass>);
-paper_2.axisAlignedBB = AxisAlignedBB.create(
-     0.0 / 16.0,
-     0.0 / 16.0,
-     0.0 / 16.0,
-	16.0 / 16.0,
-	1.0 / 16.0,
-    16.0 / 16.0
-	);
-paper_2.setCreativeTab(<creativetab:rotn_blocks>);
-paper_2.setBlockHardness(0.1);
-paper_2.setBlockResistance(1.0);
-paper_2.setFullBlock(false);
-paper_2.setLightOpacity(0);
-paper_2.setBlockLayer("CUTOUT");
-paper_2.setToolClass("none");
-paper_2.register();
-
-var paper_3 = VanillaFactory.createBlock("paper_3", <blockmaterial:Grass>);
-paper_3.axisAlignedBB = AxisAlignedBB.create(
-     0.0 / 16.0,
-     0.0 / 16.0,
-     0.0 / 16.0,
-	16.0 / 16.0,
-	1.0 / 16.0,
-    16.0 / 16.0
-	);
-paper_3.setCreativeTab(<creativetab:rotn_blocks>);
-paper_3.setBlockHardness(0.1);
-paper_3.setBlockResistance(1.0);
-paper_3.setFullBlock(false);
-paper_3.setLightOpacity(0);
-paper_3.setBlockLayer("CUTOUT");
-paper_3.setToolClass("none");
-paper_3.register();
 
 var ferrought = VanillaFactory.createBlock("ferrought_flesh_deposit", <blockmaterial:Iron>);
 ferrought.setBlockHardness(35.0);

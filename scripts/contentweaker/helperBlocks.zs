@@ -17,9 +17,20 @@ import mods.contenttweaker.World;
 import crafttweaker.item.IItemStack;
 import mods.contenttweaker.BlockState;
 
-//
-//File intended to store block registry helper functions, their uses, and their recipes.
-//
+/*
+File intended to store block registry helper functions, their uses, and their recipes. Currently divided in:
+- curtain
+- post
+- post_cross
+- post_brace
+- arch
+- large_arch
+- sconce
+- large_sconce
+- sconce_arch
+- barrier (disabled)
+- support
+*/
 
 val curtainArray = ["white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray", "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black", "trans", "checkered", "eye", "peak", "royal", "patterned", "beige", "cloud"] as string[];
 
@@ -308,6 +319,29 @@ sconce_arch.register();
 //
 //}
 
+function registerSupport(name as string, material as BlockMaterial, hardness as float, resistance as float, tool as string, sound as SoundType, toolLevel as int) {
+
+    var support = VanillaFactory.createDirectionalBlock(name+"_support", material, "ALL", false, false);
+support.placementFacingFunction = IPlacementFacingFunction.side();
+support.axisAlignedBB = AxisAlignedBB.create(
+     5.0 / 16.0,
+     5.0 / 16.0,
+     0.0 / 16.0,
+	11.0 / 16.0,
+    11.0 / 16.0,
+    16.0 / 16.0
+	);
+support.setCreativeTab(<creativetab:rotn_blocks>);
+support.setBlockHardness(hardness);
+support.setBlockResistance(resistance);
+support.setFullBlock(false);
+support.setLightOpacity(0);
+support.setBlockLayer("CUTOUT");
+support.setBlockSoundType(sound);
+support.setToolLevel(toolLevel);
+support.setToolClass(tool);
+support.register();
+}
 
 
 
@@ -333,8 +367,9 @@ sconce_arch.register();
 //
 // DOES NOT CURRENTLY WORK! registerBarrier(name as string)
 // example: registerBarrier("fleshweave");
-
-
+//
+// registerSupport(name as string, material as BlockMaterial, hardness as float, resistance as float, tool as string, sound as SoundType, toolLevel as int)
+// example: registerSupport("steel", <blockmaterial:Iron>, 20.5, 1.0, "pickaxe", <soundtype:metal>, 0);
 
 
 //registerPost
@@ -397,3 +432,7 @@ registerSconce("raktan", <blockmaterial:Rock>, 1.0, 2.0, "pickaxe", <soundtype:s
 //registerBarrier("fleshweave");
 //registerBarrier("steel");
 
+//registerSupport
+
+registerSupport("steel", <blockmaterial:Iron>, 20.5, 1.0, "pickaxe", <soundtype:metal>, 0);
+registerSupport("worldspine", <blockmaterial:Rock>, 350.0, 3600000.0, "pickaxe", <soundtype:stone>, 99);

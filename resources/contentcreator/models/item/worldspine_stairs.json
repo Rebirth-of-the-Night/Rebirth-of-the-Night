@@ -1,0 +1,8 @@
+{
+	"parent": "block/stairs",
+	"textures": {
+        "bottom": "contenttweaker:blocks/planarspsp2",
+        "top": "contenttweaker:blocks/planarspsp2",
+        "side": "contenttweaker:blocks/planarspsp2"
+	}
+}

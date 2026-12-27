@@ -263,7 +263,6 @@ tile.contenttweaker.spruce_lacquered.name=Spruce Lacquered Boards
 tile.contenttweaker.stalagnate_boards.name=Stalagnate Nailed Boards
 tile.contenttweaker.stalagnate_lacquered.name=Stalagnate Lacquered Boards
 tile.contenttweaker.star_block.name=Block of Stars
-tile.contenttweaker.steel_support.name=Steel Support
 tile.contenttweaker.stoked_fire_block.name=Hibachi stoked by Bellows 
 tile.contenttweaker.sunstone_block.name=Block of Sunstone
 tile.contenttweaker.tailoring_tools.name=Tailoring Toolscon
@@ -299,6 +298,13 @@ tile.contenttweaker.dread_cold_cluster.name=Dread Crystal Cluster
 tile.contenttweaker.dread_cold_geode.name=Dread Crystal Geode
 tile.contenttweaker.wyrmwood_boards.name=Wyrmwood Nailed Boards
 tile.contenttweaker.wyrmwood_lacquered.name=Wyrmwood lacquered Boards
+
+#------------------------------------------------------------------------------
+# Support
+#------------------------------------------------------------------------------
+
+tile.contenttweaker.steel_support.name=Steel Support
+tile.contenttweaker.worldspine_support.name=Worldspine
 
 #------------------------------------------------------------------------------
 # Unorganized items A-Z
