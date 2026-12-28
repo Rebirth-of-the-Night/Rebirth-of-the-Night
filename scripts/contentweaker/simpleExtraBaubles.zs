@@ -160,10 +160,56 @@ ludom_bundle.onWornTick = function(bauble, wearer) {
             else if(bauble.tag.primo.asString() == "contenttweaker:08_lower_fallen_droplet" && !player.isPotionActive(<potion:potioncontrol:primo_cooldown>)){//fallen droplet
                 player.addPotionEffect(<potion:potioncontrol:primo_fallen_droplet>.makePotionEffect(210, 0));
             }
-            else{
-                return;
-            }
         } 
+        if (!player.world.isRemote() && bauble.hasTag && player.world.getWorldTime() % 20 == 0 as long) {
+            if(bauble.tag.blessing.asString() == "contenttweaker:09_upper_blind_monarch"){
+                player.addPotionEffect(<potion:potioncontrol:blessing_blind_monarch>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.blessing.asString() == "contenttweaker:10_upper_shapeshifter"){
+                player.addPotionEffect(<potion:potioncontrol:blessing_shapeshifter>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.blessing.asString() == "contenttweaker:11_upper_winged_flower"){
+                player.addPotionEffect(<potion:potioncontrol:blessing_winged_flower>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.blessing.asString() == "contenttweaker:12_upper_headed_urn"){
+                player.addPotionEffect(<potion:potioncontrol:blessing_headed_urn>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.blessing.asString() == "contenttweaker:13_upper_veiled_shadow"){
+                player.addPotionEffect(<potion:potioncontrol:blessing_veiled_shadow>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.blessing.asString() == "contenttweaker:15_upper_beheaded"){
+                player.addPotionEffect(<potion:potioncontrol:blessing_beheaded>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.blessing.asString() == "contenttweaker:16_upper_wandering_mind"){
+                player.addPotionEffect(<potion:potioncontrol:blessing_wandering_mind>.makePotionEffect(210, 0));
+            }
+        }
+        if (!player.world.isRemote() && bauble.hasTag && player.world.getWorldTime() % 20 == 0 as long) {
+            if(bauble.tag.curse.asString() == "contenttweaker:09_upper_blind_monarch"){
+                player.addPotionEffect(<potion:potioncontrol:curse_blind_monarch>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.curse.asString() == "contenttweaker:10_upper_shapeshifter"){
+                player.addPotionEffect(<potion:potioncontrol:curse_shapeshifter>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.curse.asString() == "contenttweaker:11_upper_winged_flower"){
+                player.addPotionEffect(<potion:potioncontrol:curse_winged_flower>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.curse.asString() == "contenttweaker:12_upper_headed_urn"){
+                player.addPotionEffect(<potion:potioncontrol:curse_headed_urn>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.curse.asString() == "contenttweaker:13_upper_veiled_shadow"){
+                player.addPotionEffect(<potion:potioncontrol:curse_veiled_shadow>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.curse.asString() == "contenttweaker:14_upper_imprisoned"){
+                player.addPotionEffect(<potion:potioncontrol:curse_imprisoned>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.curse.asString() == "contenttweaker:15_upper_beheaded"){
+                player.addPotionEffect(<potion:potioncontrol:curse_beheaded>.makePotionEffect(210, 0));
+            }
+            else if(bauble.tag.curse.asString() == "contenttweaker:16_upper_wandering_mind"){
+                player.addPotionEffect(<potion:potioncontrol:curse_wandering_mind>.makePotionEffect(210, 0));
+            }
+        }
     }
 };
 ludom_bundle.baubleType = "CHARM";
