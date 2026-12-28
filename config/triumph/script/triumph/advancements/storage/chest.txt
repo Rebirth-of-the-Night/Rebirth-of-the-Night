@@ -10,8 +10,37 @@ setShowToast(true)
 //Set the advancement to not send a chat message when it is achieved.
 setAnnounceToChat(false)
 
-criteria = addCriteria("Craft Chest", "minecraft:inventory_changed")
-criteria.addItem(<ore:chestWood>)
+criteria1 = addCriteria("Sturdy Stone", "minecraft:inventory_changed")
+criteria1.addItem(<quark:sturdy_stone>)
+
+criteria2 = addCriteria("Dry Fitted Conglomerate Stone", "minecraft:inventory_changed")
+criteria2.addItem(<contenttweaker:dry_fitted_conglomerate_stone>)
+
+criteria3 = addCriteria("Rammed Earth Vanilla Dirt", "minecraft:inventory_changed")
+criteria3.addItem(<contenttweaker:rammed_earth_vanilla_dirt>)
+
+criteria4 = addCriteria("Rammed Earth Loamy Dirt", "minecraft:inventory_changed")
+criteria4.addItem(<contenttweaker:rammed_earth_loamy_dirt>)
+
+criteria5 = addCriteria("Rammed Earth Sandy Dirt", "minecraft:inventory_changed")
+criteria5.addItem(<contenttweaker:rammed_earth_sandy_dirt>)
+
+criteria6 = addCriteria("Rammed Earth Silty Dirt", "minecraft:inventory_changed")
+criteria6.addItem(<contenttweaker:rammed_earth_silty_dirt>)
+
+criteria7 = addCriteria("Loose Mud Bricks", "minecraft:inventory_changed")
+criteria7.addItem(<contenttweaker:loose_mud_bricks>)
+
+criteria8 = addCriteria("Loose Clay Bricks", "minecraft:inventory_changed")
+criteria8.addItem(<contenttweaker:loose_clay_bricks>)
+
+criteria9 = addCriteria("Loose Adobe Bricks", "minecraft:inventory_changed")
+criteria9.addItem(<contenttweaker:loose_adobe_bricks>)
+
+criteria10 = addCriteria("Loose Refractory Bricks", "minecraft:inventory_changed")
+criteria10.addItem(<contenttweaker:loose_refractory_bricks>)
+
+setRequirements("any")
 
 hideLines()
 alwaysVisible()

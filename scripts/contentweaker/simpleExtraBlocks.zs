@@ -1327,12 +1327,12 @@ raw_mythril.register();
 // The Small Door
 var small_door = VanillaFactory.createDirectionalBlock("small_door", <blockmaterial:Iron>, "HORIZONTAL", false, true);
 small_door.axisAlignedBB = AxisAlignedBB.create(
-     2.0 / 16.0,
      0.0 / 16.0,
-     2.0 / 16.0,
-	14.0 / 16.0,
+     0.0 / 16.0,
+     5.0 / 16.0,
+	16.0 / 16.0,
     16.0 / 16.0,
-    14.0 / 16.0
+    11.0 / 16.0
 	);
 small_door.setCreativeTab(<creativetab:rotn_blocks>);
 small_door.setBlockSoundType(<soundtype:stone>);

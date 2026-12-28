@@ -1,0 +1,34 @@
+{
+  "name": "Gases",
+  "icon": "adpother:degassing",
+  "category": "environment",
+  "read_by_default":"true",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Some hazards are harder to see than others. All around the world there are different types of miasma and gases, some harder to identify than others. Noxious gases usually come from the depths of Khaedyr, so I should be prepared before venturing underground."
+    },
+    {
+      "type": "text",
+      "title": "Degassing",
+      "text": "The hot fumes that get trapped in lava pools deep underground. Although highly toxic, it's easy to avoid and it does not blow up. If it goes up, it's just hot poison, not methane... $(br2)There's no practical use to this other than being annoying."
+    },
+    {
+      "type": "text",
+      "title": "Volcanic Fumes",
+      "text": "In small concentrations, exposed degassing just floats away and dissipates into the rosy petals of the skylands. A volcano is different. The degassing escaping from the caldera is scorching and will burn my lungs as soon as I step in, unless I'm coated in $(thing)Fire Resistance$(). However, I might build an enclosed space in there to escape the fumes."
+    },
+    {
+      "type": "text",
+      "title": "Methane",
+      "text": "Inconspicuous death. Methane is a heavy, and extremely flammable gas; inadvertedly walking into a space filled with it carrying a flame would spell the end for me. Luckily for me, it's usually trapped in noticeable coalbeds underground, and will congregate on the floor instead of floating up like usual degassing. I might find other $(l:innovation/burn/mossthane)utilities$() for it as well."
+    },
+    {
+      "type": "relations",
+      "entries": [
+        "innovation/burn/mossthane",
+        "survival/death"
+      ]
+    }
+  ]
+}

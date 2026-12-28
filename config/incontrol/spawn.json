@@ -356,13 +356,13 @@
 // salmon
 {
     "dimension": 0,
-    "mob": "futuremc:salmon",
+    "mob": "oe:salmon",
 	"autumn": true,
     "result": "default"
  },
  {
     "dimension": 0,
-    "mob": "futuremc:salmon",
+    "mob": "oe:salmon",
     "result": "deny"
  },
   

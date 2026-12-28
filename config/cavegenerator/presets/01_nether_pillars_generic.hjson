@@ -108,7 +108,6 @@
         cache: true
         frequency: 0.015
         octaves: 2
-        gain: 0.4
         range: [ -28, 0 ]
       }
       generators: [
@@ -138,7 +137,6 @@
         cache: true
         frequency: 0.02
         octaves: 2
-        gain: 0.4
         range: [ -22, 0 ]
       }
       generators: [
@@ -168,7 +166,6 @@
         cache: true
         frequency: 0.025
         octaves: 2
-        gain: 0.4
         range: [ -4, 0 ]
       }
       generators: [
@@ -229,37 +226,6 @@
         startVal: 0
         factor: 0.4
         randFactor: 0.2
-      }
-      branches: {
-        chance: 0.14
-        count: 2
-        distance: 55
-        scale: {
-          startVal: 0.75
-          startValRandFactor: 0.35
-          factor: 0.985
-        }
-        stretch: {
-          startVal: 12
-        }
-        yaw: {
-          startVal: 0.65
-          startValRandFactor: 0.35
-        }
-        dYaw: {
-          startVal: 0
-          factor: 0.2
-          randFactor: 0.65
-        }
-        pitch: {
-          startVal: 0
-          startValRandFactor: 0.04
-        }
-        dPitch: {
-          startVal: 0
-          factor: 0.4
-          randFactor: 0.15
-        }
       }
       cutoffStrength: 2
       noiseYFactor: 1.5

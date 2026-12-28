@@ -154,7 +154,7 @@
 	[songs.Mirrormere]
 		triggers = [ "dimension-overworld" ]
 	[songs.Moonless Night]
-		triggers = [ "newmoon" ]
+		triggers = [ "time-newmoon" ]
 	[[songs.Moonsong]]
 		triggers = [ "dimension-overworld", "raining" ]
 	[[songs.Moonsong]]

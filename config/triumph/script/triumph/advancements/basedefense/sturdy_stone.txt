@@ -1,4 +1,4 @@
-setIcon(<contenttweaker:dry_fitted_coade_stone>)
+setIcon(<contenttweaker:dry_fitted_conglomerate_stone>)
 setTitle("Tough as Stone")
 setDescription("Dry Fitted Stone, Rammed Earth, and most Bricks have increased hardness and are great for walls!")
 

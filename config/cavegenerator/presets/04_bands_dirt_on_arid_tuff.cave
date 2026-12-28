@@ -21,9 +21,9 @@
         seed: 99
         threshold: [ -0.2, 0.2 ]
         frequency: 0.015
-        warp: Simplex2
-        warpAmplitude: 2
-        warpFrequency: 0.06
+        perturb: true
+        perturbAmp: 2
+        perturbFreq: 0.06
         fractal: FBM
         stretch: 2
       }

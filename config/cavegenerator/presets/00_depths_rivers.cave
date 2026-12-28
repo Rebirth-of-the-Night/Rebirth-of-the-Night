@@ -1,6 +1,8 @@
 {
   dimensions: [ 27 ]
-  biome: [ "river" ]
+  biomes: {
+    names: [ "minecraft:river" ]
+  }
   layers: [
     {
       state: adpother:dust:2

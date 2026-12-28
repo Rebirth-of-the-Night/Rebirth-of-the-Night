@@ -1,0 +1,29 @@
+{
+  "name":"Mossthane",
+  "icon":"contenttweaker:charmpeat",
+  "category":"innovation_burn",
+  "sortnum":4,
+  "read_by_default":"true",
+  "pages":[
+    {
+      "type": "spotlight",
+      "title": "Mossthane",
+      "item": "contenttweaker:charmpeat",
+      "text": "$(item)Mossthane$() is a wonder-fuel block. It can easily smelt 24 items, and can last up to 6 minutes in a $(l:innovation/burn/kiln)refractory kiln$(), but its secret power resides in the high temperatures it can achieve in a burner or valken heater; however, the process to obtaining it is troublesome."
+    },
+    {
+      "type": "text",
+	  "text": "To craft mossthane, I need to find deposits of $(item)Peat$(), $(item)Moss$(), and $(l:environment/gases)Methane.$() Peat is found on most types of swamps and is a decent fuel on its own; moss blocks are mostly found below forests in overgrown caves, and can absorb methane extremely well. Combine the two, and I get $(item)Mossy Peat$(), rich as $(item)mulch$() and surprisingly bouncy..."
+    },
+    {
+      "type": "text",
+	  "text": "By placing $(item)Mossy Peat$() $(t:Mossy Peat must be touching Methane blocks)$(thing)directly beside methane deposits$(), it will absorb the gas entirely and become $(item)Mossthane$(), which can be used in a $(l:innovation/burn/valken_heater)Valken Heater$() for stoked fires, or in a $(item)Burner Heater$() for the maximum smelting temperature when filling all of its slots."
+    },
+    {
+      "type":"relations",
+      "entries":[
+        "environment/gases"
+      ]
+    }
+  ]
+}

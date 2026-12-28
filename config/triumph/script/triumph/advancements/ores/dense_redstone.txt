@@ -1,4 +1,4 @@
-setIcon("<pyrotech:material:36>")
+setIcon(<pyrotech:material:36>)
 setTitle("Powered by...")
 setDescription("Mine dense redstone, a mysteriously compact energy source that outcrops near common redstone")
 

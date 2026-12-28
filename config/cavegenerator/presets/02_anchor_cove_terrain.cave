@@ -26,7 +26,6 @@
         range: [ 0, 160 ]
       }
       generators: {
-        seed: 99
         stretch: 0
         invert: true
       }
@@ -38,8 +37,5 @@
       matchers: air
       placement: overlay
       directions: up
-      generators: {
-        seed: 99
-      }
     } ]
 }

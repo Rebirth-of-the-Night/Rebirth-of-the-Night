@@ -777,19 +777,13 @@ Chopping.addRecipe("biomesoplenty:log_4", 9, "hitwithaxe:debarked_dead", 2, <hit
 Chopping.addRecipe("hitwithaxe:debarked_dead", 32767, <minecraft:stick> * 2);
 //Plank -> Stick
 Chopping.addRecipe("minecraft:planks", 32767, <minecraft:stick> * 2);
-Chopping.addRecipe("plants2:planks", 32767, <minecraft:stick> * 2);
-Chopping.addRecipe("plants2:crystal_planks", 32767, <minecraft:stick> * 2);
-Chopping.addRecipe("integrateddynamics:menril_planks", 32767, <minecraft:stick> * 2);
 Chopping.addRecipe("thaumcraft:plank_silverwood", 32767, <minecraft:stick> * 2);
 Chopping.addRecipe("thaumcraft:plank_greatwood", 32767, <minecraft:stick> * 2);
 Chopping.addRecipe("thebetweenlands:weedwood_planks", 32767, <minecraft:stick> * 2);
 Chopping.addRecipe("thebetweenlands:rubber_tree_planks", 32767, <minecraft:stick> * 2);
 Chopping.addRecipe("thebetweenlands:giant_root_planks", 32767, <minecraft:stick> * 2);
-Chopping.addRecipe("traverse:fir_planks", 32767, <minecraft:stick> * 2);
 Chopping.addRecipe("randomthings:spectreplank", 32767, <minecraft:stick> * 2);
-Chopping.addRecipe("natura:overworld_planks", 32767, <minecraft:stick> * 2);
 Chopping.addRecipe("rustic:planks", 32767, <minecraft:stick> * 2);
-Chopping.addRecipe("naturesaura:ancient_planks", 32767, <minecraft:stick> * 2);
 Chopping.addRecipe("biomesoplenty:planks_0", 32767, <minecraft:stick> * 2);
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////
