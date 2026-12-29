@@ -1,0 +1,15 @@
+{
+  "id": "potioncontrol:curse_beheaded",
+  "isGood": true,
+  "milkRemovable": false,
+  "liquidColor": "#352A27",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.luck",
+      "modifierName": "effect.chain_speed",
+      "amount": -1.0,
+      "operation": 0,
+      "uuid": "42d270f9-4439-433e-aaac-65e718b1caf0"
+    }
+  ]
+}

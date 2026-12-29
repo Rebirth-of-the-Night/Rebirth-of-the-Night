@@ -1,0 +1,15 @@
+{
+  "id": "potioncontrol:blessing_blind_monarch",
+  "isGood": true,
+  "milkRemovable": false,
+  "liquidColor": "#352A27",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.knockbackResistance",
+      "modifierName": "effect.blessing_blind_monarch",
+      "amount": 0.1,
+      "operation": 0,
+      "uuid": "e5d0f081-cc13-4311-b45a-c183b2b1f03f"
+    }
+  ]
+}

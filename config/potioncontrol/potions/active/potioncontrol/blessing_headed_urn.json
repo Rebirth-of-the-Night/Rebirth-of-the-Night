@@ -1,0 +1,15 @@
+{
+  "id": "potioncontrol:blessing_headed_urn",
+  "isGood": true,
+  "milkRemovable": false,
+  "liquidColor": "#352A27",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.attackDamage",
+      "modifierName": "effect.blessing_headed_urn",
+      "amount": 0.08,
+      "operation": 1,
+      "uuid": "f131ab37-a3fc-4c8c-8992-eb04aaed867b"
+    }
+  ]
+}

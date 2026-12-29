@@ -34,13 +34,13 @@ static primoDescriptions as string[string] = {
 
 static blessingDescriptions as string[string] = {    
     "contenttweaker:09_upper_blind_monarch" : "The Blind Monarch - You now stand more steadfast.", //+10% knockback resistance
-    "contenttweaker:10_upper_shapeshifter" : "The Shapeshifter - You gain increased flexibility, and a chance to dodge arrows.", //1/12 chance to negate projectile damage
-    "contenttweaker:11_upper_winged_flower" : "The Winged Flower - The death of your enemies has a chance to increase your own vitality.", //killing mobs has an 8% chance to restore 1 hp
-    "contenttweaker:12_upper_headed_urn" : "The Headed Urn - Your attacks are slightly more solid.", //+5% attack damage
-    "contenttweaker:13_upper_veiled_shadow" : "The Veiled Shadow - You have a chance to shake off foes tracking you when slaying mobs.", //15% chance to remove scent from the player when slaying enemies
-    "contenttweaker:14_upper_imprisoned" : "The Imprisoned - You build attack speed as you strike your foes.", //+1% attack speed for 8 seconds on hit, up to 15%
-    "contenttweaker:15_upper_beheaded" : "The Beheaded - You now very slowly regenerate health, though never fully.", //regenerate 1 hp every 15 seconds, up to 80% of your maximum
-    "contenttweaker:16_upper_wandering_mind" : "The Wandering Mind - Your actions occasionally grant you more experience than normal.", //small chance to double xp drops
+    "contenttweaker:10_upper_shapeshifter" : "The Shapeshifter - You gain increased flexibility, and a chance to dodge arrows.", //1/12 chance to negate projectile damage - done
+    "contenttweaker:11_upper_winged_flower" : "The Winged Flower - The death of your enemies has a chance to increase your own vitality.", //killing mobs has an 8% chance to restore 1 hp - done
+    "contenttweaker:12_upper_headed_urn" : "The Headed Urn - Your attacks are slightly more solid.", //+8% attack damage
+    "contenttweaker:13_upper_veiled_shadow" : "The Veiled Shadow - You have a chance to shake off foes tracking you when slaying mobs.", //15% chance to remove scent from the player when slaying enemies - done
+    "contenttweaker:14_upper_imprisoned" : "The Imprisoned - You build attack speed as you strike your foes.", //+1% attack speed for 8 seconds on hit, up to 15% - done
+    "contenttweaker:15_upper_beheaded" : "The Beheaded - You now very slowly regenerate health, though never fully.", //regenerate 1 hp every 15 seconds, up to 80% of your maximum - done
+    "contenttweaker:16_upper_wandering_mind" : "The Wandering Mind - Your actions occasionally grant you more experience than normal.", //small chance to double xp drops - done
     "contenttweaker:17_upper_throne" : "The Throne", //Commanding from comfort
     "contenttweaker:18_upper_duel" : "The Duel", //Violence and combat
     "contenttweaker:19_upper_maw" : "The Maw", //Chance for taking risk
@@ -53,13 +53,13 @@ static blessingDescriptions as string[string] = {
 
 static curseDescriptions as string[string] = {    
     "contenttweaker:09_upper_blind_monarch" : "The Blind Monarch - Your foolhardiness reduces your knockback resistance.", //-10% knockback resistance
-    "contenttweaker:10_upper_shapeshifter" : "The Shapeshifter - Your form is now less constant.", //-10% health
+    "contenttweaker:10_upper_shapeshifter" : "The Shapeshifter - Your form is now less constant.", //-15% health
     "contenttweaker:11_upper_winged_flower" : "The Winged Flower - You are now slightly more flimsy.", //-2 armor toughness
-    "contenttweaker:12_upper_headed_urn" : "The Headed Urn - Your enemies are sometimes able to hold you in place.", //taking damage has a 5% chance to grant slowness for 4 seconds
-    "contenttweaker:13_upper_veiled_shadow" : "The Veiled Shadow - When you are hungry, your vision dims.", //blindness when below a certain hunger threshold (?) idfk
-    "contenttweaker:14_upper_imprisoned" : "The Imprisoned - The anger inside you slowly eats at your flesh.", //take 5% current health damage when killing an enemy - doesn't take the player below 20% HP
+    "contenttweaker:12_upper_headed_urn" : "The Headed Urn - Your enemies are sometimes able to hold you in place.", //taking damage has a 5% chance to grant slowness for 4 seconds - done
+    "contenttweaker:13_upper_veiled_shadow" : "The Veiled Shadow - When you are hungry, your vision dims.", //blindness when below a certain hunger threshold (?) idfk - done
+    "contenttweaker:14_upper_imprisoned" : "The Imprisoned - The anger inside you slowly eats at your flesh.", //take 5% current health damage when killing an enemy - doesn't take the player below 20% HP - done
     "contenttweaker:15_upper_beheaded" : "The Beheaded - You are now rather noticably more unfortunate.", //-1 luck
-    "contenttweaker:16_upper_wandering_mind" : "The Wandering Mind - You feel uncomfortable in the confines of your home.", //-10% exp gain while affected by comfort
+    "contenttweaker:16_upper_wandering_mind" : "The Wandering Mind - You feel uncomfortable in the confines of your home.", //-10% exp gain while affected by comfort - done
     "contenttweaker:17_upper_throne" : "The Throne", //Duty and expectations
     "contenttweaker:18_upper_duel" : "The Duel", //Struggling and self-reflection
     "contenttweaker:19_upper_maw" : "The Maw", //Insatiable hunger
@@ -258,6 +258,19 @@ events.onEntityLivingDeath(function(event as crafttweaker.event.EntityLivingDeat
             if(player.isPotionActive(<potion:potioncontrol:curse_imprisoned>) && player.health >= (player.maxHealth * 0.2)){
                 player.health = player.health*0.95;
             }
+        }
+    }
+});
+
+events.onPlayerPickupXp(function(event as crafttweaker.event.PlayerPickupXpEvent){
+    var xp = event.xp;
+    var player = event.player;
+    if(!player.world.isRemote() && player.isBaubleEquipped(<contenttweaker:ludom_bundle>) != -1){
+        if(player.isPotionActive(<potion:potioncontrol:blessing_wandering_mind>) && player.world.getRandom().nextInt(15) == 0){
+            xp = xp * 2;
+        }
+        if(player.isPotionActive(<potion:potioncontrol:curse_wandering_mind>) && player.isPotionActive(<potion:chunkcomfort:comfort>)){
+            xp = xp * 0.8;
         }
     }
 });

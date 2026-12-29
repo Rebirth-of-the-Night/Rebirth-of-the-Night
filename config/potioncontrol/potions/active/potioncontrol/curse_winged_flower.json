@@ -1,0 +1,15 @@
+{
+  "id": "potioncontrol:curse_winged_flower",
+  "isGood": true,
+  "milkRemovable": false,
+  "liquidColor": "#352A27",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.armorToughness",
+      "modifierName": "effect.curse_winged_flower",
+      "amount": -2.0,
+      "operation": 0,
+      "uuid": "85179f00-5d82-4fd0-be5d-b0aafd383624"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "potioncontrol:curse_shapeshifter",
+  "isGood": true,
+  "milkRemovable": false,
+  "liquidColor": "#352A27",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.maxHealth",
+      "modifierName": "effect.curse_shapeshifter",
+      "amount": -0.15,
+      "operation": 2,
+      "uuid": "823f8319-4bcd-4b34-98e8-90984fea513c"
+    }
+  ]
+}

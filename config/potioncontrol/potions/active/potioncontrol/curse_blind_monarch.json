@@ -1,0 +1,15 @@
+{
+  "id": "potioncontrol:curse_blind_monarch",
+  "isGood": true,
+  "milkRemovable": false,
+  "liquidColor": "#352A27",
+  "attributeModifiers": [
+    {
+      "attribute": "generic.knockbackResistance",
+      "modifierName": "effect.curse_blind_monarch",
+      "amount": -0.1,
+      "operation": 1,
+      "uuid": "73e925ab-6148-4042-ae75-68e7aeda8e5c"
+    }
+  ]
+}
