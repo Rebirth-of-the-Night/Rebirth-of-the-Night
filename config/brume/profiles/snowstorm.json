@@ -1,4 +1,5 @@
 {
+  "enabled": true,
   "biomes": [
     "minecraft:ice_flats",
     "minecraft:mutated_ice_flats"

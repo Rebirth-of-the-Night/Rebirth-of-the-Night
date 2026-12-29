@@ -1,4 +1,5 @@
 {
+  "enabled": true,
   "biomes": [
     "minecraft:desert",
     "minecraft:desert_hills",

@@ -1,4 +1,5 @@
 {
+  "enabled": true,
   "biomes": [
     "type:PLAINS",
     "type:FOREST",
