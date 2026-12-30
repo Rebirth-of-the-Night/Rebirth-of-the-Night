@@ -8,17 +8,34 @@
       minecraft:mutated_birch_forest
       minecraft:mutated_birch_forest_hills
       minecraft:mutated_roofed_forest
+      biomesoplenty:highland
+      biomesoplenty:boreal_forest
+      biomesoplenty:coniferous_forest
+      biomesoplenty:overgrown_cliffs
+      biometweaker:mountain_base
+      biometweaker:cherry_blossom_mount
     ]
   }
-  wallDecorators: [
-    # Transition between dirt and stone.
+  clusters: [
     {
       states: contenttweaker:rocky_dirt
-      directions: all
+      size: 14
+      count: 36
+      height: [ 42, 255 ]
+      integrity: 0.75
       matchers: [
-        stone
-        dirt
-        undergroundbiomes:sedimentary_stone
+        minecraft:grass
+        minecraft:dirt
+        minecraft:dirt:1
+        minecraft:dirt:2
+        minecraft:stone
+        biomesoplenty:grass:0
+        biomesoplenty:grass:1
+        biomesoplenty:grass:2
+        biomesoplenty:dirt:0
+        biomesoplenty:dirt:1
+        biomesoplenty:dirt:2
+        undergroundbiomes:sedimentary_stone:0
         undergroundbiomes:sedimentary_stone:1
         undergroundbiomes:sedimentary_stone:2
         undergroundbiomes:sedimentary_stone:3
@@ -26,15 +43,15 @@
         undergroundbiomes:sedimentary_stone:5
         undergroundbiomes:sedimentary_stone:6
         undergroundbiomes:sedimentary_stone:7
-        undergroundbiomes:metamorphic_stone
+        undergroundbiomes:metamorphic_stone:0
         undergroundbiomes:metamorphic_stone:1
         undergroundbiomes:metamorphic_stone:2
-        minecraft:stone
+        undergroundbiomes:metamorphic_stone:3
         undergroundbiomes:metamorphic_stone:4
         undergroundbiomes:metamorphic_stone:5
         undergroundbiomes:metamorphic_stone:6
         undergroundbiomes:metamorphic_stone:7
-        undergroundbiomes:igneous_stone
+        undergroundbiomes:igneous_stone:0
         undergroundbiomes:igneous_stone:1
         undergroundbiomes:igneous_stone:2
         undergroundbiomes:igneous_stone:3
@@ -43,9 +60,6 @@
         undergroundbiomes:igneous_stone:6
         undergroundbiomes:igneous_stone:7
       ]
-      height: [ 60, 255 ]
-      integrity: 0.65
-      placement: OVERLAY
     }
   ]
 }

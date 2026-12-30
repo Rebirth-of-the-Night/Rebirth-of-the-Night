@@ -5,7 +5,7 @@
     types: []
   }
   enabled: true
-  replaceableBlocks: [ "biomesoplenty:grass:4" ]
+  replaceableBlocks: [ "biomesoplenty:grass:2" ]
   replaceDecorators: true
   caverns: {
     ceiling: {
