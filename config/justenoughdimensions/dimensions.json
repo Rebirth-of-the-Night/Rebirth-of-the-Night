@@ -101,7 +101,7 @@
         {
             "dim": 999,
 			"worldinfo": {},
-            "biome": "minecraft:hell",
+            "biome": "biometweaker:silent_echo",
             "chunkgenerator": "com.shinoow.beneath.common.world.gen.ChunkProviderDeepDank",
             "dimensiontype": {
                 "id": 999,

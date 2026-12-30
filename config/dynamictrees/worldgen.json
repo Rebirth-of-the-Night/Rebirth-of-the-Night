@@ -2,6 +2,7 @@
 	{ "select" : { "name": "biomesoplenty:flower_island"	}, "apply" : { "blacklist": true } },
 	{ "select" : { "name": "biomesoplenty:sacred_springs"	}, "apply" : { "blacklist": true } },
 	{ "select" : { "name": "biomesoplenty:origin_island"	}, "apply" : { "blacklist": true } },
+	{ "select" : { "name": "biometweaker:cold_wasteland"	}, "apply" : { "species" : "dead","chance" : 0.85}},
 	{
 		"__comment" : "cancels all vanilla generation except for those blacklisted above",
 		"select" : { "name": "biomesoplenty:.*" },
