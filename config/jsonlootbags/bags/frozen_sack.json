@@ -1,0 +1,12 @@
+{
+    "loot-table": "jsonlootbags:bags/frozen_sack", 
+    "name": "frozen_sack",                 
+    "human-name": "Frozen Sack",    
+    "texture": "jsonlootbags:bag",  
+    "rarity": "Uncommon",   
+    "effect": true,     
+    "colors": [         
+    "0x90C3D4",         
+    "#DB32DB"           
+    ]
+}

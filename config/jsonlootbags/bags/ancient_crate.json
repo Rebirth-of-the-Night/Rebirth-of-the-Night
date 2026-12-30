@@ -1,0 +1,12 @@
+{
+    "loot-table": "jsonlootbags:bags/ancient_crate", 
+    "name": "ancient_crate",                 
+    "human-name": "Ancient Crate",    
+    "texture": "jsonlootbags:bag",  
+    "rarity": "Uncommon",   
+    "effect": true,     
+    "colors": [         
+    "0x90C3D4",         
+    "#DB32DB"
+    ]
+}

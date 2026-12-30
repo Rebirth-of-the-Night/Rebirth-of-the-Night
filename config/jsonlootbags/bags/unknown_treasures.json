@@ -1,0 +1,12 @@
+{
+    "loot-table": "jsonlootbags:bags/unknown_treasures", 
+    "name": "unknown_treasures",                 
+    "human-name": "Unknown Treasures",    
+    "texture": "jsonlootbags:bag",  
+    "rarity": "Uncommon",   
+    "effect": true,     
+    "colors": [         
+    "0x90C3D4",         
+    "#DB32DB"           
+    ]
+}

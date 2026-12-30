@@ -1,0 +1,12 @@
+{
+    "loot-table": "jsonlootbags:bags/rotting_bag", 
+    "name": "rotting_bag",                 
+    "human-name": "Rotting Bag",    
+    "texture": "jsonlootbags:bag",  
+    "rarity": "Uncommon",   
+    "effect": true,     
+    "colors": [         
+    "0x90C3D4",         
+    "#DB32DB"           
+    ]
+}
