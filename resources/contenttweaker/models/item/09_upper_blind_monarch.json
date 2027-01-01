@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "contenttweaker:items/09_upper_blind_monarch"
+    "layer0": "contenttweaker:items/cards/09_upper_blind_monarch"
   }
 }

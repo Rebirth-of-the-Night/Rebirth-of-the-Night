@@ -1,0 +1,6 @@
+{
+    "variants": {
+        "normal": { "model": "bblsom:unknown_soil" },
+        "inventory": { "model": "bblsom:unknown_soil" }
+    }
+}

@@ -6,14 +6,17 @@ import native.net.minecraft.block.Block;
 import native.net.minecraft.item.ItemBlock;
 import native.net.minecraft.util.ResourceLocation;
 import native.net.minecraft.world.World;
+import native.net.minecraft.world.IBlockAccess;
 import native.net.minecraft.item.Item;
 import native.net.minecraft.util.math.BlockPos;
 import native.net.minecraft.block.state.IBlockState;
+import native.net.minecraft.entity.Entity;
 import native.java.util.Random;
 import native.net.minecraftforge.event.RegistryEvent;
 import native.rustic.common.blocks.BlockChandelier;
 import native.rustic.common.blocks.BlockCandle;
 import native.rustic.common.blocks.BlockChain;
+import native.xxrexraptorxx.minetraps.blocks.BlockQuicksand;
 
 //copper
 
@@ -447,5 +450,33 @@ events.register(function(event as RegistryEvent.Register) {
     }
 });
 
+//caustic_shadow
 
+zenClass BlockCausticShadow extends BlockQuicksand {
+    zenConstructor() {
+        super();
+        this.setTranslationKey("caustic_shadow");
+        this.setRegistryName("caustic_shadow");
+    }
 
+    function onBlockAdded(worldIn as World, pos as BlockPos, state as IBlockState) as void {
+    }
+
+    function neighborChanged(state as IBlockState, worldIn as World, pos as BlockPos, blockIn as Block, fromPos as BlockPos) as void {
+    }
+
+    function updateTick(worldIn as World, pos as BlockPos, state as IBlockState, rand as Random) as void {
+    }
+}
+
+static caustic_shadow as Block = BlockCausticShadow();
+static caustic_shadow_item as Item = ItemBlock(caustic_shadow).setRegistryName(caustic_shadow.getRegistryName());
+
+events.register(function(event as RegistryEvent.Register) {
+    val registryName = event.name.toString();
+    if (registryName == "minecraft:blocks") {
+        event.registry.register(caustic_shadow);
+    } else if (registryName == "minecraft:items") {
+        event.registry.register(caustic_shadow_item);
+    }
+});

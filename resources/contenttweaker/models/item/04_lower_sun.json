@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "contenttweaker:items/04_lower_sun"
+    "layer0": "contenttweaker:items/cards/04_lower_sun"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "contenttweaker:items/14_upper_imprisoned"
+    "layer0": "contenttweaker:items/cards/14_upper_imprisoned"
   }
 }

@@ -1,0 +1,119 @@
+{
+  enabled: true
+  biomes: {
+    names: [ "biometweaker:abyssal_unknown" ]
+  }
+  replaceableBlocks: [
+    minecraft:stone
+    bblsom:unknown_soil
+    bblsom:unknown_soilbed
+  ]
+  rooms: {
+    scale: 9
+    stretch: 0.6
+  }
+  tunnels: {
+    # Use consistent scale values.
+    resizeBranches: false
+    scale: {
+      startVal: 2.7
+      startValRandFactor: 0.9
+    }
+    stretch: {
+      randFactor: 0.08
+      startVal: 0.9
+    }
+  }
+  ravines: {
+    # Increase ravine frequency.
+    chance: 0.2
+    distance: 140
+    scale: {
+      startVal: 2
+      startValRandFactor: 2
+    }
+    noiseYFactor: 0.9
+    originHeight: [ 70, 170 ]
+    yaw: { startValRandFactor: 1.5 }
+    pitch: { startValRandFactor: 0.75 }
+    dYaw: { randFactor: 5 }
+    stretch: { startVal: 4 }
+    walls: {
+      frequency: 0.1
+      range: [ 0, 4 ]
+    }
+  }
+  wallDecorators: [
+    # quark:iron_plate:1
+    {
+      states: quark:iron_plate:1
+      matchers: [ "bblsom:unknown_soilbed", "contenttweaker:everstone", "contenttweaker:everstone_pillar", "deeperdepths:deepslate" ]
+      directions: down
+      height: [ 10, 50 ]
+      integrity: 0.002
+      placement: EMBED
+    }
+    # bloodstained
+    {
+      states: railcraft:bloodstained:5
+      matchers: [ "bblsom:unknown_soilbed", "contenttweaker:everstone", "contenttweaker:everstone_pillar", "deeperdepths:deepslate" ]
+      directions: up
+      height: [ 10, 50 ]
+      integrity: 0.001
+      placement: OVERLAY
+    }
+  ]
+  caveBlocks: [
+    # Fills y=(12-85) with water.
+    {
+      states: water
+      height: [ 12, 85 ]
+    }
+    # Places caustic shadows below water.
+    {
+      states: crafttweaker:caustic_shadow
+      height: [ 0, 11 ]
+    }
+  ]
+  clusters: [
+    # contenttweaker:everstone
+    {
+      states: [ "contenttweaker:everstone" ]
+      matchers: [ "bblsom:unknown_soilbed", "bblsom:unknown_soil", "minecraft:stone" ]
+      chance: 0.1
+      radiusX: [ 13, 19 ]
+      radiusY: [ 9, 15 ]
+      radiusZ: [ 13, 19 ]
+      centerHeight: [ 24, 36 ]
+    }
+    # contenttweaker:everstone_pillar
+    {
+      states: [ "contenttweaker:everstone_pillar" ]
+      matchers: [ "bblsom:unknown_soilbed", "bblsom:unknown_soil", "minecraft:stone" ]
+      chance: 0.1
+      radiusX: [ 13, 19 ]
+      radiusY: [ 9, 15 ]
+      radiusZ: [ 13, 19 ]
+      centerHeight: [ 24, 36 ]
+    }
+    # bblsom:unknown_soil pockets inside the cavern walls
+    {
+      states: [ "bblsom:unknown_soil" ]
+      matchers: [ "bblsom:unknown_soilbed", "minecraft:stone" ]
+      chance: 0.25
+      radiusX: [ 10, 16 ]
+      radiusY: [ 6, 12 ]
+      radiusZ: [ 10, 16 ]
+      centerHeight: [ 15, 85 ]
+    }
+  ]
+  pillars: [
+    # Thick Everstone Pillars cutting floor-to-ceiling through the flooded caverns
+    {
+      state: contenttweaker:everstone_pillar
+      count: 0.03
+      height: [ 10, 85 ]
+      length: [ 8, 75 ]
+    }
+  ]
+}

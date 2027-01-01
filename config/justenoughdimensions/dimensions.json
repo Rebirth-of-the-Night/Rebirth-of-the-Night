@@ -209,7 +209,7 @@
         {
             "dim": 26,
 			"worldinfo": {},
-            "biome": "biometweaker:abyssal_depths",
+            "biome": "biometweaker:abyssal_unknown",
             "dimensiontype": {
                 "id": 26,
                 "name": "Unknown Abyss",
@@ -219,7 +219,7 @@
             },
             "worldinfo_onetime": {
                 "generatorName": "flat",
-                "generatorOptions": "3;1*minecraft:bedrock,100*minecraft:stone,1*minecraft:bedrock;1;caves,decoration",
+                "generatorOptions": "3;1*minecraft:bedrock,98*bblsom:unknown_soilbed,2*bblsom:unknown_soil,155*minecraft:bedrock;1;caves,decoration",
                 "DayTime": 18000,
                 "GameRules": {
                     "doDaylightCycle": "false"
@@ -229,7 +229,7 @@
                 "SkyRenderType": 1,
                 "SkyDisableFlags": 7,
                 "CloudRenderer": "DummyRenderer",
-                "SkyBlend": 0.5,
+                "SkyBlend": 0.0,
                 "DisableDawnDuskColors": true,
                 "SkyColor": "000000",
                 "FogColor": "000000",

@@ -3,7 +3,7 @@
   "defaults": {
     "textures": {
       "all": "contenttweaker:blocks/loose_bricks/loose_end_bricks",
-      "particle": "contenttweaker:blocks/loose_end_bricks"
+      "particle": "contenttweaker:blocks/loose_bricks/loose_end_bricks"
     },
     "model": "contenttweaker:base_block",
     "uvlock": true,

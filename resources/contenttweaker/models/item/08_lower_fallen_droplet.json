@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "contenttweaker:items/08_lower_fallen_droplet"
+    "layer0": "contenttweaker:items/cards/08_lower_fallen_droplet"
   }
 }

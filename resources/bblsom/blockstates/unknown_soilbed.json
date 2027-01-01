@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "snowy=false": { "model": "bblsom:unknown_soilbed" },
+        "snowy=true": { "model": "bblsom:unknown_soilbed" },
+        "inventory": { "model": "bblsom:unknown_soilbed" }
+    }
+}

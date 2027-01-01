@@ -1,6 +1,7 @@
 {
-    "parent": "item/generated",
+    "parent": "rustic:block/chain",
     "textures": {
-        "layer0": "contenttweaker:blocks/chain_tin"
+        "chain": "contenttweaker:blocks/chain_tin",
+        "particle": "contenttweaker:blocks/chain_tin"
     }
 }

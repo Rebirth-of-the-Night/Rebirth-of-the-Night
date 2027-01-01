@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "contenttweaker:items/10_upper_shapeshifter"
+    "layer0": "contenttweaker:items/cards/10_upper_shapeshifter"
   }
 }

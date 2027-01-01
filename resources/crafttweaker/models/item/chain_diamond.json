@@ -1,6 +1,7 @@
 {
-    "parent": "item/generated",
+    "parent": "rustic:block/chain",
     "textures": {
-        "layer0": "contenttweaker:blocks/chain_diamond"
+        "chain": "contenttweaker:blocks/chain_diamond",
+        "particle": "contenttweaker:blocks/chain_diamond"
     }
 }

@@ -1,0 +1,6 @@
+{
+    "variants": {
+        "normal": { "model": "crafttweaker:caustic_shadow" },
+        "inventory": { "model": "crafttweaker:caustic_shadow" }
+    }
+}

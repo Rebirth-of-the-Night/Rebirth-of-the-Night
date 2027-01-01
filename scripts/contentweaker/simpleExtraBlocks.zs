@@ -52,6 +52,16 @@ dormant_onyx.setBlockResistance(9999999999999999.0);
 dormant_onyx.setBeaconBase(false);
 dormant_onyx.register();
 
+// Pit Eye Ore
+var pit_eye_ore = VanillaFactory.createBlock("pit_eye_ore", <blockmaterial:Rock>);
+pit_eye_ore.setCreativeTab(<creativetab:rotn_blocks>);
+pit_eye_ore.setBlockSoundType(<soundtype:stone>);
+pit_eye_ore.setToolClass("pickaxe");
+pit_eye_ore.setToolLevel(3);
+pit_eye_ore.setBlockHardness(15.0);
+pit_eye_ore.setBlockResistance(15.0);
+pit_eye_ore.register();
+
 //  Fiery nether sludge
 var fiery_nether_sludge = VanillaFactory.createBlock("fiery_nether_sludge", <blockmaterial:Ground>);
 fiery_nether_sludge.setCreativeTab(<creativetab:rotn_blocks>);
@@ -3382,6 +3392,7 @@ ferrought_chain.setBlockLayer("CUTOUT");
 ferrought_chain.setCreativeTab(<creativetab:rotn_blocks>);
 ferrought_chain.register();
 
+// Special Hardened Blocks
 // Blendrein
 var blendrein_block = VanillaFactory.createBlock("blendrein_block", <blockmaterial:Iron>);
 blendrein_block.setCreativeTab(<creativetab:rotn_blocks>);
@@ -3406,6 +3417,24 @@ blendrein_reinforced.setCreativeTab(<creativetab:rotn_blocks>);
 blendrein_reinforced.setToolLevel(3);
 blendrein_reinforced.setBlockHardness(300.0);
 blendrein_reinforced.register();
+// Everstone
+var everstone = VanillaFactory.createBlock("everstone", <blockmaterial:Rock>);
+everstone.setCreativeTab(<creativetab:rotn_blocks>);
+everstone.setBlockSoundType(<soundtype:stone>);
+everstone.setToolClass("pickaxe");
+everstone.setToolLevel(1);
+everstone.setBlockHardness(22.0);
+everstone.setBlockResistance(15.0);
+everstone.register();
+var everstone_pillar = VanillaFactory.createDirectionalBlock("everstone_pillar", <blockmaterial:Rock>, "ALL", false, false);
+everstone_pillar.placementFacingFunction = IPlacementFacingFunction.side();
+everstone_pillar.setCreativeTab(<creativetab:rotn_blocks>);
+everstone_pillar.setBlockSoundType(<soundtype:stone>);
+everstone_pillar.setToolClass("pickaxe");
+everstone_pillar.setToolLevel(1);
+everstone_pillar.setBlockHardness(22.0);
+everstone_pillar.setBlockResistance(15.0);
+everstone_pillar.register();
 
 // Diagonal Tiles
 var tiled_diagonal = VanillaFactory.createBlock("tiled_diagonal", <blockmaterial:Rock>);

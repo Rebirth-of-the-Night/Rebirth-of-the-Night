@@ -2,10 +2,10 @@
   "forge_marker": 1,
   "defaults": {
     "textures": {
-      "texture": "contenttweaker:blocks/fancy_gneiss",
-      "particle": "contenttweaker:blocks/fancy_gneiss"
+      "all": "contenttweaker:blocks/fancy_stones/fancy_gneiss",
+      "particle": "contenttweaker:blocks/fancy_stones/fancy_gneiss"
     },
-    "model": "base:storage",
+    "model": "contenttweaker:base_block",
     "uvlock": true,
     "transform": "forge:default-block"
   },

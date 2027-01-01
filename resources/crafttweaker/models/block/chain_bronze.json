@@ -2,6 +2,6 @@
     "parent": "rustic:block/chain",
     "textures": {
         "chain": "contenttweaker:blocks/chain_bronze",
-        "particle": "contenttweaker:blocks/chainbronze"
+        "particle": "contenttweaker:blocks/chain_bronze"
     }
 }

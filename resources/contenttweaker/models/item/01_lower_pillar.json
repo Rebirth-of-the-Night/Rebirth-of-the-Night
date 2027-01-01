@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "contenttweaker:items/01_lower_pillar"
+    "layer0": "contenttweaker:items/cards/01_lower_pillar"
   }
 }

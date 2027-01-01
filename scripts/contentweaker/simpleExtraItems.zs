@@ -322,7 +322,8 @@ static gemNames as string[] = [
     "voidseen_exorite",
     "animated_exorite",
     "draconium",
-    "faerite"
+    "faerite",
+	"pit_eye"
 ];
 
 for name in gemNames {

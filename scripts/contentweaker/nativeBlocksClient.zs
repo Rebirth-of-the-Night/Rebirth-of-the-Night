@@ -99,4 +99,6 @@ events.register(function(event as ModelRegistryEvent) {
     ModelLoader.setCustomModelResourceLocation(nativeBlocks.chandelier_garsen_item, 0, ModelResourceLocation(nativeBlocks.chandelier_garsen_item.registryName, "inventory"));
     ModelLoader.setCustomModelResourceLocation(nativeBlocks.candle_garsen_item, 0, ModelResourceLocation(nativeBlocks.candle_garsen_item.registryName, "inventory"));
     ModelLoader.setCustomModelResourceLocation(nativeBlocks.chain_garsen_item, 0, ModelResourceLocation(nativeBlocks.chain_garsen_item.registryName, "inventory"));
+    //caustic_shadow
+    ModelLoader.setCustomModelResourceLocation(nativeBlocks.caustic_shadow_item, 0, ModelResourceLocation(nativeBlocks.caustic_shadow_item.registryName, "inventory"));
 });

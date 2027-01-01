@@ -1,6 +1,7 @@
 {
-    "parent": "item/generated",
+    "parent": "rustic:block/chain",
     "textures": {
-        "layer0": "contenttweaker:blocks/chain_endorium"
+        "chain": "contenttweaker:blocks/chain_endorium",
+        "particle": "contenttweaker:blocks/chain_endorium"
     }
 }

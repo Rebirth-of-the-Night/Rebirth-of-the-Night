@@ -1,8 +1,8 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "contenttweaker:blocks/grid_path",
-		"particle": "contenttweaker:blocks/grid_path"
+		"0": "contenttweaker:blocks/grass_paver",
+		"particle": "contenttweaker:blocks/grass_paver"
 	},
 	"elements": [
 		{
