@@ -1,0 +1,85 @@
+{
+  // Dha**** mounds - weathered earthworks rising from the floodplain
+  enabled: true
+  replaceableBlocks: [ "air", "grass", "water" ]
+  blacklistBiomes: false
+  biomes: {
+    names: biometweaker:earthly_mounds
+    types: []
+  }
+  caverns: [ {
+      ceiling: {
+        dummy: true
+        cache: true
+        frequency: 0.001
+        range: [ 78, 0 ]
+      }
+      floor: {
+        dummy: true
+        cache: true
+        frequency: 0.02
+        range: [ -30, 30 ]
+      }
+      height: [ 60, 78 ]
+      generators: {
+        seed: 4101
+        threshold: 0.76 // Raised to make rarer
+        frequency: -0.007 // Widened spacing between
+        offset: -30
+        type: ValueFractal
+        octaves: 4
+        lacunarity: -1.2
+        gain: -0.8
+        perturb: true
+        perturbAmp: 4
+        perturbFreq: 0.08
+        jitterY: -2.5
+        jitterX: 2
+        jitterZ: 2
+        returnType: NoiseLookup
+        cellularLookup: CubicFractal
+        distFunc: Natural
+        invert: false
+        interp: Quintic
+        fractal: RigidMulti
+        stretch: 4.5
+      }
+    } ]
+  caveBlocks: [
+    { states: "minecraft:grass", height: [ 60, 78 ] }
+  ]
+  wallDecorators: [
+    {
+      states: contenttweaker:rocky_dirt
+      directions: down
+      matchers: minecraft:grass
+      height: [ 60, 78 ]
+      placement: EMBED
+      integrity: 1
+    }
+    {
+      states: minecraft:dirt
+      directions: down
+      matchers: contenttweaker:rocky_dirt
+      height: [ 60, 77 ]
+      placement: EMBED
+      integrity: 0.25
+    }
+    {
+      states: minecraft:dirt:1
+      directions: down
+      matchers: contenttweaker:rocky_dirt
+      height: [ 60, 77 ]
+      placement: EMBED
+      integrity: 0.2
+    }
+    {
+      states: minecraft:cobblestone
+      directions: down
+      matchers: contenttweaker:rocky_dirt
+      height: [ 60, 77 ]
+      placement: EMBED
+      integrity: 0.04
+    }
+  ]
+}

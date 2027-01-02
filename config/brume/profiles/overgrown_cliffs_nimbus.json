@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "priority": 1,
+  "biomes": [
+    "biomesoplenty:overgrown_cliffs"
+  ],
+  "dimensions": [
+    0
+  ],
+  "color": "#F7E79E",
+  "night_color": "#28282B",
+  "density": 0.04,
+  "haze": 0.0,
+  "height_mode": "absolute",
+  "bottom_y": 112,
+  "top_y": 165,
+  "wind": 0.15,
+  "sun_glow": 1.0,
+  "rain_multiplier": 1.25
+}

@@ -47,6 +47,21 @@
 		}
 	},
 	{
+		"__comment" : "Lush bamboo and eucalyptus wetland pockets alongside native marsh trees (this biome acts as a 'lake' for both types of forest)",
+		"select": { "name": "biomesoplenty:wetland" },
+		"apply": {
+			"species": {
+				"random": {
+					"dynamictreesbop:bamboo": 10,
+					"dynamictreesbop:eucalyptus": 8
+				},
+				"method": "splice_after"
+			},
+			"density": [ 1.2 ],
+			"chance": 1.0
+		}
+	},
+	{
 		"__comment" : "Vanilla swamps now have actual willows in them",
 		"select": { "name": "minecraft:swampland" },
 		"apply": {
@@ -110,6 +125,66 @@
 				}
 			},
 			"chance": 1.0
+		}
+	},
+	{
+		"__comment" : "Outback billabong waterholes lined with eucalyptus, acacia, and desert shrubs",
+		"select": { "name": "biometweaker:billabong" },
+		"apply": {
+			"species": {
+				"random": {
+					"dynamictreesbop:eucalyptus": 6,
+					"dynamictreesbop:acacia": 5,
+					"dynamictreesbop:acaciabush": 4
+				}
+			},
+			"density": [ 0.65 ],
+			"chance": 0.9
+		}
+	},
+	{
+		"__comment" : "Misty karst pillars overgrown with bamboo, jungle, and eucalyptus trees",
+		"select": { "name": "biometweaker:misty_karst" },
+		"apply": {
+			"species": {
+				"random": {
+					"dynamictreesbop:bamboo": 12,
+					"dynamictreesbop:eucalyptus": 6,
+					"dynamictrees:jungle": 4
+				}
+			},
+			"density": [ 1.1 ],
+			"chance": 0.95
+		}
+	},
+	{
+		"__comment" : "Sparse pines and dead trees clinging to rocky talus slopes",
+		"select": { "name": "biometweaker:talus_slope" },
+		"apply": {
+			"species": {
+				"random": {
+					"dynamictreesbop:pine": 6,
+					"dynamictrees:spruce": 4,
+					"dead": 3
+				}
+			},
+			"density": [ 0.35 ],
+			"chance": 0.75
+		}
+	},
+	{
+		"__comment" : "scrub oaks and acacia bushes in badland gullies",
+		"select": { "name": "biometweaker:badlands_gully" },
+		"apply": {
+			"species": {
+				"random": {
+					"dynamictreesbop:oaktwiglet": 6,
+					"dynamictreesbop:acaciabush": 5,
+					"dead": 2
+				}
+			},
+			"density": [ 0.25 ],
+			"chance": 0.65
 		}
 	}
 ]
